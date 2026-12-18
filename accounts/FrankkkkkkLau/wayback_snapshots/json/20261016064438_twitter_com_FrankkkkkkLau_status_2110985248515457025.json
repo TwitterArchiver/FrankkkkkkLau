@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110984934353743872"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2110984554488218040",
+    "created_at": "2026-10-16T06:44:38.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110985248515457025"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/i9OIs3UToc",
+          "end": 67,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2110985248515457025/photo/1",
+          "media_key": "3_2110984934353743872",
+          "start": 44,
+          "url": "https://t.co/i9OIs3UToc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110985248515457025",
+    "in_reply_to_user_id": "1672761170040692739",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110984934353743872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110984554488218040",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Q: 花钱买这种东西有什么用?\nA: 第二行写了。\n\n我知道会有人想发所以提前回答一下 https://t.co/i9OIs3UToc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 285,
+        "media_key": "3_2110984934353743872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUu5nQJbMAAxegH.png",
+        "width": 870
+      },
+      {
+        "height": 779,
+        "media_key": "3_2110982267933995008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUu3MC9asAA1Bxv.jpg",
+        "width": 779
+      },
+      {
+        "height": 606,
+        "media_key": "3_2110980034265772032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUu1KB5acAAS2TG.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1365,
+        "media_key": "3_2110980536047132672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUu1nPLaYAABj61.jpg",
+        "width": 2559
+      },
+      {
+        "height": 1040,
+        "media_key": "3_2110981856590233601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUu20GlbAAE6zKB.jpg",
+        "width": 3632
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110984934353743872"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2110984554488218040",
+        "created_at": "2026-10-16T06:44:38.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110985248515457025"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9OIs3UToc",
+              "end": 67,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110985248515457025/photo/1",
+              "media_key": "3_2110984934353743872",
+              "start": 44,
+              "url": "https://t.co/i9OIs3UToc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110985248515457025",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110984934353743872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110984554488218040",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Q: 花钱买这种东西有什么用?\nA: 第二行写了。\n\n我知道会有人想发所以提前回答一下 https://t.co/i9OIs3UToc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110982267933995008",
+            "3_2110980034265772032",
+            "3_2110980536047132672",
+            "3_2110981856590233601"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2110984554488218040",
+        "created_at": "2026-10-16T06:41:52.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110984554488218040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dSCZfqVZby",
+              "end": 160,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110984554488218040/photo/1",
+              "media_key": "3_2110982267933995008",
+              "start": 137,
+              "url": "https://t.co/dSCZfqVZby"
+            },
+            {
+              "display_url": "pic.x.com/dSCZfqVZby",
+              "end": 160,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110984554488218040/photo/1",
+              "media_key": "3_2110980034265772032",
+              "start": 137,
+              "url": "https://t.co/dSCZfqVZby"
+            },
+            {
+              "display_url": "pic.x.com/dSCZfqVZby",
+              "end": 160,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110984554488218040/photo/1",
+              "media_key": "3_2110980536047132672",
+              "start": 137,
+              "url": "https://t.co/dSCZfqVZby"
+            },
+            {
+              "display_url": "pic.x.com/dSCZfqVZby",
+              "end": 160,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110984554488218040/photo/1",
+              "media_key": "3_2110981856590233601",
+              "start": 137,
+              "url": "https://t.co/dSCZfqVZby"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 184,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2049752595082944853",
+              "start": 161,
+              "url": "https://t.co/5vTiGpBh3n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110984554488218040",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110982267933995008"
+          },
+          {
+            "media_key": "3_2110980034265772032"
+          },
+          {
+            "media_key": "3_2110980536047132672"
+          },
+          {
+            "media_key": "3_2110981856590233601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "发现最近朝鲜节点什么的热度很高于是再来炒一下冷饭😺\n今年四月的时候发现某商家的朝鲜socks5打折，于是买了一个月做测试（不要去买了，早就下架了）\n入口用的东京cdn77，出口在175.45.176.0/24这个段，上游4837。\n可以访问B站、小红书，屏蔽抖音和小黑盒。\n推特主页只显示\"Korea\"，不过给别人点赞的话Premium的分析页面能看到KP。Grok超时，Google和YouTube可以用基础功能，YouTube跟中国内地和澳门一样没有二字码角标，GPT不能用，Gemini404，Anthropic官网超时，甲骨文官网能打开但是被对面屏蔽。Steam商店能进但是注册页面打不开。屏蔽ip[.]skk[.]moe但是没屏蔽lab[.]skk[.]moe，测出来到cloudflare走ARN和DME。Disroot可以正常用。\n不通光明网，也不能访问其他地方能看的.kp网站。三星官网和gov[.]kr超时。\n\n另外某些人鹦鹉学舌发\"Cloudflare的\"\"WARP的IP\"之前建议先查查我给的as号和ip段，当然你要是说Cloudflare把kcna和gov[.]kp收购了，那我只能顺从了🤓"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049752595082944853",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "发现最近朝鲜节点什么的热度很高于是再来炒一下冷饭😺\n今年四月的时候发现某商家的朝鲜socks5打折，于是买了一个月做测试（不要去买了，早就下架了）\n入口用的东京cdn77，出口在175.45.176.0/24这个段，上游4837。\n可以访问B站、小红书，屏蔽抖音和小黑盒。 https://t.co/dSCZfqVZby https://t.co/5vTiGpBh3n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2110985248515457025",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1169,
+          "following_count": 1150,
+          "like_count": 15399,
+          "listed_count": 1,
+          "media_count": 694,
+          "tweet_count": 2825
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2118977384842191358",
+    "created_at": "2026-11-07T13:22:43.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:22:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119057963898015837"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1593799138893873152",
+          "start": 0,
+          "username": "Fuugetsu_808"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119057963898015837",
+    "in_reply_to_user_id": "1593799138893873152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118977384842191358",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fuugetsu_808 看看你的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1124,
+        "media_key": "3_2118977371151937536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgesTaaMAAlqA9.jpg",
+        "width": 1124
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2118977384842191358",
+        "created_at": "2026-11-07T13:22:43.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:22:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119057963898015837"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1593799138893873152",
+              "start": 0,
+              "username": "Fuugetsu_808"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119057963898015837",
+        "in_reply_to_user_id": "1593799138893873152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118977384842191358",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fuugetsu_808 看看你的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118977371151937536"
+          ]
+        },
+        "author_id": "1593799138893873152",
+        "conversation_id": "2118977384842191358",
+        "created_at": "2026-11-07T08:02:31.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:02:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118977384842191358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d4IDZTU34b",
+              "end": 37,
+              "expanded_url": "https://x.com/Fuugetsu_808/status/2118977384842191358/photo/1",
+              "media_key": "3_2118977371151937536",
+              "start": 14,
+              "url": "https://t.co/d4IDZTU34b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118977384842191358",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118977371151937536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 439,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呼吸60秒会减少一分钟寿命 https://t.co/d4IDZTU34b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2119057963898015837",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 1023,
+          "like_count": 16221,
+          "listed_count": 1,
+          "media_count": 740,
+          "tweet_count": 2986
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-19T02:52:11.000Z",
+        "description": "川なに水上を尋ねけむ物思ふ時の我が身なりけり",
+        "id": "1593799138893873152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119047506562814303",
+        "name": "ふうげつを友とする",
+        "pinned_tweet_id": "2044090017514168709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1593799138893873152/1786224982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044101857984032769/fHN5NJn1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6871,
+          "following_count": 2092,
+          "like_count": 106126,
+          "listed_count": 14,
+          "media_count": 2513,
+          "tweet_count": 16597
+        },
+        "url": "",
+        "username": "Fuugetsu_808",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

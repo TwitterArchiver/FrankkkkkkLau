@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127358769495752735",
+    "created_at": "2026-11-30T13:32:09.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:32:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127395258338316345"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1663066129923981312",
+          "start": 0,
+          "username": "k1uchanQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127395258338316345",
+    "in_reply_to_user_id": "1663066129923981312",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127377740957671526",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@k1uchanQ 😺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T13:32:09.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:32:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127395258338316345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1663066129923981312",
+              "start": 0,
+              "username": "k1uchanQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127395258338316345",
+        "in_reply_to_user_id": "1663066129923981312",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127377740957671526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@k1uchanQ 😺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663066129923981312",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T12:22:32.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127377740957671526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127377740957671526",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127358769495752735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau ¿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127395258338316345",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 986,
+          "like_count": 17199,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 3266
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-29T06:14:23.000Z",
+        "description": "Twitter as Moments/aka 阿弃？/欸萌郎/🩵🩷🤍🩷🩵/hrt 26.10.17/生活日常/废话内容/技术分享/可能有负面情绪对不起/杂鱼 @qiuylove/大好き🥰 @zhweaa/请与我互动！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 80,
+                "username": "qiuylove"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "username": "zhweaa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hwfqaa",
+                "end": 23,
+                "expanded_url": "https://t.me/hwfqaa",
+                "start": 0,
+                "url": "https://t.co/1KFAclDeoG"
+              }
+            ]
+          }
+        },
+        "id": "1663066129923981312",
+        "is_identity_verified": true,
+        "location": "天津（现） / 厦门 / 苏州",
+        "most_recent_tweet_id": "2127389832867729624",
+        "name": "🍥きうちゃん🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663066129923981312/1791855100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125563073473978368/MV3IxcIZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9277,
+          "following_count": 1360,
+          "like_count": 241031,
+          "listed_count": 8,
+          "media_count": 1657,
+          "tweet_count": 11558
+        },
+        "url": "https://t.co/1KFAclDeoG",
+        "username": "k1uchanQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

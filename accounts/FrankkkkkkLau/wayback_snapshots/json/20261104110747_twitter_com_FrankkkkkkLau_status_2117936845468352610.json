@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117623269352144896",
+        "3_2117623260674215936",
+        "3_2117623292034965504"
+      ],
+      "media_source_tweet_id": [
+        "2117623305935131112",
+        "2117623305935131112",
+        "2117623305935131112"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2117936845468352610",
+    "created_at": "2026-11-04T11:07:47.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T12:07:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117936845468352610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1689465774350413824",
+          "start": 3,
+          "username": "rokedap50929384"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Test your Internet connection. Check your network performance with our Internet speed test. Powered by Cloudflare's global edge network.",
+          "display_url": "speed.cloudflare.com",
+          "end": 92,
+          "expanded_url": "https://speed.cloudflare.com",
+          "images": [
+            {
+              "height": 1322,
+              "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=orig",
+              "width": 2294
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 69,
+          "status": 200,
+          "title": "Internet Speed Test - Measure Network Performance | Cloudflare",
+          "unwound_url": "https://speed.cloudflare.com",
+          "url": "https://t.co/ECWBzrXPEu"
+        },
+        {
+          "display_url": "pic.x.com/iDIoOqRhtL",
+          "end": 116,
+          "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+          "media_key": "3_2117623269352144896",
+          "start": 93,
+          "url": "https://t.co/iDIoOqRhtL"
+        },
+        {
+          "display_url": "pic.x.com/iDIoOqRhtL",
+          "end": 116,
+          "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+          "media_key": "3_2117623260674215936",
+          "start": 93,
+          "url": "https://t.co/iDIoOqRhtL"
+        },
+        {
+          "display_url": "pic.x.com/iDIoOqRhtL",
+          "end": 116,
+          "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+          "media_key": "3_2117623292034965504",
+          "start": 93,
+          "url": "https://t.co/iDIoOqRhtL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117936845468352610",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117623269352144896"
+      },
+      {
+        "media_key": "3_2117623260674215936"
+      },
+      {
+        "media_key": "3_2117623292034965504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117623305935131112",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rokedap50929384: 永远不要使用浏览器内置翻译😨\n图1：Edge浏览器\n图2：谷歌浏览器\n图3：360浏览器\n网站：https://t.co/ECWBzrXPEu https://t.co/iDIoOqRhtL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 760,
+        "media_key": "3_2117623269352144896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNPJNHWAAA0wYk.jpg",
+        "width": 1080
+      },
+      {
+        "height": 773,
+        "media_key": "3_2117623260674215936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNPIsyXUAAc3xk.jpg",
+        "width": 1082
+      },
+      {
+        "height": 778,
+        "media_key": "3_2117623292034965504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNPKhnWYAAHxcm.jpg",
+        "width": 1299
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117623269352144896",
+            "3_2117623260674215936",
+            "3_2117623292034965504"
+          ],
+          "media_source_tweet_id": [
+            "2117623305935131112",
+            "2117623305935131112",
+            "2117623305935131112"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2117936845468352610",
+        "created_at": "2026-11-04T11:07:47.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:07:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117936845468352610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1689465774350413824",
+              "start": 3,
+              "username": "rokedap50929384"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Test your Internet connection. Check your network performance with our Internet speed test. Powered by Cloudflare's global edge network.",
+              "display_url": "speed.cloudflare.com",
+              "end": 92,
+              "expanded_url": "https://speed.cloudflare.com",
+              "images": [
+                {
+                  "height": 1322,
+                  "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=orig",
+                  "width": 2294
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 69,
+              "status": 200,
+              "title": "Internet Speed Test - Measure Network Performance | Cloudflare",
+              "unwound_url": "https://speed.cloudflare.com",
+              "url": "https://t.co/ECWBzrXPEu"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 116,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623269352144896",
+              "start": 93,
+              "url": "https://t.co/iDIoOqRhtL"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 116,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623260674215936",
+              "start": 93,
+              "url": "https://t.co/iDIoOqRhtL"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 116,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623292034965504",
+              "start": 93,
+              "url": "https://t.co/iDIoOqRhtL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117936845468352610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117623269352144896"
+          },
+          {
+            "media_key": "3_2117623260674215936"
+          },
+          {
+            "media_key": "3_2117623292034965504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117623305935131112",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rokedap50929384: 永远不要使用浏览器内置翻译😨\n图1：Edge浏览器\n图2：谷歌浏览器\n图3：360浏览器\n网站：https://t.co/ECWBzrXPEu https://t.co/iDIoOqRhtL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117623269352144896",
+            "3_2117623260674215936",
+            "3_2117623292034965504"
+          ]
+        },
+        "author_id": "1689465774350413824",
+        "conversation_id": "2117623305935131112",
+        "created_at": "2026-11-03T14:21:54.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:21:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117623305935131112"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Test your Internet connection. Check your network performance with our Internet speed test. Powered by Cloudflare's global edge network.",
+              "display_url": "speed.cloudflare.com",
+              "end": 71,
+              "expanded_url": "https://speed.cloudflare.com",
+              "images": [
+                {
+                  "height": 1322,
+                  "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=orig",
+                  "width": 2294
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116890926920724481/Nw3wu-fB?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 48,
+              "status": 200,
+              "title": "Internet Speed Test - Measure Network Performance | Cloudflare",
+              "unwound_url": "https://speed.cloudflare.com",
+              "url": "https://t.co/ECWBzrXPEu"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 95,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623269352144896",
+              "start": 72,
+              "url": "https://t.co/iDIoOqRhtL"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 95,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623260674215936",
+              "start": 72,
+              "url": "https://t.co/iDIoOqRhtL"
+            },
+            {
+              "display_url": "pic.x.com/iDIoOqRhtL",
+              "end": 95,
+              "expanded_url": "https://x.com/rokedap50929384/status/2117623305935131112/photo/1",
+              "media_key": "3_2117623292034965504",
+              "start": 72,
+              "url": "https://t.co/iDIoOqRhtL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117623305935131112",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117623269352144896"
+          },
+          {
+            "media_key": "3_2117623260674215936"
+          },
+          {
+            "media_key": "3_2117623292034965504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 11662,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "永远不要使用浏览器内置翻译😨\n图1：Edge浏览器\n图2：谷歌浏览器\n图3：360浏览器\n网站：https://t.co/ECWBzrXPEu https://t.co/iDIoOqRhtL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117936845468352610",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1226,
+          "following_count": 1021,
+          "like_count": 16110,
+          "listed_count": 1,
+          "media_count": 734,
+          "tweet_count": 2959
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T02:37:03.000Z",
+        "description": "",
+        "id": "1689465774350413824",
+        "is_identity_verified": false,
+        "location": "Xiangyang Liuji Airport",
+        "most_recent_tweet_id": "2117866844870922520",
+        "name": "Teditation",
+        "pinned_tweet_id": "2116899497284354451",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689465774350413824/1793542852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941854505139666944/SnLLEz5I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 58,
+          "like_count": 86,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "rokedap50929384",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

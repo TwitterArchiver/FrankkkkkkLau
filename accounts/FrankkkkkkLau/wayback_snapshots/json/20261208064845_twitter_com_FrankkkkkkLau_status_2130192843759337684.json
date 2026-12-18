@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2130141617189515264",
+    "created_at": "2026-12-08T06:48:45.000Z",
+    "display_text_range": [
+      14,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:48:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130192843759337684"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1802704441961017344",
+          "start": 0,
+          "username": "misumikaede3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130192843759337684",
+    "in_reply_to_user_id": "1802704441961017344",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130192485272133883",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@misumikaede3 😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2130141617189515264",
+        "created_at": "2026-12-08T06:48:45.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:48:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130192843759337684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1802704441961017344",
+              "start": 0,
+              "username": "misumikaede3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130192843759337684",
+        "in_reply_to_user_id": "1802704441961017344",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130192485272133883",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misumikaede3 😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802704441961017344",
+        "conversation_id": "2130141617189515264",
+        "created_at": "2026-12-08T06:47:20.000Z",
+        "display_text_range": [
+          31,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:47:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130192485272133883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 30,
+              "id": "1452704189709176832",
+              "start": 15,
+              "username": "Ren_LinshiJidi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130192485272133883",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130178320478453840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau @Ren_LinshiJidi 拿郊狼电我🥵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2130192843759337684",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 997,
+          "like_count": 17849,
+          "listed_count": 2,
+          "media_count": 832,
+          "tweet_count": 3415
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T14:06:56.000Z",
+        "description": "20+ AuDHD BPD🌪️ enby 🍥 2025.11.14 oder💊\n精神状态奇异 政治倾向奇特 想成为不走极端的人\n🐱：@bolckAshley @RenChanXoX @kurokisama_TvT @whw8964001 @Science_010",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "bolckAshley"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "RenChanXoX"
+              },
+              {
+                "end": 106,
+                "start": 91,
+                "username": "kurokisama_TvT"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "whw8964001"
+              },
+              {
+                "end": 131,
+                "start": 119,
+                "username": "Science_010"
+              }
+            ]
+          }
+        },
+        "id": "1802704441961017344",
+        "is_identity_verified": false,
+        "location": "燃素与以太之地",
+        "most_recent_tweet_id": "2130192485272133883",
+        "name": "三角枫🏳️‍⚧️#井宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802704441961017344/1780659040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128861710715174912/u9J4lV7V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2063,
+          "following_count": 1478,
+          "like_count": 48302,
+          "listed_count": 6,
+          "media_count": 495,
+          "tweet_count": 16335
+        },
+        "url": "",
+        "username": "misumikaede3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

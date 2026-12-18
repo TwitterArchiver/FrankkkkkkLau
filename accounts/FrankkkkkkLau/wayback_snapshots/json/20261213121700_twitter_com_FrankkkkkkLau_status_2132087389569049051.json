@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132087382052900864"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2132087389569049051",
+    "created_at": "2026-12-13T12:17:00.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T13:17:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132087389569049051"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/bS2QPseZHr",
+          "end": 44,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2132087389569049051/photo/1",
+          "media_key": "3_2132087382052900864",
+          "start": 21,
+          "url": "https://t.co/bS2QPseZHr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132087389569049051",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132087382052900864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这就是我们比利比利46k播放的优质视频吗 https://t.co/bS2QPseZHr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 807,
+        "media_key": "3_2132087382052900864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZayLX1bEAAJqbg.jpg",
+        "width": 606
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132087382052900864"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2132087389569049051",
+        "created_at": "2026-12-13T12:17:00.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132087389569049051"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bS2QPseZHr",
+              "end": 44,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2132087389569049051/photo/1",
+              "media_key": "3_2132087382052900864",
+              "start": 21,
+              "url": "https://t.co/bS2QPseZHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132087389569049051",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132087382052900864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这就是我们比利比利46k播放的优质视频吗 https://t.co/bS2QPseZHr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2132087389569049051",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1008,
+          "like_count": 18306,
+          "listed_count": 2,
+          "media_count": 846,
+          "tweet_count": 3509
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

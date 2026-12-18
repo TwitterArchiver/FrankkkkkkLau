@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2124009918181368006",
+    "created_at": "2026-11-21T05:22:20.000Z",
+    "display_text_range": [
+      16,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:22:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124010503248965844"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1824294764965138433",
+          "start": 0,
+          "username": "SLeeKPdistance"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124010503248965844",
+    "in_reply_to_user_id": "1824294764965138433",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124010202194497636",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@SLeeKPdistance 可是我用的是WARP出口的假南极节点哎"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2124010202194497636].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2124010202194497636",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2124010202194497636"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2124009918181368006",
+        "created_at": "2026-11-21T05:22:20.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:22:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124010503248965844"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1824294764965138433",
+              "start": 0,
+              "username": "SLeeKPdistance"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124010503248965844",
+        "in_reply_to_user_id": "1824294764965138433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124010202194497636",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SLeeKPdistance 可是我用的是WARP出口的假南极节点哎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2124010503248965844",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1240,
+          "following_count": 998,
+          "like_count": 16717,
+          "listed_count": 1,
+          "media_count": 775,
+          "tweet_count": 3111
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T03:59:17.000Z",
+        "description": "AI-pamine Fasting | Foot Appraiser | Script Kiddie | Chewphobia",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "me.niubi.online",
+                "end": 23,
+                "expanded_url": "https://me.niubi.online/",
+                "start": 0,
+                "url": "https://t.co/F9PLZ1aUem"
+              }
+            ]
+          }
+        },
+        "id": "1824294764965138433",
+        "is_identity_verified": false,
+        "location": "Bencoolen",
+        "most_recent_tweet_id": "2109183607629832666",
+        "name": "S Lee",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824294764965138433/1740283931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015858818551578625/8H6xdbTn_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 886,
+          "like_count": 29833,
+          "listed_count": 0,
+          "media_count": 1295,
+          "tweet_count": 2712
+        },
+        "url": "https://t.co/F9PLZ1aUem",
+        "username": "SLeeKPdistance",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

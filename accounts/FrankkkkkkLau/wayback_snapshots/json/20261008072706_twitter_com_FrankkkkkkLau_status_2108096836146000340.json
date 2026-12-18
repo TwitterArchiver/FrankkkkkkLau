@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2108091945524543937",
+    "created_at": "2026-10-08T07:27:06.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T08:27:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108096836146000340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "759637054435110912",
+          "start": 0,
+          "username": "nebulucia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108096836146000340",
+    "in_reply_to_user_id": "759637054435110912",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108093179698500075",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nebulucia 👁️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2108091945524543937",
+        "created_at": "2026-10-08T07:27:06.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:27:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108096836146000340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "759637054435110912",
+              "start": 0,
+              "username": "nebulucia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108096836146000340",
+        "in_reply_to_user_id": "759637054435110912",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108093179698500075",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nebulucia 👁️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "759637054435110912",
+        "conversation_id": "2108091945524543937",
+        "created_at": "2026-10-08T07:12:35.000Z",
+        "display_text_range": [
+          14,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108093179698500075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1643259545324756992",
+              "start": 0,
+              "username": "RainePlayBoy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108093179698500075",
+        "in_reply_to_user_id": "1643259545324756992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108091945524543937",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainePlayBoy 是、是的…♡我想睡覺！ 我真的想睡覺！ 快把您柔軟的大枕頭給我…好想要…想要睡覺…♡嗚嗚、不行了，我已經變成不睡覺就不行的笨蛋了……啊啊♡好喜歡♡軟軟的被子…是、白天也想睡覺，什麼時候都想睡覺，除了睡覺已經什麼都想不了了…♡最喜歡的就是…枕頭♡幾個小時之類的，根本滿足不了…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2108096836146000340",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 1137,
+          "like_count": 15030,
+          "listed_count": 1,
+          "media_count": 671,
+          "tweet_count": 2755
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "曾是澳留一枚｜資訊安全｜攝影｜旅行｜生活紀錄\n\nCyberSecurity｜Photograph📷｜Wanderlust✈️｜Life Journal 在陌生的城市裡尋找熟悉的自己。\n\n「主業是計畫旅行，副業是應付生活。🤣」",
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2108096475133792391",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1670507232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 392,
+          "like_count": 2717,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 1585
+        },
+        "url": "",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-04T14:29:54.000Z",
+        "description": "雨学➡️消费=投资=以贩养吸/骚B傻B=流量/经济情绪性价值=社交/心理学激素商业用法等理论创始人，擅长多巴胺与“雌竞”赚钱打法：两性、游戏、网文、Web3美股 | MBTI：INFJ 丨男女对立＜健身跳蛋飞机杯",
+        "id": "1643259545324756992",
+        "is_identity_verified": false,
+        "location": "Your Heart",
+        "most_recent_tweet_id": "2108094760078696808",
+        "name": "RainePlay(雨学)",
+        "pinned_tweet_id": "2107041576128262584",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105465398263209984/WCc_3FwV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3150,
+          "following_count": 2587,
+          "like_count": 11232,
+          "listed_count": 1,
+          "media_count": 488,
+          "tweet_count": 6946
+        },
+        "url": "",
+        "username": "RainePlayBoy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

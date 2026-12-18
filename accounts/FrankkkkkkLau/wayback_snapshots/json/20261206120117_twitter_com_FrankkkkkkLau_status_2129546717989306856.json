@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129546705129627648"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129542008230297958",
+    "created_at": "2026-12-06T12:01:17.000Z",
+    "display_text_range": [
+      16,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:01:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129546717989306856"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1689465774350413824",
+          "start": 0,
+          "username": "rokedap50929384"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nRpUVCWKDm",
+          "end": 40,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2129546717989306856/photo/1",
+          "media_key": "3_2129546705129627648",
+          "start": 17,
+          "url": "https://t.co/nRpUVCWKDm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129546717989306856",
+    "in_reply_to_user_id": "1689465774350413824",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2129546705129627648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129542008230297958",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rokedap50929384 https://t.co/nRpUVCWKDm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "3_2129546705129627648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2rcgva4AAW95e.png",
+        "width": 300
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129546705129627648"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129542008230297958",
+        "created_at": "2026-12-06T12:01:17.000Z",
+        "display_text_range": [
+          16,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:01:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129546717989306856"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1689465774350413824",
+              "start": 0,
+              "username": "rokedap50929384"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nRpUVCWKDm",
+              "end": 40,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2129546717989306856/photo/1",
+              "media_key": "3_2129546705129627648",
+              "start": 17,
+              "url": "https://t.co/nRpUVCWKDm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129546717989306856",
+        "in_reply_to_user_id": "1689465774350413824",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129546705129627648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129542008230297958",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rokedap50929384 https://t.co/nRpUVCWKDm"
+      },
+      {
+        "article": {
+          "plain_text": "",
+          "preview_text": "​​",
+          "title": "​"
+        },
+        "attachments": {},
+        "author_id": "1689465774350413824",
+        "conversation_id": "2129542008230297958",
+        "created_at": "2026-12-06T11:42:34.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129542008230297958"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2129…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2129238519101177856",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2129238519101177856",
+              "url": "https://t.co/lUZvtm9QlA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129542008230297958",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/lUZvtm9QlA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129546717989306856",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 992,
+          "like_count": 17580,
+          "listed_count": 2,
+          "media_count": 822,
+          "tweet_count": 3358
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T02:37:03.000Z",
+        "description": "",
+        "id": "1689465774350413824",
+        "is_identity_verified": false,
+        "location": "Tianhe Airport",
+        "most_recent_tweet_id": "2129542008230297958",
+        "name": "Ted",
+        "pinned_tweet_id": "2116899497284354451",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689465774350413824/1793542852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941854505139666944/SnLLEz5I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 71,
+          "like_count": 317,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 140
+        },
+        "url": "",
+        "username": "rokedap50929384",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2125145590908780826",
+    "created_at": "2026-11-25T10:38:20.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:38:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125539578157441512"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1202911371521744898",
+          "start": 0,
+          "username": "wai__tung"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125539578157441512",
+    "in_reply_to_user_id": "1202911371521744898",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125539418249552254",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@wai__tung 这是什"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2125145590908780826",
+        "created_at": "2026-11-25T10:38:20.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125539578157441512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1202911371521744898",
+              "start": 0,
+              "username": "wai__tung"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125539578157441512",
+        "in_reply_to_user_id": "1202911371521744898",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125539418249552254",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@wai__tung 这是什"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1202911371521744898",
+        "conversation_id": "2125145590908780826",
+        "created_at": "2026-11-25T10:37:42.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:37:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125539418249552254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125539418249552254",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125145590908780826",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 扬帆水晶"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2125539578157441512",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1237,
+          "following_count": 987,
+          "like_count": 16925,
+          "listed_count": 2,
+          "media_count": 790,
+          "tweet_count": 3180
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-06T11:23:42.000Z",
+        "description": "23级计科本科在读\nAMAB/🌈/infp\n比较社恐，欢迎主动来找我聊天和交朋友哦\n欢迎点击下方链接访问我的博客",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.hltt.online/?utm_source=xp…",
+                "end": 23,
+                "expanded_url": "https://blog.hltt.online?utm_source=xprofile",
+                "start": 0,
+                "url": "https://t.co/Sx21Nui7l4"
+              }
+            ]
+          }
+        },
+        "id": "1202911371521744898",
+        "is_identity_verified": false,
+        "location": "🏫海淀",
+        "most_recent_tweet_id": "2125539418249552254",
+        "name": "惠通",
+        "pinned_tweet_id": "2116167880849174637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1202911371521744898/1787316246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1362356059856232448/smupo3Ly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 284,
+          "like_count": 4170,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 543
+        },
+        "url": "https://t.co/Sx21Nui7l4",
+        "username": "wai__tung",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

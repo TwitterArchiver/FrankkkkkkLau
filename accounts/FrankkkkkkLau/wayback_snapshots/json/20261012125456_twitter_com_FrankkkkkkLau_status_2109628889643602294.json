@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2109621477062652199",
+    "created_at": "2026-10-12T12:54:56.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T13:54:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109628889643602294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2012788392409628672",
+          "start": 0,
+          "username": "taiwanese_1210"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109628889643602294",
+    "in_reply_to_user_id": "2012788392409628672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109621477062652199",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@taiwanese_1210 学姐我喜欢你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1338,
+        "media_key": "3_2109621467029901312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbhjAjbEAA-e-q.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2109621477062652199",
+        "created_at": "2026-10-12T12:54:56.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109628889643602294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2012788392409628672",
+              "start": 0,
+              "username": "taiwanese_1210"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109628889643602294",
+        "in_reply_to_user_id": "2012788392409628672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109621477062652199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taiwanese_1210 学姐我喜欢你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109621467029901312"
+          ]
+        },
+        "author_id": "2012788392409628672",
+        "conversation_id": "2109621477062652199",
+        "created_at": "2026-10-12T12:25:29.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:25:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109621477062652199"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/p1he1bK2kw",
+              "end": 30,
+              "expanded_url": "https://x.com/taiwanese_1210/status/2109621477062652199/photo/1",
+              "media_key": "3_2109621467029901312",
+              "start": 7,
+              "url": "https://t.co/p1he1bK2kw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109621477062652199",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109621467029901312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "這對嗎🤔🤔🤔 https://t.co/p1he1bK2kw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2109628889643602294",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1139,
+          "like_count": 15225,
+          "listed_count": 1,
+          "media_count": 683,
+          "tweet_count": 2794
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T07:25:35.000Z",
+        "description": "友同友跨不翻車｜不鑑政（應該）｜生產日期2010.12.10｜高一｜中英皆可🇹🇼🇨🇳🇬🇧🇺🇸｜日本語學習中🇯🇵｜性別認同&性取向探索中⋯⋯\n歡迎互fo喵😊😊😊",
+        "id": "2012788392409628672",
+        "is_identity_verified": false,
+        "location": "中華民國台灣 / Taiwan R.O.C",
+        "most_recent_tweet_id": "2109627399554097251",
+        "name": "Taiwanese",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012788392409628672/1789118070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012904242114101250/n4ss6qJz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 570,
+          "following_count": 4698,
+          "like_count": 37026,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 620
+        },
+        "url": "",
+        "username": "taiwanese_1210",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

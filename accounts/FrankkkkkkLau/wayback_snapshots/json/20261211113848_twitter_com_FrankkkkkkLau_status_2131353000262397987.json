@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131187921130848608",
+    "created_at": "2026-12-11T11:38:48.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T12:38:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131353000262397987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2098009938333450242",
+          "start": 0,
+          "username": "lris8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131353000262397987",
+    "in_reply_to_user_id": "2098009938333450242",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131187921130848608",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lris8964 可能不拥护的大部分润去欧洲了😿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131187921130848608",
+        "created_at": "2026-12-11T11:38:48.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T12:38:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131353000262397987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2098009938333450242",
+              "start": 0,
+              "username": "lris8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131353000262397987",
+        "in_reply_to_user_id": "2098009938333450242",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131187921130848608",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lris8964 可能不拥护的大部分润去欧洲了😿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098009938333450242",
+        "conversation_id": "2131187921130848608",
+        "created_at": "2026-12-11T00:42:50.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T01:42:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131187921130848608"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131187921130848608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 51168,
+          "like_count": 555,
+          "quote_count": 2,
+          "reply_count": 35,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "澳门人为什么这么拥护中共，如果中共给所有人年年大撒币，不限制言论自由，护照免签大多数发达国家，那谁会讨厌中共呢，这就是澳门现状🥺🥺🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131353000262397987",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 1007,
+          "like_count": 18154,
+          "listed_count": 2,
+          "media_count": 841,
+          "tweet_count": 3472
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T11:26:50.000Z",
+        "description": "08/男/infp，自由派，看成分回fo，粉红战狼请远离我（8964不代表任何立场，防搬运）",
+        "id": "2098009938333450242",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131353015441621046",
+        "name": "Nore lris",
+        "pinned_tweet_id": "2131191668015780088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098009938333450242/1796943640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130569216332009472/YrIzpLgv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 267,
+          "like_count": 3469,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 736
+        },
+        "url": "",
+        "username": "lris8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

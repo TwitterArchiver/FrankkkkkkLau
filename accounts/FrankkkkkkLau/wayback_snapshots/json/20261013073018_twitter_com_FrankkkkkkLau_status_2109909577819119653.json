@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2109909577819119653",
+    "created_at": "2026-10-13T07:30:18.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:30:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109909577819119653"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "打機&嘗試炒作(?)",
+          "display_url": "x.com/i/broadcasts/1…",
+          "end": 38,
+          "expanded_url": "https://x.com/i/broadcasts/1DGleVgvEPOJL",
+          "images": [
+            {
+              "height": 1440,
+              "url": "https://pbs.twimg.com/news_img/2109909581333938176/Xdcnvv7l?format=jpg&name=orig",
+              "width": 2560
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109909581333938176/Xdcnvv7l?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 15,
+          "status": 200,
+          "title": "⏚FrankLau⏚",
+          "unwound_url": "https://x.com/i/broadcasts/1DGleVgvEPOJL",
+          "url": "https://t.co/YtntqSGSLO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109909577819119653",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "游玩某四字游戏中，少话；；； https://t.co/YtntqSGSLO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2109909577819119653",
+        "created_at": "2026-10-13T07:30:18.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:30:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109909577819119653"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "打機&嘗試炒作(?)",
+              "display_url": "x.com/i/broadcasts/1…",
+              "end": 38,
+              "expanded_url": "https://x.com/i/broadcasts/1DGleVgvEPOJL",
+              "images": [
+                {
+                  "height": 1440,
+                  "url": "https://pbs.twimg.com/news_img/2109909581333938176/Xdcnvv7l?format=jpg&name=orig",
+                  "width": 2560
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109909581333938176/Xdcnvv7l?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 15,
+              "status": 200,
+              "title": "⏚FrankLau⏚",
+              "unwound_url": "https://x.com/i/broadcasts/1DGleVgvEPOJL",
+              "url": "https://t.co/YtntqSGSLO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109909577819119653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "游玩某四字游戏中，少话；；； https://t.co/YtntqSGSLO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2109909577819119653",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1139,
+          "like_count": 15244,
+          "listed_count": 1,
+          "media_count": 683,
+          "tweet_count": 2795
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

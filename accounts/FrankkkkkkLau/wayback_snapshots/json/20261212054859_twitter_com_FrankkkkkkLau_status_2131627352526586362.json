@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131606274190274862",
+    "created_at": "2026-12-12T05:48:59.000Z",
+    "display_text_range": [
+      17,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T06:48:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131627352526586362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2031560806563987456",
+          "start": 0,
+          "username": "hitorinchinchin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131627352526586362",
+    "in_reply_to_user_id": "2031560806563987456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131626915257831805",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@hitorinchinchin 因为我是Debian真爱粉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131606274190274862",
+        "created_at": "2026-12-12T05:48:59.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:48:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131627352526586362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2031560806563987456",
+              "start": 0,
+              "username": "hitorinchinchin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131627352526586362",
+        "in_reply_to_user_id": "2031560806563987456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131626915257831805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@hitorinchinchin 因为我是Debian真爱粉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031560806563987456",
+        "conversation_id": "2131606274190274862",
+        "created_at": "2026-12-12T05:47:14.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:47:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131626915257831805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131626915257831805",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131606274190274862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 为什么你买了这么多的debian安装盘？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131627352526586362",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1006,
+          "like_count": 18219,
+          "listed_count": 2,
+          "media_count": 844,
+          "tweet_count": 3490
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-11T02:43:17.000Z",
+        "description": "I am a disciple of Turing, yet I was chosen by Von Neumann.",
+        "id": "2031560806563987456",
+        "is_identity_verified": false,
+        "location": "16777472",
+        "most_recent_tweet_id": "2131626915257831805",
+        "name": "Hitorin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031560806563987456/1789737348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125051626297929728/6Do4A-6f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 164,
+          "like_count": 547,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 765
+        },
+        "url": "",
+        "username": "hitorinchinchin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

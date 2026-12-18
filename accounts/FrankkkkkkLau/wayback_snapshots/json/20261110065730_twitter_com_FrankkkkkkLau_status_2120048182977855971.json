@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120047040097026048"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2120048182977855971",
+    "created_at": "2026-11-10T06:57:30.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T07:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120048182977855971"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fpsvZd0TTq",
+          "end": 166,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2120048182977855971/photo/1",
+          "media_key": "3_2120047040097026048",
+          "start": 143,
+          "url": "https://t.co/fpsvZd0TTq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120048182977855971",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120047040097026048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "建议推友们分享B站视频的时候尽量不要用短链接，b23短链带有追踪参数，而且一年后链接会失效。如果觉得www[.]bilibili[.]com太长的话可以手动改成b23[.]tv/BV17x411w7KC或b23[.]tv/av170001这样的格式，可以正常访问，也不用担心隐私泄露。 https://t.co/fpsvZd0TTq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 587,
+        "media_key": "3_2120047040097026048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvrjOwaAAAyyLO.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120047040097026048"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2120048182977855971",
+        "created_at": "2026-11-10T06:57:30.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120048182977855971"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fpsvZd0TTq",
+              "end": 166,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2120048182977855971/photo/1",
+              "media_key": "3_2120047040097026048",
+              "start": 143,
+              "url": "https://t.co/fpsvZd0TTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120048182977855971",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120047040097026048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "建议推友们分享B站视频的时候尽量不要用短链接，b23短链带有追踪参数，而且一年后链接会失效。如果觉得www[.]bilibili[.]com太长的话可以手动改成b23[.]tv/BV17x411w7KC或b23[.]tv/av170001这样的格式，可以正常访问，也不用担心隐私泄露。 https://t.co/fpsvZd0TTq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2120048182977855971",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 998,
+          "like_count": 16388,
+          "listed_count": 1,
+          "media_count": 752,
+          "tweet_count": 3022
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

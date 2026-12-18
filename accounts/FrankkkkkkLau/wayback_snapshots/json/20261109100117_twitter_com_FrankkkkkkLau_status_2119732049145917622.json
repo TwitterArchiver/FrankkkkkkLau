@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2119732049145917622",
+    "created_at": "2026-11-09T10:01:17.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T11:01:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119732049145917622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "52660746",
+          "start": 3,
+          "username": "Israel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119732049145917622",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1432
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119422939015815232",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Israel: Contrary to popular belief, Israel does not control the weather."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2119732049145917622",
+        "created_at": "2026-11-09T10:01:17.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:01:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119732049145917622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "52660746",
+              "start": 3,
+              "username": "Israel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119732049145917622",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1432
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119422939015815232",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Israel: Contrary to popular belief, Israel does not control the weather."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "52660746",
+        "conversation_id": "2119422939015815232",
+        "created_at": "2026-11-08T13:33:00.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119422939015815232"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119422939015815232",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1873,
+          "impression_count": 2481877,
+          "like_count": 18384,
+          "quote_count": 1082,
+          "reply_count": 2198,
+          "retweet_count": 1432
+        },
+        "reply_settings": "everyone",
+        "text": "Contrary to popular belief, Israel does not control the weather."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2119732049145917622",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1230,
+          "following_count": 1001,
+          "like_count": 16333,
+          "listed_count": 1,
+          "media_count": 748,
+          "tweet_count": 3009
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1587900251540791304/OwWylh5s_bigger.jpg",
+          "description": "Israel Foreign Ministry",
+          "url": "https://twitter.com/IsraelMFA",
+          "user_id": [
+            "85796380"
+          ]
+        },
+        "created_at": "2009-07-01T07:15:30.000Z",
+        "description": "Israel’s official X account. Run by @IsraelMFA team.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 36,
+                "username": "IsraelMFA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mfa.gov.il",
+                "end": 23,
+                "expanded_url": "http://www.mfa.gov.il",
+                "start": 0,
+                "url": "https://t.co/0hRl8EN3h2"
+              }
+            ]
+          }
+        },
+        "id": "52660746",
+        "is_identity_verified": false,
+        "location": "Jerusalem, Israel",
+        "most_recent_tweet_id": "2119550781443776613",
+        "name": "Israel ישראל",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/52660746/1769500957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115356189143769088/Nz8ary2R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1879371,
+          "following_count": 5057,
+          "like_count": 7258,
+          "listed_count": 7822,
+          "media_count": 12706,
+          "tweet_count": 42199
+        },
+        "url": "https://t.co/0hRl8EN3h2",
+        "username": "Israel",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

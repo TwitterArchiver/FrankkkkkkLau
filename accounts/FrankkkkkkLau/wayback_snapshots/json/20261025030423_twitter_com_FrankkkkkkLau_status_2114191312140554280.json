@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2114040490484281425",
+    "created_at": "2026-10-25T03:04:23.000Z",
+    "display_text_range": [
+      17,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T04:04:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114191312140554280"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2031560806563987456",
+          "start": 0,
+          "username": "hitorinchinchin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114191312140554280",
+    "in_reply_to_user_id": "2031560806563987456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114049496044957807",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hitorinchinchin 主要我现在这条宽带不用自己花钱\n话说其实我有点想要联通商宽(?)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2114040490484281425",
+        "created_at": "2026-10-25T03:04:23.000Z",
+        "display_text_range": [
+          17,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:04:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114191312140554280"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2031560806563987456",
+              "start": 0,
+              "username": "hitorinchinchin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114191312140554280",
+        "in_reply_to_user_id": "2031560806563987456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114049496044957807",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hitorinchinchin 主要我现在这条宽带不用自己花钱\n话说其实我有点想要联通商宽(?)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031560806563987456",
+        "conversation_id": "2114040490484281425",
+        "created_at": "2026-10-24T17:40:51.000Z",
+        "display_text_range": [
+          25,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:40:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114049496044957807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 24,
+              "id": "2008360423771316224",
+              "start": 15,
+              "username": "Konizaza"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114049496044957807",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114045869318410564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau @Konizaza 联通不是宽带超便宜吗？去本省的联通贴吧看看好价。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2114191312140554280",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1219,
+          "following_count": 1021,
+          "like_count": 15781,
+          "listed_count": 1,
+          "media_count": 714,
+          "tweet_count": 2891
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-11T02:43:17.000Z",
+        "description": "I am a disciple of Turing, yet I was chosen by Von Neumann.",
+        "id": "2031560806563987456",
+        "is_identity_verified": false,
+        "location": "16777472",
+        "most_recent_tweet_id": "2114049496044957807",
+        "name": "Hitorin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031560806563987456/1789737348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101952417973809152/O8rsVXeC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 152,
+          "like_count": 430,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 655
+        },
+        "url": "",
+        "username": "hitorinchinchin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

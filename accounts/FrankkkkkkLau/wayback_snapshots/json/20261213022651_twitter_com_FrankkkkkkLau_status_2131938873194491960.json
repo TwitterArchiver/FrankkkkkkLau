@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131798653635563788",
+    "created_at": "2026-12-13T02:26:51.000Z",
+    "display_text_range": [
+      22,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T03:26:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131938873194491960"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1567670093550858242",
+          "start": 0,
+          "username": "ATRI_5201314"
+        },
+        {
+          "end": 21,
+          "id": "1902568136450424832",
+          "start": 14,
+          "username": "aoim33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131938873194491960",
+    "in_reply_to_user_id": "1567670093550858242",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131805378526781656",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ATRI_5201314 @aoim33 前段时间陆抖也有人玩这个梗））"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131798653635563788",
+        "created_at": "2026-12-13T02:26:51.000Z",
+        "display_text_range": [
+          22,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:26:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131938873194491960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1567670093550858242",
+              "start": 0,
+              "username": "ATRI_5201314"
+            },
+            {
+              "end": 21,
+              "id": "1902568136450424832",
+              "start": 14,
+              "username": "aoim33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131938873194491960",
+        "in_reply_to_user_id": "1567670093550858242",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131805378526781656",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ATRI_5201314 @aoim33 前段时间陆抖也有人玩这个梗））"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567670093550858242",
+        "conversation_id": "2131798653635563788",
+        "created_at": "2026-12-12T17:36:23.000Z",
+        "display_text_range": [
+          8,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T18:36:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131805378526781656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1902568136450424832",
+              "start": 0,
+              "username": "aoim33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131805378526781656",
+        "in_reply_to_user_id": "1902568136450424832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131798653635563788",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aoim33 屌，你又唔係港澳讀書，點解你甘識嘅？😰😰😰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131938873194491960",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1007,
+          "like_count": 18284,
+          "listed_count": 2,
+          "media_count": 845,
+          "tweet_count": 3503
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-08T00:24:28.000Z",
+        "description": "破產 IDC 老闆/二次元阿宅/小藥娘\nMandarin/Cantonese/English/ 歡迎向我投喂IT問題\n關注咗咁多小男娘同小藥娘，結果自己就變成小藥娘喇\n你睇嗰個通天嘅巨塔，每時每刻都有人往下跳。 我細個時唔明，以為嗰個係雪花。",
+        "id": "1567670093550858242",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2131924618349097363",
+        "name": "往生堂贵宾一位",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567670093550858242/1763626338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991419441511559171/3RprTY8z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 310,
+          "following_count": 124,
+          "like_count": 11312,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 1402
+        },
+        "url": "",
+        "username": "ATRI_5201314",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T03:49:39.000Z",
+        "description": "🧊 / 打音游但不混圈 / @supernovaArcaea 中国区宣传总役/ aoimsmi@outlook.com / 高中学段自由教师 / stemΛ.一期生 🇬🇧 🇯🇵 / Discord 服务器 ⬇️ / @aoim31 / 原神 zzz 復帰勢 / 长期招收英日语生 / 赞赏码在亮点",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 14,
+                "username": "supernovaArcaea"
+              },
+              {
+                "end": 115,
+                "start": 108,
+                "username": "aoim31"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/Zfy3pmUCuB",
+                "end": 23,
+                "expanded_url": "https://discord.gg/Zfy3pmUCuB",
+                "start": 0,
+                "url": "https://t.co/eE8boRLny7"
+              }
+            ]
+          }
+        },
+        "id": "1902568136450424832",
+        "is_identity_verified": true,
+        "location": "杭州 / 温州 / 上海",
+        "most_recent_tweet_id": "2131932657571537085",
+        "name": "Aoi M",
+        "pinned_tweet_id": "2067301620720030139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902568136450424832/1796968112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131264855474892800/C-2kmrzC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7584,
+          "following_count": 3722,
+          "like_count": 80101,
+          "listed_count": 25,
+          "media_count": 5180,
+          "tweet_count": 19382
+        },
+        "url": "https://t.co/eE8boRLny7",
+        "username": "aoim33",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

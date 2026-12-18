@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126338919415603200"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126339109895766183",
+    "created_at": "2026-11-27T15:35:23.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:35:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126339109895766183"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hjfNEZKnKM",
+          "end": 32,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2126339109895766183/photo/1",
+          "media_key": "3_2126338919415603200",
+          "start": 9,
+          "url": "https://t.co/hjfNEZKnKM"
+        },
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2115705199255789594",
+          "start": 33,
+          "url": "https://t.co/HJrthZv9wh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126339109895766183",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126338919415603200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115705199255789594",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "野蛮加速器，，， https://t.co/hjfNEZKnKM https://t.co/HJrthZv9wh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2126338919415603200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJF-zva4AASUBj.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115704912562528256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx-aJLWoAArM5g.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126338919415603200"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126339109895766183",
+        "created_at": "2026-11-27T15:35:23.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:35:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126339109895766183"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hjfNEZKnKM",
+              "end": 32,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2126339109895766183/photo/1",
+              "media_key": "3_2126338919415603200",
+              "start": 9,
+              "url": "https://t.co/hjfNEZKnKM"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2115705199255789594",
+              "start": 33,
+              "url": "https://t.co/HJrthZv9wh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126339109895766183",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126338919415603200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115705199255789594",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "野蛮加速器，，， https://t.co/hjfNEZKnKM https://t.co/HJrthZv9wh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115704912562528256"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115705199255789594",
+        "created_at": "2026-10-29T07:20:02.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:20:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115705199255789594"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hwWAAQrDNa",
+              "end": 46,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2115705199255789594/photo/1",
+              "media_key": "3_2115704912562528256",
+              "start": 23,
+              "url": "https://t.co/hwWAAQrDNa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115705199255789594",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115704912562528256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 500,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刷视频用的节点没炸但是打游戏用的加速器炸了🥶 https://t.co/hwWAAQrDNa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2126339109895766183",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 984,
+          "like_count": 17031,
+          "listed_count": 2,
+          "media_count": 794,
+          "tweet_count": 3205
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

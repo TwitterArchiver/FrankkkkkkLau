@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2121895371089891328"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2121891580219101666",
+    "created_at": "2026-11-15T09:17:38.000Z",
+    "display_text_range": [
+      14,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T10:17:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121895391549587498"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1953393801340575744",
+          "start": 0,
+          "username": "n473428097803"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gkAbeKgLP7",
+          "end": 38,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2121895391549587498/photo/1",
+          "media_key": "16_2121895371089891328",
+          "start": 15,
+          "url": "https://t.co/gkAbeKgLP7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121895391549587498",
+    "in_reply_to_user_id": "1953393801340575744",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2121895371089891328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121894307573776421",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@n473428097803 https://t.co/gkAbeKgLP7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 128,
+        "media_key": "16_2121895371089891328",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXJ8mQRb0AAQZYQ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXJ8mQRb0AAQZYQ.mp4"
+          }
+        ],
+        "width": 228
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121895371089891328"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2121891580219101666",
+        "created_at": "2026-11-15T09:17:38.000Z",
+        "display_text_range": [
+          14,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:17:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121895391549587498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1953393801340575744",
+              "start": 0,
+              "username": "n473428097803"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gkAbeKgLP7",
+              "end": 38,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2121895391549587498/photo/1",
+              "media_key": "16_2121895371089891328",
+              "start": 15,
+              "url": "https://t.co/gkAbeKgLP7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121895391549587498",
+        "in_reply_to_user_id": "1953393801340575744",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2121895371089891328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121894307573776421",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@n473428097803 https://t.co/gkAbeKgLP7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1953393801340575744",
+        "conversation_id": "2121891580219101666",
+        "created_at": "2026-11-15T09:13:20.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:13:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121894307573776421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121894307573776421",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121891580219101666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 其实用的是🌞通话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2121895391549587498",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1238,
+          "following_count": 1004,
+          "like_count": 16587,
+          "listed_count": 1,
+          "media_count": 765,
+          "tweet_count": 3073
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T09:52:50.000Z",
+        "description": "正处于破产边缘,希望好心人能送我一个codex😍\n\nStudent. Coder. Maker.\n网络路由 / 硬件改造 /业余电工\n日本語勉強中✍️\nNo English😵‍💫\n虽然不懂代码,但是可以找我咨询一些关于线路vps、Xray管之类的\n玩过很多种类的VPS,对于线路有过深入研究🤔",
+        "id": "1953393801340575744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121894307573776421",
+        "name": "skth",
+        "pinned_tweet_id": "2098835016910577770",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953393801340575744/1792081590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958218963021893632/IQwGIsj8_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 116,
+          "like_count": 1897,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 568
+        },
+        "url": "",
+        "username": "n473428097803",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

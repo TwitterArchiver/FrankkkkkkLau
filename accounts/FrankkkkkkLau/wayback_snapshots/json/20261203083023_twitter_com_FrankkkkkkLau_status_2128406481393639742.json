@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128405842882142209"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2128406481393639742",
+    "created_at": "2026-12-03T08:30:23.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:30:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128406481393639742"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/I9HzI0Y7ud",
+          "end": 23,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2128406481393639742/photo/1",
+          "media_key": "3_2128405842882142209",
+          "start": 0,
+          "url": "https://t.co/I9HzI0Y7ud"
+        },
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2128390494426386478",
+          "start": 24,
+          "url": "https://t.co/ubaPaKb3U7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128406481393639742",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2128405842882142209"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128390494426386478",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "https://t.co/I9HzI0Y7ud https://t.co/ubaPaKb3U7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 329,
+        "media_key": "3_2128405842882142209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmd1lrbIAEOu9c.png",
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128405842882142209"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2128406481393639742",
+        "created_at": "2026-12-03T08:30:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:30:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128406481393639742"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I9HzI0Y7ud",
+              "end": 23,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2128406481393639742/photo/1",
+              "media_key": "3_2128405842882142209",
+              "start": 0,
+              "url": "https://t.co/I9HzI0Y7ud"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2128390494426386478",
+              "start": 24,
+              "url": "https://t.co/ubaPaKb3U7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128406481393639742",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128405842882142209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128390494426386478",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "https://t.co/I9HzI0Y7ud https://t.co/ubaPaKb3U7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2128388473543614563",
+        "created_at": "2026-12-03T07:26:52.000Z",
+        "display_text_range": [
+          9,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128390494426386478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128390494426386478",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 85,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128388473543614563",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 我是右人，可以peg我吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2128406481393639742",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 991,
+          "like_count": 17302,
+          "listed_count": 2,
+          "media_count": 808,
+          "tweet_count": 3294
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128396032157610379",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1755,
+          "following_count": 1397,
+          "like_count": 1608,
+          "listed_count": 5,
+          "media_count": 263,
+          "tweet_count": 2506
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

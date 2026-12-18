@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2112466596501573768",
+    "created_at": "2026-10-20T10:20:53.000Z",
+    "display_text_range": [
+      27,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T11:20:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112489221269373375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2193559340",
+          "start": 0,
+          "username": "Evf_Trotsky"
+        },
+        {
+          "end": 26,
+          "id": "1519649212736049152",
+          "start": 13,
+          "username": "Mark67358226"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112489221269373375",
+    "in_reply_to_user_id": "2193559340",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112479154730106954",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Evf_Trotsky @Mark67358226 看成I'm horny了🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112479142620839936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEIlntWQAADsyP.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2112466596501573768",
+        "created_at": "2026-10-20T10:20:53.000Z",
+        "display_text_range": [
+          27,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:20:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112489221269373375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2193559340",
+              "start": 0,
+              "username": "Evf_Trotsky"
+            },
+            {
+              "end": 26,
+              "id": "1519649212736049152",
+              "start": 13,
+              "username": "Mark67358226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112489221269373375",
+        "in_reply_to_user_id": "2193559340",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112479154730106954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Evf_Trotsky @Mark67358226 看成I'm horny了🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112479142620839936"
+          ]
+        },
+        "author_id": "2193559340",
+        "conversation_id": "2112466596501573768",
+        "created_at": "2026-10-20T09:40:53.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:40:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112479154730106954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1519649212736049152",
+              "start": 0,
+              "username": "Mark67358226"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QKbGJAlRcT",
+              "end": 43,
+              "expanded_url": "https://x.com/Evf_Trotsky/status/2112479154730106954/photo/1",
+              "media_key": "3_2112479142620839936",
+              "start": 20,
+              "url": "https://t.co/QKbGJAlRcT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112479154730106954",
+        "in_reply_to_user_id": "1519649212736049152",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112479142620839936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112466596501573768",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mark67358226 幽默老果🤯 https://t.co/QKbGJAlRcT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2112489221269373375",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1208,
+          "following_count": 1160,
+          "like_count": 15543,
+          "listed_count": 1,
+          "media_count": 703,
+          "tweet_count": 2851
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-11-14T05:13:45.000Z",
+        "description": "中老年少女\n烏克蘭閒散人士\n飛天拉麵神教中國教區修女\n德涅斯特河沿岸摩爾達維亞共和國駐華大使",
+        "id": "2193559340",
+        "is_identity_verified": false,
+        "location": "Одеса,Україна",
+        "most_recent_tweet_id": "2112483532715307200",
+        "name": "細洛EvfrosiniaTC",
+        "pinned_tweet_id": "2055243923728347367",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2193559340/1578922022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108667597386305536/guqMpddv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 504,
+          "following_count": 179,
+          "like_count": 4991,
+          "listed_count": 4,
+          "media_count": 794,
+          "tweet_count": 5796
+        },
+        "url": "",
+        "username": "Evf_Trotsky",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T12:06:42.000Z",
+        "description": "生產日期：2010.9.6 | 180cm 56kg |北京昌平🇨🇳| 主要繁體🇹🇼 |含糖mtx🍥|對日朝琉語有興趣喵 | LGBT友好 |留長髮中| 喜歡漢服、寫字、漢字文化圈喵！歡迎諸君找我聊天口牙！永遠最好的哥哥/戀人：@Mak1287267 永遠愛你喵🥹",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 114,
+                "username": "Mak1287267"
+              }
+            ]
+          }
+        },
+        "id": "1519649212736049152",
+        "is_identity_verified": false,
+        "location": "琉球國首里城",
+        "most_recent_tweet_id": "2112485622887952553",
+        "name": "Lhn002",
+        "pinned_tweet_id": "2070101728381591818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519649212736049152/1784974138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020892688674103296/MTlilAxM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1845,
+          "following_count": 2212,
+          "like_count": 65442,
+          "listed_count": 4,
+          "media_count": 875,
+          "tweet_count": 13386
+        },
+        "url": "",
+        "username": "Mark67358226",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

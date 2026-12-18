@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129116300526207375",
+    "created_at": "2026-12-05T07:39:54.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T08:39:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129118553475305761"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1828073756453150720",
+          "start": 0,
+          "username": "rainyfall_dev"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129118553475305761",
+    "in_reply_to_user_id": "1828073756453150720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129116300526207375",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rainyfall_dev 谢绝剽窃文案，，，"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2129116292380852224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwj_MTbgAAXxHH.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129116300526207375",
+        "created_at": "2026-12-05T07:39:54.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T08:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129118553475305761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1828073756453150720",
+              "start": 0,
+              "username": "rainyfall_dev"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129118553475305761",
+        "in_reply_to_user_id": "1828073756453150720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129116300526207375",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rainyfall_dev 谢绝剽窃文案，，，"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129116292380852224"
+          ]
+        },
+        "author_id": "1828073756453150720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129116300526207375",
+        "created_at": "2026-12-05T07:30:57.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T08:30:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129116300526207375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1672761170040692739",
+              "start": 7,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 32,
+              "id": "2088610517720158208",
+              "start": 22,
+              "username": "LinQi_AWA"
+            },
+            {
+              "end": 41,
+              "id": "2011051704440274947",
+              "start": 33,
+              "username": "Act_CoA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rRJK6qJY81",
+              "end": 65,
+              "expanded_url": "https://x.com/rainyfall_dev/status/2129116300526207375/photo/1",
+              "media_key": "3_2129116292380852224",
+              "start": 42,
+              "url": "https://t.co/rRJK6qJY81"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129116300526207375",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129116292380852224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "已逮捕👁️😈\n@FrankkkkkkLau @LinQi_AWA @Act_CoA https://t.co/rRJK6qJY81"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129118553475305761",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 991,
+          "like_count": 17400,
+          "listed_count": 2,
+          "media_count": 814,
+          "tweet_count": 3315
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T14:15:35.000Z",
+        "description": "X\n\nPowered by ❤️  @QianLinNya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "QianLinNya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rainyfall.dev",
+                "end": 23,
+                "expanded_url": "https://rainyfall.dev",
+                "start": 0,
+                "url": "https://t.co/XO0azGPlRo"
+              }
+            ]
+          }
+        },
+        "id": "1828073756453150720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129116300526207375",
+        "name": "_RyF",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093891496202383360/G1RmEZN4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 102,
+          "like_count": 1417,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "https://t.co/XO0azGPlRo",
+        "username": "rainyfall_dev",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

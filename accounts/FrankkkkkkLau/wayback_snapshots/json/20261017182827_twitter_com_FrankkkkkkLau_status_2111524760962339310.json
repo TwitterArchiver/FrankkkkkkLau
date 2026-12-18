@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2111483769786187948",
+    "created_at": "2026-10-17T18:28:27.000Z",
+    "display_text_range": [
+      10,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T19:28:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111524760962339310"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2108907311456813056",
+          "start": 0,
+          "username": "Insuelin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111524760962339310",
+    "in_reply_to_user_id": "2108907311456813056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111483769786187948",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Insuelin 这是用国内机劫持了HTTP 204或者测的到入口的延迟吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111483762810990593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1_S49asAE6yTf.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2111483769786187948",
+        "created_at": "2026-10-17T18:28:27.000Z",
+        "display_text_range": [
+          10,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:28:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111524760962339310"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108907311456813056",
+              "start": 0,
+              "username": "Insuelin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111524760962339310",
+        "in_reply_to_user_id": "2108907311456813056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111483769786187948",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Insuelin 这是用国内机劫持了HTTP 204或者测的到入口的延迟吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111483762810990593"
+          ]
+        },
+        "author_id": "2108907311456813056",
+        "conversation_id": "2111483769786187948",
+        "created_at": "2026-10-17T15:45:34.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:45:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111483769786187948"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YpCPwIpP91",
+              "end": 95,
+              "expanded_url": "https://x.com/Insuelin/status/2111483769786187948/photo/1",
+              "media_key": "3_2111483762810990593",
+              "start": 72,
+              "url": "https://t.co/YpCPwIpP91"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111483769786187948",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111483762810990593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 179,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我发现中国机场的科技都很先进发达，已经掌握超光速通信了，你看这里，光，去日本再回来，走光缆四千千米了，中间还有各种网关，只要二十毫秒都不到🤯🤯 https://t.co/YpCPwIpP91"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2111524760962339310",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1196,
+          "following_count": 1157,
+          "like_count": 15484,
+          "listed_count": 1,
+          "media_count": 697,
+          "tweet_count": 2841
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-10T13:21:19.000Z",
+        "description": "人｜⏰｜大萝卜\n\n也许有降糖的效果？🤤",
+        "id": "2108907311456813056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111524279045280165",
+        "name": "ℐ𝓃𝓈𝓊樱瑟琳",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108907311456813056/1791640207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108910930222612480/_nd2M5Zo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 646,
+          "like_count": 307,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 787
+        },
+        "url": "",
+        "username": "Insuelin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133586442203103232"
+      ],
+      "media_source_tweet_id": [
+        "2133586451975860547"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2133586653352759448",
+    "created_at": "2026-12-17T15:34:32.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T16:34:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133586653352759448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1247054463329656832",
+          "start": 3,
+          "username": "quasarne"
+        },
+        {
+          "end": 26,
+          "id": "722003375269646336",
+          "start": 14,
+          "username": "bilibili_en"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RcNH8WJplS",
+          "end": 50,
+          "expanded_url": "https://x.com/quasarne/status/2133586451975860547/photo/1",
+          "media_key": "3_2133586442203103232",
+          "start": 27,
+          "url": "https://t.co/RcNH8WJplS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133586653352759448",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2133586442203103232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133586451975860547",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "verified",
+    "text": "RT @quasarne: @bilibili_en https://t.co/RcNH8WJplS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 857,
+        "media_key": "3_2133586442203103232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwFkKEbAAAkXm4.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133586442203103232"
+          ],
+          "media_source_tweet_id": [
+            "2133586451975860547"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133586653352759448",
+        "created_at": "2026-12-17T15:34:32.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:34:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133586653352759448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1247054463329656832",
+              "start": 3,
+              "username": "quasarne"
+            },
+            {
+              "end": 26,
+              "id": "722003375269646336",
+              "start": 14,
+              "username": "bilibili_en"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RcNH8WJplS",
+              "end": 50,
+              "expanded_url": "https://x.com/quasarne/status/2133586451975860547/photo/1",
+              "media_key": "3_2133586442203103232",
+              "start": 27,
+              "url": "https://t.co/RcNH8WJplS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133586653352759448",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2133586442203103232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133586451975860547",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "verified",
+        "text": "RT @quasarne: @bilibili_en https://t.co/RcNH8WJplS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133586442203103232"
+          ]
+        },
+        "author_id": "1247054463329656832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133422673728577775",
+        "created_at": "2026-12-17T15:33:44.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:33:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133586451975860547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "722003375269646336",
+              "start": 0,
+              "username": "bilibili_en"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RcNH8WJplS",
+              "end": 36,
+              "expanded_url": "https://x.com/quasarne/status/2133586451975860547/photo/1",
+              "media_key": "3_2133586442203103232",
+              "start": 13,
+              "url": "https://t.co/RcNH8WJplS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133586451975860547",
+        "in_reply_to_user_id": "722003375269646336",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2133586442203103232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133422673728577775",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "verified",
+        "text": "@bilibili_en https://t.co/RcNH8WJplS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2133586653352759448",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1244,
+          "following_count": 1005,
+          "like_count": 18665,
+          "listed_count": 4,
+          "media_count": 860,
+          "tweet_count": 3598
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈extraSAD 想留德 (观察人类中) 偏双向｜Wikipedist socialist 商科牲｜Geek/科幻/政治 Splatoon｜吴/普·Eng·Deu｜QQ空间\nYAA: @kyrinxo 🟡推(DM我要) 社民ちゃん: @bolckashley\n👇🏼请来匿名留言qwq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 96,
+                "username": "kyrinxo"
+              },
+              {
+                "end": 133,
+                "start": 121,
+                "username": "bolckashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/quasarne43490",
+                "end": 23,
+                "expanded_url": "https://ngl.link/quasarne43490",
+                "start": 0,
+                "url": "https://t.co/Jf5SudxUjS"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133586451975860547",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2105298893189870001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1793555816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1856,
+          "following_count": 1147,
+          "like_count": 98252,
+          "listed_count": 8,
+          "media_count": 2299,
+          "tweet_count": 27675
+        },
+        "url": "https://t.co/Jf5SudxUjS",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-18T10:06:33.000Z",
+        "description": "The official Twitter account of Bilibili! \nBilibili is a leading video community with a mission to enrich the everyday life of the young generation in China.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilibili.com",
+                "end": 23,
+                "expanded_url": "https://www.bilibili.com/",
+                "start": 0,
+                "url": "https://t.co/HD9iNRs1Wu"
+              }
+            ]
+          }
+        },
+        "id": "722003375269646336",
+        "is_identity_verified": false,
+        "location": "Shanghai, People's Republic of China",
+        "most_recent_tweet_id": "2133487974742696021",
+        "name": "bilibili",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/722003375269646336/1522243910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/976025440073564161/B-yqZAs1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96946,
+          "following_count": 51,
+          "like_count": 2355,
+          "listed_count": 234,
+          "media_count": 1086,
+          "tweet_count": 1655
+        },
+        "url": "https://t.co/HD9iNRs1Wu",
+        "username": "bilibili_en",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

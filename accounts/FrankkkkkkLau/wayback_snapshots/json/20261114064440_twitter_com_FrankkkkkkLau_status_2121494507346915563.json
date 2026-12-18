@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2121481646507790500",
+    "created_at": "2026-11-14T06:44:40.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T07:44:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121494507346915563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "759637054435110912",
+          "start": 0,
+          "username": "nebulucia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121494507346915563",
+    "in_reply_to_user_id": "759637054435110912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121494265738223781",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nebulucia 😭你不许玩"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2121481646507790500",
+        "created_at": "2026-11-14T06:44:40.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121494507346915563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "759637054435110912",
+              "start": 0,
+              "username": "nebulucia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121494507346915563",
+        "in_reply_to_user_id": "759637054435110912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121494265738223781",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nebulucia 😭你不许玩"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "759637054435110912",
+        "conversation_id": "2121481646507790500",
+        "created_at": "2026-11-14T06:43:43.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:43:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121494265738223781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121494265738223781",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121481646507790500",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 🤪🤪🤪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2121494507346915563",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 1005,
+          "like_count": 16534,
+          "listed_count": 1,
+          "media_count": 759,
+          "tweet_count": 3054
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "🇦🇺 Alumni｜🛡️Cyber-seco｜📷Photog｜✈️Roam\n\n📷 Photography (Aviation & Landscape) | 🎨 AIGC & Custom LoRA\n\nChasing real light & rendering latent spaces.",
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "61 & 852",
+        "most_recent_tweet_id": "2121494265738223781",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1792286648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3335,
+          "following_count": 1973,
+          "like_count": 15375,
+          "listed_count": 8,
+          "media_count": 407,
+          "tweet_count": 8285
+        },
+        "url": "",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113551407005728769"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2113551418737258898",
+    "created_at": "2026-10-23T08:41:40.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:41:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113551418737258898"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CKxJLMtXEv",
+          "end": 32,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2113551418737258898/photo/1",
+          "media_key": "3_2113551407005728769",
+          "start": 9,
+          "url": "https://t.co/CKxJLMtXEv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113551418737258898",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113551407005728769"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "根本没有这个国家 https://t.co/CKxJLMtXEv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2521,
+        "media_key": "3_2113551407005728769",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTXzn0agAEz27E.jpg",
+        "width": 3036
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113551407005728769"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113551418737258898",
+        "created_at": "2026-10-23T08:41:40.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113551418737258898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CKxJLMtXEv",
+              "end": 32,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2113551418737258898/photo/1",
+              "media_key": "3_2113551407005728769",
+              "start": 9,
+              "url": "https://t.co/CKxJLMtXEv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113551418737258898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113551407005728769"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "根本没有这个国家 https://t.co/CKxJLMtXEv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2113551418737258898",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 1162,
+          "like_count": 15663,
+          "listed_count": 1,
+          "media_count": 709,
+          "tweet_count": 2868
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

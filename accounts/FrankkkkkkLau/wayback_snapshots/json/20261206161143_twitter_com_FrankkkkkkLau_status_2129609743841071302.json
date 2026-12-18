@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129107927005048896",
+    "created_at": "2026-12-06T16:11:43.000Z",
+    "display_text_range": [
+      16,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:11:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129609743841071302"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2012788392409628672",
+          "start": 0,
+          "username": "taiwanese_1210"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129609743841071302",
+    "in_reply_to_user_id": "2012788392409628672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129609165240955097",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@taiwanese_1210 长期戴会坏掉的罢，我只在到货的那天晚上戴了一会）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129107927005048896",
+        "created_at": "2026-12-06T16:11:43.000Z",
+        "display_text_range": [
+          16,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:11:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129609743841071302"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2012788392409628672",
+              "start": 0,
+              "username": "taiwanese_1210"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129609743841071302",
+        "in_reply_to_user_id": "2012788392409628672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129609165240955097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taiwanese_1210 长期戴会坏掉的罢，我只在到货的那天晚上戴了一会）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2012788392409628672",
+        "conversation_id": "2129107927005048896",
+        "created_at": "2026-12-06T16:09:25.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:09:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129609165240955097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129609165240955097",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129609086048330219",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 現在呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129609743841071302",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1238,
+          "following_count": 993,
+          "like_count": 17615,
+          "listed_count": 2,
+          "media_count": 823,
+          "tweet_count": 3373
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T07:25:35.000Z",
+        "description": "友同友跨不翻車｜政治立場中立｜生產日期2010.12.10｜高一｜中英皆可🇹🇼🇨🇳🇬🇧🇺🇸｜日本語學習中🇯🇵｜歡迎互fo",
+        "id": "2012788392409628672",
+        "is_identity_verified": false,
+        "location": "中華民國台灣 / Taiwan R.O.C",
+        "most_recent_tweet_id": "2129609165240955097",
+        "name": "Taiwanese",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012788392409628672/1789118070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012904242114101250/n4ss6qJz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1495,
+          "following_count": 7176,
+          "like_count": 59621,
+          "listed_count": 1,
+          "media_count": 189,
+          "tweet_count": 2282
+        },
+        "url": "",
+        "username": "taiwanese_1210",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

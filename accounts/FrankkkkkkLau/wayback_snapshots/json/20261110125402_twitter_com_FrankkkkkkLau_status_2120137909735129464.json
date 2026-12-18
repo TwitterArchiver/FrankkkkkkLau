@@ -1,0 +1,414 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2120111727782309924",
+    "created_at": "2026-11-10T12:54:02.000Z",
+    "display_text_range": [
+      10,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T13:54:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120137909735129464"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 72,
+          "start": 54,
+          "tag": "Xiaomi18ProSeries"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1256437084543303680",
+          "start": 0,
+          "username": "abigoabi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120137909735129464",
+    "in_reply_to_user_id": "1256437084543303680",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120111727782309924",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@abigoabi I'd use the Back Display for showing memes🤓\n#Xiaomi18ProSeries"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2120082952730390529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwMNnvbMAEi-hx.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2120082961433509888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwMOIKaQAAKLLj.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2120083017842704385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwMRaTaQAEATOx.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2120111727782309924",
+        "created_at": "2026-11-10T12:54:02.000Z",
+        "display_text_range": [
+          10,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120137909735129464"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 72,
+              "start": 54,
+              "tag": "Xiaomi18ProSeries"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1256437084543303680",
+              "start": 0,
+              "username": "abigoabi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120137909735129464",
+        "in_reply_to_user_id": "1256437084543303680",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120111727782309924",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@abigoabi I'd use the Back Display for showing memes🤓\n#Xiaomi18ProSeries"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120082952730390529",
+            "3_2120082961433509888",
+            "3_2120083017842704385"
+          ]
+        },
+        "author_id": "1256437084543303680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1336313466894761986",
+              "name": "Xiaomi Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cell phones",
+              "id": "848920700073123840",
+              "name": "Cell Phones"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10041367948",
+              "name": "Xiaomi"
+            }
+          }
+        ],
+        "conversation_id": "2120111727782309924",
+        "created_at": "2026-11-10T11:10:00.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120111727782309924"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PZRyF2YjRP",
+              "end": 297,
+              "expanded_url": "https://x.com/abigoabi/status/2120111727782309924/photo/1",
+              "media_key": "3_2120082952730390529",
+              "start": 274,
+              "url": "https://t.co/PZRyF2YjRP"
+            },
+            {
+              "display_url": "pic.x.com/PZRyF2YjRP",
+              "end": 297,
+              "expanded_url": "https://x.com/abigoabi/status/2120111727782309924/photo/1",
+              "media_key": "3_2120082961433509888",
+              "start": 274,
+              "url": "https://t.co/PZRyF2YjRP"
+            },
+            {
+              "display_url": "pic.x.com/PZRyF2YjRP",
+              "end": 297,
+              "expanded_url": "https://x.com/abigoabi/status/2120111727782309924/photo/1",
+              "media_key": "3_2120083017842704385",
+              "start": 274,
+              "url": "https://t.co/PZRyF2YjRP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120111727782309924",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120082952730390529"
+          },
+          {
+            "media_key": "3_2120082961433509888"
+          },
+          {
+            "media_key": "3_2120083017842704385"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "GIVEAWAY 1/5 🎁 Win a Xiaomi 18 Pro!\nAfter all the excitement yesterday, there's only one way to kick this off. We're starting with THE phone!\n\nThe Back Display is full of possibilities, from notifications to everyday essentials.\nNow your turn: \"I'd use the Back Display for ______.\"\n\nRepost + reply with your answer! Don’t miss the full entry rules in my first reply."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 404,
+          "impression_count": 36536,
+          "like_count": 1771,
+          "quote_count": 169,
+          "reply_count": 1473,
+          "retweet_count": 1559
+        },
+        "reply_settings": "everyone",
+        "text": "GIVEAWAY 1/5 🎁 Win a Xiaomi 18 Pro!\nAfter all the excitement yesterday, there's only one way to kick this off. We're starting with THE phone!\n\nThe Back Display is full of possibilities, from notifications to everyday essentials.\nNow your turn: \"I'd use the Back Display for https://t.co/PZRyF2YjRP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2120137909735129464",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 1000,
+          "like_count": 16423,
+          "listed_count": 1,
+          "media_count": 754,
+          "tweet_count": 3035
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_bigger.jpg",
+          "description": "Xiaomi",
+          "url": "https://twitter.com/Xiaomi",
+          "user_id": [
+            "377228272"
+          ]
+        },
+        "created_at": "2020-05-02T04:15:27.000Z",
+        "description": "It's me Abi | Global Marketing @Xiaomi | Loves tech | Make the ordinary extraordinary | Views are my own",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 31,
+                "username": "Xiaomi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Instagram.com/abigoabi",
+                "end": 23,
+                "expanded_url": "http://Instagram.com/abigoabi",
+                "start": 0,
+                "url": "https://t.co/A5PEOQYmJQ"
+              }
+            ]
+          }
+        },
+        "id": "1256437084543303680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120112077704732746",
+        "name": "Abi Go",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1256437084543303680/1594470039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1522445971221024768/U1EUDjee_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82624,
+          "following_count": 239,
+          "like_count": 365,
+          "listed_count": 93,
+          "media_count": 511,
+          "tweet_count": 863
+        },
+        "url": "https://t.co/A5PEOQYmJQ",
+        "username": "abigoabi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

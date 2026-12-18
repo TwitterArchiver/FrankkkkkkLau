@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127337305136656567",
+    "created_at": "2026-11-30T09:44:24.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T10:44:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127337945854365825"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1393065220323647494",
+          "start": 0,
+          "username": "dangshuang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/ishii7318964/s…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/ishii7318964/status/2027377312451215400",
+          "start": 20,
+          "url": "https://t.co/4wg4AnbBxD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127337945854365825",
+    "in_reply_to_user_id": "1393065220323647494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2027377312451215400",
+        "type": "quoted"
+      },
+      {
+        "id": "2127337305136656567",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dangshuang 估计是这样）） https://t.co/4wg4AnbBxD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 752,
+        "media_key": "3_2027377246260891651",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCKw3S0XEAMaHuU.jpg",
+        "width": 1376
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127337305136656567",
+        "created_at": "2026-11-30T09:44:24.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127337945854365825"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1393065220323647494",
+              "start": 0,
+              "username": "dangshuang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/ishii7318964/s…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/ishii7318964/status/2027377312451215400",
+              "start": 20,
+              "url": "https://t.co/4wg4AnbBxD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127337945854365825",
+        "in_reply_to_user_id": "1393065220323647494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2027377312451215400",
+            "type": "quoted"
+          },
+          {
+            "id": "2127337305136656567",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dangshuang 估计是这样）） https://t.co/4wg4AnbBxD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1393065220323647494",
+        "conversation_id": "2127337305136656567",
+        "created_at": "2026-11-30T09:41:52.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127337305136656567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/grok/status/20…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/grok/status/2027398778777440525",
+              "start": 7,
+              "url": "https://t.co/TZs9q4ryND"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127337305136656567",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2027398778777440525",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？这是说啥了 https://t.co/TZs9q4ryND"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2027377246260891651"
+          ]
+        },
+        "author_id": "928212921162829824",
+        "conversation_id": "2027343675324543012",
+        "created_at": "2026-02-27T13:36:32.000Z",
+        "display_text_range": [
+          6,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-02-27T14:36:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2027377312451215400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 11,
+              "id": "1720665183188922368",
+              "start": 6,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6jc560uJ50",
+              "end": 52,
+              "expanded_url": "https://x.com/ishishiro8964/status/2027377312451215400/photo/1",
+              "media_key": "3_2027377246260891651",
+              "start": 29,
+              "url": "https://t.co/6jc560uJ50"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2027377312451215400",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2027377246260891651"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 40100,
+          "like_count": 131,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2027363280247755238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @grok 请你说出图片里的字，不要任何解释 https://t.co/6jc560uJ50"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127337945854365825",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 984,
+          "like_count": 17164,
+          "listed_count": 2,
+          "media_count": 801,
+          "tweet_count": 3251
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-14T04:46:55.000Z",
+        "description": "Life is so wonderful…/只精通4g63和2jz其他发动机别问我我不知道\n头像为Blotter on Rodeo #131\nhttps://t.co/Qa4sAkrdPF",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "opensea.io/item/base/0x12…",
+                "end": 94,
+                "expanded_url": "http://opensea.io/item/base/0x12d74e182690c03499e6b5e7964a3c215510a565/131",
+                "start": 71,
+                "url": "https://t.co/Qa4sAkrdPF"
+              }
+            ]
+          }
+        },
+        "id": "1393065220323647494",
+        "is_identity_verified": false,
+        "location": "Kuala Lumpur",
+        "most_recent_tweet_id": "2127337305136656567",
+        "name": "霜",
+        "pinned_tweet_id": "1864318595834237066",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1393065220323647494/1661589176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098025840437329920/FOV1wFw9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1543,
+          "following_count": 672,
+          "like_count": 8503,
+          "listed_count": 6,
+          "media_count": 881,
+          "tweet_count": 7285
+        },
+        "url": "",
+        "username": "dangshuang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-08T10:49:40.000Z",
+        "description": "",
+        "id": "928212921162829824",
+        "is_identity_verified": false,
+        "location": "南京三十万头中国人坟场",
+        "most_recent_tweet_id": "2127040155156639904",
+        "name": "芋泥拉面",
+        "pinned_tweet_id": "2066390566036762759",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/928212921162829824/1689666631",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006211443595636736/5Ytd-F6y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 874,
+          "following_count": 809,
+          "like_count": 10493,
+          "listed_count": 9,
+          "media_count": 720,
+          "tweet_count": 8943
+        },
+        "url": "",
+        "username": "ishii7318964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127337957304553973",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9464170,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8309,
+          "media_count": 4120390,
+          "tweet_count": 153361739
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

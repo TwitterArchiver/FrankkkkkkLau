@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127357944073507054",
+    "created_at": "2026-11-30T11:03:52.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:03:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127357944073507054"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Isolation8964/…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/Isolation8964/status/2127278320735994204",
+          "start": 4,
+          "url": "https://t.co/XCuNXQnZeB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127357944073507054",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127278320735994204",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "碌柒💀 https://t.co/XCuNXQnZeB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1361,
+        "media_key": "3_2127278308954132481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWcWeea0AE9Yxd.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127357944073507054",
+        "created_at": "2026-11-30T11:03:52.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:03:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127357944073507054"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Isolation8964/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Isolation8964/status/2127278320735994204",
+              "start": 4,
+              "url": "https://t.co/XCuNXQnZeB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127357944073507054",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127278320735994204",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "碌柒💀 https://t.co/XCuNXQnZeB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127278308954132481"
+          ]
+        },
+        "author_id": "1972497129550860288",
+        "conversation_id": "2127278320735994204",
+        "created_at": "2026-11-30T05:47:29.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:47:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127278320735994204"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RdIowuV8D6",
+              "end": 49,
+              "expanded_url": "https://x.com/Isolation8964/status/2127278320735994204/photo/1",
+              "media_key": "3_2127278308954132481",
+              "start": 26,
+              "url": "https://t.co/RdIowuV8D6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127278320735994204",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127278308954132481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1090,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "梗警察的平均水平:\n所有梗都是黄梗,虐猫梗,辱华梗 https://t.co/RdIowuV8D6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127357944073507054",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 985,
+          "like_count": 17173,
+          "listed_count": 2,
+          "media_count": 801,
+          "tweet_count": 3252
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T03:03:36.000Z",
+        "description": "希望逃离原生同学\n10高二|CN/EN|LGBT+友好|个人&自由主义|音游人(Arc/Phi/+4)|瞎骂粉蛆勿扰|痛恨霸凌与洗脑|不看垃圾私信\n问我: https://t.co/mUxacbCW24\n子账: @Isolation1126",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 106,
+                "username": "Isolation1126"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/hereis1so",
+                "end": 101,
+                "expanded_url": "http://ngl.link/hereis1so",
+                "start": 78,
+                "url": "https://t.co/mUxacbCW24"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/IsosNotice",
+                "end": 23,
+                "expanded_url": "http://t.me/IsosNotice",
+                "start": 0,
+                "url": "https://t.co/lEYNInGWdc"
+              }
+            ]
+          }
+        },
+        "id": "1972497129550860288",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2127349621358026768",
+        "name": "Is0.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972497129550860288/1777825629",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092784137187041280/9WWVwoEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1062,
+          "following_count": 316,
+          "like_count": 7938,
+          "listed_count": 2,
+          "media_count": 696,
+          "tweet_count": 2970
+        },
+        "url": "https://t.co/lEYNInGWdc",
+        "username": "Isolation8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

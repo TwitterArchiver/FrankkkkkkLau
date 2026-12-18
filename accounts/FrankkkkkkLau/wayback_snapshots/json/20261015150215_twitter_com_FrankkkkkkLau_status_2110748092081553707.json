@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110748081721688064"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology",
+          "id": "857879456773357569",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Telecom",
+          "id": "1047536606880514049",
+          "name": "Telecom"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Telecom",
+          "id": "1047536606880514049",
+          "name": "Telecom"
+        }
+      }
+    ],
+    "conversation_id": "2110748092081553707",
+    "created_at": "2026-10-15T15:02:15.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:02:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110748092081553707"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CrcqbExikN",
+          "end": 43,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2110748092081553707/photo/1",
+          "media_key": "3_2110748081721688064",
+          "start": 20,
+          "url": "https://t.co/CrcqbExikN"
+        },
+        {
+          "display_url": "x.com/zane_os/status…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/zane_os/status/2110592052253876234",
+          "start": 44,
+          "url": "https://t.co/RzVPvFfCzx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110748092081553707",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110748081721688064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110592052253876234",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不会又是被p-telecom骗钱了吧💀 https://t.co/CrcqbExikN https://t.co/RzVPvFfCzx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2484,
+        "media_key": "3_2110748081721688064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUriMnVbwAA0aFM.jpg",
+        "width": 1194
+      },
+      {
+        "height": 387,
+        "media_key": "3_2110591824062709760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpUFOMaAAAHyxe.png",
+        "width": 637
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110748081721688064"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology",
+              "id": "857879456773357569",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Telecom",
+              "id": "1047536606880514049",
+              "name": "Telecom"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Telecom",
+              "id": "1047536606880514049",
+              "name": "Telecom"
+            }
+          }
+        ],
+        "conversation_id": "2110748092081553707",
+        "created_at": "2026-10-15T15:02:15.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110748092081553707"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CrcqbExikN",
+              "end": 43,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110748092081553707/photo/1",
+              "media_key": "3_2110748081721688064",
+              "start": 20,
+              "url": "https://t.co/CrcqbExikN"
+            },
+            {
+              "display_url": "x.com/zane_os/status…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/zane_os/status/2110592052253876234",
+              "start": 44,
+              "url": "https://t.co/RzVPvFfCzx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110748092081553707",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110748081721688064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110592052253876234",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不会又是被p-telecom骗钱了吧💀 https://t.co/CrcqbExikN https://t.co/RzVPvFfCzx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110591824062709760"
+          ]
+        },
+        "author_id": "1788530078412132352",
+        "conversation_id": "2110592052253876234",
+        "created_at": "2026-10-15T04:42:12.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:42:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110592052253876234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9G77Sw9gMn",
+              "end": 48,
+              "expanded_url": "https://x.com/zane_os/status/2110592052253876234/photo/1",
+              "media_key": "3_2110591824062709760",
+              "start": 25,
+              "url": "https://t.co/9G77Sw9gMn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110592052253876234",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110591824062709760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 429,
+          "impression_count": 315771,
+          "like_count": 2924,
+          "quote_count": 12,
+          "reply_count": 279,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽 找到关系最硬的机场了 居然有恩情专线🤚😭🤚 https://t.co/9G77Sw9gMn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2110748092081553707",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 1154,
+          "like_count": 15378,
+          "listed_count": 1,
+          "media_count": 692,
+          "tweet_count": 2823
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI ✈️ Money20/20 USA🇺🇸",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-05-09T11:23:03.000Z",
+        "description": "你好，我是Zane!\n喜欢体验各种AI大模型和开发工具\n平常会发一些AI和Web3的新闻\n主要研究方向为TelegramBot生态开发",
+        "id": "1788530078412132352",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2110744900493086885",
+        "name": "Zane",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788530078412132352/1759422876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805084052514594816/LDNa5TLe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1748,
+          "following_count": 573,
+          "like_count": 8026,
+          "listed_count": 4,
+          "media_count": 509,
+          "tweet_count": 4591
+        },
+        "url": "",
+        "username": "zane_os",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

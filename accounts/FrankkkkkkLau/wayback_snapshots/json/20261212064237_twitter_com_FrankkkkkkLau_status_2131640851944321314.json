@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131640838950400000"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2088847481367072853",
+    "created_at": "2026-12-12T06:42:37.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T07:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131640851944321314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1805486587666644992",
+          "start": 0,
+          "username": "AKBNyohira"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GUHHzu2Oan",
+          "end": 35,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2131640851944321314/photo/1",
+          "media_key": "3_2131640838950400000",
+          "start": 12,
+          "url": "https://t.co/GUHHzu2Oan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131640851944321314",
+    "in_reply_to_user_id": "1805486587666644992",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2131640838950400000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088847481367072853",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AKBNyohira https://t.co/GUHHzu2Oan"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1568,
+        "media_key": "3_2131640838950400000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUcDJJasAAFPAU.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131640838950400000"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2088847481367072853",
+        "created_at": "2026-12-12T06:42:37.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131640851944321314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1805486587666644992",
+              "start": 0,
+              "username": "AKBNyohira"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GUHHzu2Oan",
+              "end": 35,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2131640851944321314/photo/1",
+              "media_key": "3_2131640838950400000",
+              "start": 12,
+              "url": "https://t.co/GUHHzu2Oan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131640851944321314",
+        "in_reply_to_user_id": "1805486587666644992",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131640838950400000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088847481367072853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AKBNyohira https://t.co/GUHHzu2Oan"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1805486587666644992",
+        "conversation_id": "2088847481367072853",
+        "created_at": "2026-08-16T04:37:03.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T05:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088847481367072853"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2088847481367072853",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 268,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我要求你们立即停止对李文亚教授的迫害😡😡 我要求你们立即停止对李文亚教授的迫害😡😡 我要求你们立即停止对李文亚教授的迫害😡😡 我要求你们立即停止对李文亚教授的迫害😡😡 我要求你们立即停止对李文亚教授的迫害😡😡 我要求你们立即停止对李文亚教授的迫害😡😡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131640851944321314",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1006,
+          "like_count": 18221,
+          "listed_count": 2,
+          "media_count": 845,
+          "tweet_count": 3492
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-25T06:22:20.000Z",
+        "description": "又做了，相同的梦。\n➽ 最爱的人和最爱我的人💙❤️‍🩹@DurantRaym93677\n⥣ 親友🧑‍🧑‍🧒‍🧒@_HoshinoMarin_ @aromaticer ｜@Adrawta\n⮑避难舱 @AKBNaniwa ⮑ 里推@OshimaKamome",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 27,
+                "username": "DurantRaym93677"
+              },
+              {
+                "end": 70,
+                "start": 55,
+                "username": "_HoshinoMarin_"
+              },
+              {
+                "end": 82,
+                "start": 71,
+                "username": "aromaticer"
+              },
+              {
+                "end": 92,
+                "start": 84,
+                "username": "Adrawta"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "AKBNaniwa"
+              },
+              {
+                "end": 126,
+                "start": 113,
+                "username": "OshimaKamome"
+              }
+            ]
+          }
+        },
+        "id": "1805486587666644992",
+        "is_identity_verified": false,
+        "location": "甲村記念図書館",
+        "most_recent_tweet_id": "2131638925307650116",
+        "name": "YOHIRA ✿",
+        "pinned_tweet_id": "2129160212062126429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805486587666644992/1796524038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131367581559001088/D0TJ5zZj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 819,
+          "following_count": 3347,
+          "like_count": 33797,
+          "listed_count": 3,
+          "media_count": 1309,
+          "tweet_count": 7268
+        },
+        "url": "",
+        "username": "AKBNyohira",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

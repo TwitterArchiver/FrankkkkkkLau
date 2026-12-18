@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127358769495752735",
+    "created_at": "2026-11-30T13:18:01.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:18:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127391704286433387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2031560806563987456",
+          "start": 0,
+          "username": "hitorinchinchin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127391704286433387",
+    "in_reply_to_user_id": "2031560806563987456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127390720923492798",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@hitorinchinchin 没事，我还没对象））"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T13:18:01.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:18:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127391704286433387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2031560806563987456",
+              "start": 0,
+              "username": "hitorinchinchin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127391704286433387",
+        "in_reply_to_user_id": "2031560806563987456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127390720923492798",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@hitorinchinchin 没事，我还没对象））"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031560806563987456",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T13:14:07.000Z",
+        "display_text_range": [
+          15,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:14:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127390720923492798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127390720923492798",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127358769495752735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 一周吧。智齿一般比较深，小心感染或者干髓症。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127391704286433387",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 986,
+          "like_count": 17199,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 3265
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-11T02:43:17.000Z",
+        "description": "I am a disciple of Turing, yet I was chosen by Von Neumann.",
+        "id": "2031560806563987456",
+        "is_identity_verified": false,
+        "location": "16777472",
+        "most_recent_tweet_id": "2127390720923492798",
+        "name": "Hitorin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031560806563987456/1789737348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125051626297929728/6Do4A-6f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 153,
+          "like_count": 475,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 735
+        },
+        "url": "",
+        "username": "hitorinchinchin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

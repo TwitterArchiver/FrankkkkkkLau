@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133621807488118784"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2133577620482830788",
+    "created_at": "2026-12-17T17:54:16.000Z",
+    "display_text_range": [
+      13,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T18:54:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133621817135018070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2070712632391368704",
+          "start": 0,
+          "username": "olefin13966"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YzyoxOUyBW",
+          "end": 106,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2133621817135018070/photo/1",
+          "media_key": "3_2133621807488118784",
+          "start": 83,
+          "url": "https://t.co/YzyoxOUyBW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133621817135018070",
+    "in_reply_to_user_id": "2070712632391368704",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133621807488118784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133607543134097755",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@olefin13966 应该是仅限蓝标账户回复\n我选的是这个，防止 广告bot和那种 第一天注册账号，首页刷到的每一条非色情内容都要点进去瞎骂的人 来我这里刷评论 https://t.co/YzyoxOUyBW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2443,
+        "media_key": "3_2133621807488118784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwlusBbMAAoq8U.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133621807488118784"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2133577620482830788",
+        "created_at": "2026-12-17T17:54:16.000Z",
+        "display_text_range": [
+          13,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T18:54:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133621817135018070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2070712632391368704",
+              "start": 0,
+              "username": "olefin13966"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YzyoxOUyBW",
+              "end": 106,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2133621817135018070/photo/1",
+              "media_key": "3_2133621807488118784",
+              "start": 83,
+              "url": "https://t.co/YzyoxOUyBW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133621817135018070",
+        "in_reply_to_user_id": "2070712632391368704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133621807488118784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133607543134097755",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@olefin13966 应该是仅限蓝标账户回复\n我选的是这个，防止 广告bot和那种 第一天注册账号，首页刷到的每一条非色情内容都要点进去瞎骂的人 来我这里刷评论 https://t.co/YzyoxOUyBW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070712632391368704",
+        "conversation_id": "2133577620482830788",
+        "created_at": "2026-12-17T16:57:33.000Z",
+        "display_text_range": [
+          15,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:57:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133607543134097755"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133607543134097755",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133577620482830788",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 這限制的是誰，它關注的賬號嗎\n順便一提你這條也有一個鎖，鎖的是誰呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2133621817135018070",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1244,
+          "following_count": 1005,
+          "like_count": 18676,
+          "listed_count": 4,
+          "media_count": 861,
+          "tweet_count": 3600
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T03:37:02.000Z",
+        "description": "在渾水中試圖找到屬於自己的壹方天地。如果用日語了，那説明多半是給某些蛤蟆和他們的爸爸看的。\n     濁った水の中で、自分だけの居場所を探してる。日本語で書いてたら、たいてい一部のカエルどもとそのパパに向けて書いてるってこと。",
+        "id": "2070712632391368704",
+        "is_identity_verified": false,
+        "location": "Leo‘s SEKAI",
+        "most_recent_tweet_id": "2133608106634748138",
+        "name": "おれふぃん🔨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070712632391368704/1782541662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070713280545673216/8LV36oZJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 147,
+          "like_count": 143,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 510
+        },
+        "url": "",
+        "username": "olefin13966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

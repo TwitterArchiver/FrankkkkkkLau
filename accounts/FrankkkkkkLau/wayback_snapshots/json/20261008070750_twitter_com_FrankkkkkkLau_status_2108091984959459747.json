@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108091978466709504"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2108091984959459747",
+    "created_at": "2026-10-08T07:07:50.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T08:07:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108091984959459747"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mUXx10XDWA",
+          "end": 38,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2108091984959459747/photo/1",
+          "media_key": "3_2108091978466709504",
+          "start": 15,
+          "url": "https://t.co/mUXx10XDWA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108091984959459747",
+    "lang": "cy",
+    "media_metadata": [
+      {
+        "media_key": "3_2108091978466709504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "9.1% Gallifrey https://t.co/mUXx10XDWA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1572,
+        "media_key": "3_2108091978466709504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFyfDpb0AA27e7.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108091978466709504"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2108091984959459747",
+        "created_at": "2026-10-08T07:07:50.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:07:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108091984959459747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mUXx10XDWA",
+              "end": 38,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2108091984959459747/photo/1",
+              "media_key": "3_2108091978466709504",
+              "start": 15,
+              "url": "https://t.co/mUXx10XDWA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108091984959459747",
+        "lang": "cy",
+        "media_metadata": [
+          {
+            "media_key": "3_2108091978466709504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "9.1% Gallifrey https://t.co/mUXx10XDWA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2108091984959459747",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 1137,
+          "like_count": 15028,
+          "listed_count": 1,
+          "media_count": 671,
+          "tweet_count": 2754
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

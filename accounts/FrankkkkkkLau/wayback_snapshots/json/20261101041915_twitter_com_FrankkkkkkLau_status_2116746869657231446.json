@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2116507136591311283",
+    "created_at": "2026-11-01T04:19:15.000Z",
+    "display_text_range": [
+      9,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T05:19:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116746869657231446"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "383085243",
+          "start": 0,
+          "username": "1011520"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 32,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2116462277578899669",
+          "start": 9,
+          "url": "https://t.co/Esd8CWzUUm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116746869657231446",
+    "in_reply_to_user_id": "383085243",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116462277578899669",
+        "type": "quoted"
+      },
+      {
+        "id": "2116580471513702617",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1011520 https://t.co/Esd8CWzUUm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2116507136591311283",
+        "created_at": "2026-11-01T04:19:15.000Z",
+        "display_text_range": [
+          9,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:19:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116746869657231446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "383085243",
+              "start": 0,
+              "username": "1011520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 32,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2116462277578899669",
+              "start": 9,
+              "url": "https://t.co/Esd8CWzUUm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116746869657231446",
+        "in_reply_to_user_id": "383085243",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116462277578899669",
+            "type": "quoted"
+          },
+          {
+            "id": "2116580471513702617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1011520 https://t.co/Esd8CWzUUm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "383085243",
+        "conversation_id": "2116507136591311283",
+        "created_at": "2026-10-31T17:18:03.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:18:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116580471513702617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116580471513702617",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116507136591311283",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 你这个cnip怎么做到的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2115883687426613454",
+        "created_at": "2026-10-31T09:28:23.000Z",
+        "display_text_range": [
+          16,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116462277578899669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1849826752891408385",
+              "start": 0,
+              "username": "Noa__Shirayuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116462277578899669",
+        "in_reply_to_user_id": "1849826752891408385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116427884055404969",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Noa__Shirayuki 用GoodbyeDPI之类的远古时期的工具就行））"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116746869657231446",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1216,
+          "following_count": 1022,
+          "like_count": 16012,
+          "listed_count": 1,
+          "media_count": 728,
+          "tweet_count": 2949
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-01T07:22:32.000Z",
+        "description": "",
+        "id": "383085243",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116729597828186235",
+        "name": "睡了",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/383085243/1793287797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115826721903808512/O3xVWeS9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1012,
+          "following_count": 12,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "1011520",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-25T14:54:21.000Z",
+        "description": "專業銳評 & 情色藝術家\nIT（Windows Server）｜業餘混音／音樂鑑賞／攝影\n🇹🇼漢語(正體中文/簡體中文)｜🇭🇰🇲🇴粵語｜🇯🇵日語\n動畫／Galgame 愛好者",
+        "id": "1849826752891408385",
+        "is_identity_verified": false,
+        "location": "Macao(SAR) ,China",
+        "most_recent_tweet_id": "2116462489147941250",
+        "name": "白雪乃愛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849826752891408385/1729870550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849837151518851072/QsQejokl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 95,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 438
+        },
+        "url": "",
+        "username": "Noa__Shirayuki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

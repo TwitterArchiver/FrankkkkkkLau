@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2106395290081378787",
+    "created_at": "2026-10-03T14:52:49.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T15:52:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106397064859127981"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1804764703891361792",
+          "start": 0,
+          "username": "tangsunny_1225"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106397064859127981",
+    "in_reply_to_user_id": "1804764703891361792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106395290081378787",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tangsunny_1225 靠北我连不上"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2106395290081378787",
+        "created_at": "2026-10-03T14:52:49.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106397064859127981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1804764703891361792",
+              "start": 0,
+              "username": "tangsunny_1225"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106397064859127981",
+        "in_reply_to_user_id": "1804764703891361792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106395290081378787",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tangsunny_1225 靠北我连不上"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804764703891361792",
+        "conversation_id": "2106395290081378787",
+        "created_at": "2026-10-03T14:45:46.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:45:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106395290081378787"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "SunnyTang（废话摸鱼小推友）'s Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1qKDz…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1qKDzWnMkmVJV",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2106395292430118912/zOcJU0hg?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2106395292430118912/zOcJU0hg?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 一边聊天，一边看别人三缺一 / X",
+              "unwound_url": "https://x.com/i/spaces/1qKDzWnMkmVJV",
+              "url": "https://t.co/YFxNQG91uV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106395290081378787",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YFxNQG91uV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2106397064859127981",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1119,
+          "following_count": 1114,
+          "like_count": 14773,
+          "listed_count": 1,
+          "media_count": 652,
+          "tweet_count": 2701
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-23T06:33:43.000Z",
+        "description": "一個港澳推主中文圈的綜合食瓜族｜日本語上手&勉強中 広東語、中国語、英語OK｜佛系更新，分享日常生活&外國行",
+        "id": "1804764703891361792",
+        "is_identity_verified": false,
+        "location": "虛擬澳門區部門",
+        "most_recent_tweet_id": "2106395290081378787",
+        "name": "SunnyTang（废话摸鱼小推友）",
+        "pinned_tweet_id": "2090070220060938706",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804764703891361792/1764645137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995692460371300352/yF48Zthp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 127,
+          "like_count": 3066,
+          "listed_count": 0,
+          "media_count": 230,
+          "tweet_count": 1594
+        },
+        "url": "",
+        "username": "tangsunny_1225",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2123679711377383724",
+    "created_at": "2026-11-20T07:52:16.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:52:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123685846021026041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105689416882876416",
+          "start": 0,
+          "username": "queslibre"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123685846021026041",
+    "in_reply_to_user_id": "2105689416882876416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123685713371861044",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@queslibre 这么强"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2123679711377383724",
+        "created_at": "2026-11-20T07:52:16.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:52:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123685846021026041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105689416882876416",
+              "start": 0,
+              "username": "queslibre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123685846021026041",
+        "in_reply_to_user_id": "2105689416882876416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123685713371861044",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@queslibre 这么强"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105689416882876416",
+        "conversation_id": "2123679711377383724",
+        "created_at": "2026-11-20T07:51:44.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123685713371861044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123685713371861044",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123685379006149091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 甚至可以出现warp出下1400的神迹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2123685846021026041",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 1000,
+          "like_count": 16707,
+          "listed_count": 1,
+          "media_count": 773,
+          "tweet_count": 3106
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T16:02:11.000Z",
+        "description": "前世： @com0loquieras\n今世：完美继承前世的所有特点",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 4,
+                "username": "com0loquieras"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fuckxter.site",
+                "end": 23,
+                "expanded_url": "https://fuckxter.site",
+                "start": 0,
+                "url": "https://t.co/9tYZ3FJwgC"
+              }
+            ]
+          }
+        },
+        "id": "2105689416882876416",
+        "is_identity_verified": false,
+        "location": "República de Colombia",
+        "most_recent_tweet_id": "2123685713371861044",
+        "name": "St. Claro",
+        "pinned_tweet_id": "2119098726618894419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105689416882876416/1791041687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111852850481598464/Y4B67k75_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 128,
+          "like_count": 2156,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 969
+        },
+        "url": "https://t.co/9tYZ3FJwgC",
+        "username": "queslibre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

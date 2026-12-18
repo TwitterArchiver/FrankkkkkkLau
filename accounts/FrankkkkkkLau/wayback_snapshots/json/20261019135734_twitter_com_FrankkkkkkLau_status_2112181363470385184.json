@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112176934184779776",
+        "3_2112177122530000896",
+        "3_2112177658717151232"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112181363470385184",
+    "created_at": "2026-10-19T13:57:34.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:57:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112181363470385184"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "君子无戏言，虽然延后了两个季度，硬件总投资二百三十五日元约合十万人民币的机器已经准备就绪。 评论区留言系统与版本，随机挑选幸运儿无门槛送机。 目前已有模板： debian13 debian12 debian11 ubuntu 24.04 lts ubuntu 22.04 lts ubuntu 20.04 lts 也可留言其他系统与版本，有cloudimage都能开。 我们的目标：先亏个两千万日元。 PS: 自动化系统将在下个月开放。目前为抢先体验。 ⠘⠬⢨⢆⡑⢈⠖⡤⡂⠨⢅⡤⡂⠇⠡⢰⢆⢌⢊⣐⢌⠊⡤⠦⡢⠱⠒⠩⡢⡄⠨⢈⡤⠌⠌⢒⠍⠥⠉⠆⠘⢄⡰⢐⡉⢘⡡⢘⠤⠩⢠⠚⠲⠆⢰⢁⠉⠦ ⡈⡘⠓⠪⢡⢰⠊⡤⢃⣠⢃⢆⡃⠆⠃⠍⠘⢘⠊⣐⠩⠴⢈⢰⠒⢊⢠⢌⢠⢊⠬⠱⣄⠎⠆⢒⢅⠴⠴⠃⠴⢆⢆⠡⢊⢆⠦⢨⠡⠲⠍⠒⠒⡒⠃⡑⠣⣀⣂⢅⡆⣁⢅⠴⢐⢂⠓⠲⢑⠖⠲ ⡁⢊⣈⣐ ⡃⠣⠎⠰⠥ ⡨⢁⠆⢘⡰⠤ ⢠⠲⠒⠴⠢⠅⢉⠨⢉⠌⠆⢌⠍⠚⠋ ⡄⡊⠤⠰⠑⡄⠔ ⢰⢔⠉⠢⡅",
+          "display_url": "t.me/ZSDXRelay/870",
+          "end": 56,
+          "expanded_url": "https://t.me/ZSDXRelay/870",
+          "images": [
+            {
+              "height": 161,
+              "url": "https://pbs.twimg.com/news_img/2112181370936246272/PEk3Vf4m?format=jpg&name=orig",
+              "width": 320
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112181370936246272/PEk3Vf4m?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 33,
+          "status": 200,
+          "title": "双鸭山教育基金会",
+          "unwound_url": "https://t.me/ZSDXRelay/870",
+          "url": "https://t.co/i4UHioUysK"
+        },
+        {
+          "display_url": "pic.x.com/E2FbnCbgMC",
+          "end": 90,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+          "media_key": "3_2112176934184779776",
+          "start": 67,
+          "url": "https://t.co/E2FbnCbgMC"
+        },
+        {
+          "display_url": "pic.x.com/E2FbnCbgMC",
+          "end": 90,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+          "media_key": "3_2112177122530000896",
+          "start": 67,
+          "url": "https://t.co/E2FbnCbgMC"
+        },
+        {
+          "display_url": "pic.x.com/E2FbnCbgMC",
+          "end": 90,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+          "media_key": "3_2112177658717151232",
+          "start": 67,
+          "url": "https://t.co/E2FbnCbgMC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112181363470385184",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112176934184779776"
+      },
+      {
+        "media_key": "3_2112177122530000896"
+      },
+      {
+        "media_key": "3_2112177658717151232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "新的赛博鸡蛋\n小白学长送香港落地机，4C 1G 8G 无限流量\n在https://t.co/i4UHioUysK 留言系统和版本即可 https://t.co/E2FbnCbgMC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1215,
+        "media_key": "3_2112176934184779776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_1uxjbgAA1kpf.jpg",
+        "width": 825
+      },
+      {
+        "height": 400,
+        "media_key": "3_2112177122530000896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_15vMbgAAClSF.png",
+        "width": 750
+      },
+      {
+        "height": 464,
+        "media_key": "3_2112177658717151232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_2Y8paIAAVZBj.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112176934184779776",
+            "3_2112177122530000896",
+            "3_2112177658717151232"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112181363470385184",
+        "created_at": "2026-10-19T13:57:34.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:57:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112181363470385184"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "君子无戏言，虽然延后了两个季度，硬件总投资二百三十五日元约合十万人民币的机器已经准备就绪。 评论区留言系统与版本，随机挑选幸运儿无门槛送机。 目前已有模板： debian13 debian12 debian11 ubuntu 24.04 lts ubuntu 22.04 lts ubuntu 20.04 lts 也可留言其他系统与版本，有cloudimage都能开。 我们的目标：先亏个两千万日元。 PS: 自动化系统将在下个月开放。目前为抢先体验。 ⠘⠬⢨⢆⡑⢈⠖⡤⡂⠨⢅⡤⡂⠇⠡⢰⢆⢌⢊⣐⢌⠊⡤⠦⡢⠱⠒⠩⡢⡄⠨⢈⡤⠌⠌⢒⠍⠥⠉⠆⠘⢄⡰⢐⡉⢘⡡⢘⠤⠩⢠⠚⠲⠆⢰⢁⠉⠦ ⡈⡘⠓⠪⢡⢰⠊⡤⢃⣠⢃⢆⡃⠆⠃⠍⠘⢘⠊⣐⠩⠴⢈⢰⠒⢊⢠⢌⢠⢊⠬⠱⣄⠎⠆⢒⢅⠴⠴⠃⠴⢆⢆⠡⢊⢆⠦⢨⠡⠲⠍⠒⠒⡒⠃⡑⠣⣀⣂⢅⡆⣁⢅⠴⢐⢂⠓⠲⢑⠖⠲ ⡁⢊⣈⣐ ⡃⠣⠎⠰⠥ ⡨⢁⠆⢘⡰⠤ ⢠⠲⠒⠴⠢⠅⢉⠨⢉⠌⠆⢌⠍⠚⠋ ⡄⡊⠤⠰⠑⡄⠔ ⢰⢔⠉⠢⡅",
+              "display_url": "t.me/ZSDXRelay/870",
+              "end": 56,
+              "expanded_url": "https://t.me/ZSDXRelay/870",
+              "images": [
+                {
+                  "height": 161,
+                  "url": "https://pbs.twimg.com/news_img/2112181370936246272/PEk3Vf4m?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112181370936246272/PEk3Vf4m?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 33,
+              "status": 200,
+              "title": "双鸭山教育基金会",
+              "unwound_url": "https://t.me/ZSDXRelay/870",
+              "url": "https://t.co/i4UHioUysK"
+            },
+            {
+              "display_url": "pic.x.com/E2FbnCbgMC",
+              "end": 90,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+              "media_key": "3_2112176934184779776",
+              "start": 67,
+              "url": "https://t.co/E2FbnCbgMC"
+            },
+            {
+              "display_url": "pic.x.com/E2FbnCbgMC",
+              "end": 90,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+              "media_key": "3_2112177122530000896",
+              "start": 67,
+              "url": "https://t.co/E2FbnCbgMC"
+            },
+            {
+              "display_url": "pic.x.com/E2FbnCbgMC",
+              "end": 90,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2112181363470385184/photo/1",
+              "media_key": "3_2112177658717151232",
+              "start": 67,
+              "url": "https://t.co/E2FbnCbgMC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112181363470385184",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112176934184779776"
+          },
+          {
+            "media_key": "3_2112177122530000896"
+          },
+          {
+            "media_key": "3_2112177658717151232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新的赛博鸡蛋\n小白学长送香港落地机，4C 1G 8G 无限流量\n在https://t.co/i4UHioUysK 留言系统和版本即可 https://t.co/E2FbnCbgMC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2112181363470385184",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1197,
+          "following_count": 1160,
+          "like_count": 15520,
+          "listed_count": 1,
+          "media_count": 700,
+          "tweet_count": 2844
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

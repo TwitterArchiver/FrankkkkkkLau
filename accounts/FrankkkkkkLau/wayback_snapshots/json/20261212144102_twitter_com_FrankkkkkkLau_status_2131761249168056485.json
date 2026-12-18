@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131716151290073511",
+    "created_at": "2026-12-12T14:41:02.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T15:41:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131761249168056485"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1995146888249778177",
+          "start": 0,
+          "username": "Rin_Mashiro_"
+        },
+        {
+          "end": 24,
+          "id": "759637054435110912",
+          "start": 14,
+          "username": "nebulucia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131761249168056485",
+    "in_reply_to_user_id": "1995146888249778177",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131754899302195493",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Rin_Mashiro_ @nebulucia 草他"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131716151290073511",
+        "created_at": "2026-12-12T14:41:02.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T15:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131761249168056485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1995146888249778177",
+              "start": 0,
+              "username": "Rin_Mashiro_"
+            },
+            {
+              "end": 24,
+              "id": "759637054435110912",
+              "start": 14,
+              "username": "nebulucia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131761249168056485",
+        "in_reply_to_user_id": "1995146888249778177",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131754899302195493",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Rin_Mashiro_ @nebulucia 草他"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1995146888249778177",
+        "conversation_id": "2131716151290073511",
+        "created_at": "2026-12-12T14:15:48.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T15:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131754899302195493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "759637054435110912",
+              "start": 0,
+              "username": "nebulucia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131754899302195493",
+        "in_reply_to_user_id": "759637054435110912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131754575917126100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@nebulucia 你再这样😡😡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131761249168056485",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 1008,
+          "like_count": 18255,
+          "listed_count": 2,
+          "media_count": 845,
+          "tweet_count": 3500
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-30T15:04:29.000Z",
+        "description": "VPS梦女｜J-POP｜LLM｜ACGN｜JP EN CN｜随意的穷困潦倒的玩具开发者 \n·商务rin@akarin.cc ·赞助https://t.co/4kZQXwvSi3  ·爱发电https://t.co/Bqp401GaYI",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "akarin.cc/payforme",
+                "end": 88,
+                "expanded_url": "http://akarin.cc/payforme",
+                "start": 65,
+                "url": "https://t.co/4kZQXwvSi3"
+              },
+              {
+                "display_url": "aka.akarin.cc",
+                "end": 117,
+                "expanded_url": "http://aka.akarin.cc",
+                "start": 94,
+                "url": "https://t.co/Bqp401GaYI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akarin.cc",
+                "end": 23,
+                "expanded_url": "https://akarin.cc",
+                "start": 0,
+                "url": "https://t.co/KetIW28Lsq"
+              }
+            ]
+          }
+        },
+        "id": "1995146888249778177",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131761127323554264",
+        "name": "Rin",
+        "pinned_tweet_id": "2126186757553062171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1995146888249778177/1797075680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006297830823215106/c2krAf_a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 802,
+          "following_count": 229,
+          "like_count": 6361,
+          "listed_count": 1,
+          "media_count": 1178,
+          "tweet_count": 11576
+        },
+        "url": "https://t.co/KetIW28Lsq",
+        "username": "Rin_Mashiro_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "INFP | Rarely check DMs \n\n📷 Photography (Aviation & Landscape)\n🎨 AIGC & Custom LoRA \n\nYour support and love for my works is appreciated!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/nebulucia",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/nebulucia",
+                "start": 0,
+                "url": "https://t.co/a5JtbZcHzZ"
+              }
+            ]
+          }
+        },
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "Adelaide",
+        "most_recent_tweet_id": "2131756419049570672",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1796484070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7533,
+          "following_count": 1981,
+          "like_count": 20091,
+          "listed_count": 26,
+          "media_count": 608,
+          "tweet_count": 10489
+        },
+        "url": "https://t.co/a5JtbZcHzZ",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

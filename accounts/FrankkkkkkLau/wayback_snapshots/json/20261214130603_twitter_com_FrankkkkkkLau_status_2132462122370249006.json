@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132462117051875328"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2132462122370249006",
+    "created_at": "2026-12-14T13:06:03.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:06:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132462122370249006"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GI84iOhKl5",
+          "end": 30,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2132462122370249006/photo/1",
+          "media_key": "3_2132462117051875328",
+          "start": 7,
+          "url": "https://t.co/GI84iOhKl5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132462122370249006",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2132462117051875328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "ok wow https://t.co/GI84iOhKl5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 259,
+        "media_key": "3_2132462117051875328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgG_0fawAApGzs.jpg",
+        "width": 269
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132462117051875328"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2132462122370249006",
+        "created_at": "2026-12-14T13:06:03.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:06:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132462122370249006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GI84iOhKl5",
+              "end": 30,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2132462122370249006/photo/1",
+              "media_key": "3_2132462117051875328",
+              "start": 7,
+              "url": "https://t.co/GI84iOhKl5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132462122370249006",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132462117051875328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ok wow https://t.co/GI84iOhKl5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2132462122370249006",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 1007,
+          "like_count": 18437,
+          "listed_count": 3,
+          "media_count": 853,
+          "tweet_count": 3556
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

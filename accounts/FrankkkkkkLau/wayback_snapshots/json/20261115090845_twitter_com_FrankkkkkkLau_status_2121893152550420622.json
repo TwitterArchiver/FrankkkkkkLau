@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121893105129684993"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2121606030933233971",
+    "created_at": "2026-11-15T09:08:45.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T10:08:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121893152550420622"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xq3qLmXKbM",
+          "end": 30,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2121893152550420622/photo/1",
+          "media_key": "3_2121893105129684993",
+          "start": 7,
+          "url": "https://t.co/xq3qLmXKbM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121893152550420622",
+    "in_reply_to_user_id": "1672761170040692739",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121893105129684993"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121606030933233971",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁点的翻译😡 https://t.co/xq3qLmXKbM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 309,
+        "media_key": "3_2121893105129684993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJ6iW6bAAEUgx7.png",
+        "width": 314
+      },
+      {
+        "height": 445,
+        "media_key": "3_2121605837919842304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXF1RNKbcAAtFqm.jpg",
+        "width": 970
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121893105129684993"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2121606030933233971",
+        "created_at": "2026-11-15T09:08:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:08:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121893152550420622"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xq3qLmXKbM",
+              "end": 30,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2121893152550420622/photo/1",
+              "media_key": "3_2121893105129684993",
+              "start": 7,
+              "url": "https://t.co/xq3qLmXKbM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121893152550420622",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121893105129684993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121606030933233971",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁点的翻译😡 https://t.co/xq3qLmXKbM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121605837919842304"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2121606030933233971",
+        "created_at": "2026-11-14T14:07:49.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121606030933233971"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eIa07NPYIR",
+              "end": 38,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2121606030933233971/photo/1",
+              "media_key": "3_2121605837919842304",
+              "start": 15,
+              "url": "https://t.co/eIa07NPYIR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121606030933233971",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2121605837919842304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 381,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "Wazzup Beijing https://t.co/eIa07NPYIR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2121893152550420622",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1238,
+          "following_count": 1004,
+          "like_count": 16586,
+          "listed_count": 1,
+          "media_count": 764,
+          "tweet_count": 3072
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

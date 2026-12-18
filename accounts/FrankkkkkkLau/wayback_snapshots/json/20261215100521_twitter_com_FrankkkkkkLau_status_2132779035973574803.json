@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2132087389569049051",
+    "created_at": "2026-12-15T10:05:21.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:05:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132779035973574803"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2070712632391368704",
+          "start": 0,
+          "username": "olefin13966"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132779035973574803",
+    "in_reply_to_user_id": "2070712632391368704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132486635279544732",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@olefin13966 大会员装扮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2132087389569049051",
+        "created_at": "2026-12-15T10:05:21.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132779035973574803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2070712632391368704",
+              "start": 0,
+              "username": "olefin13966"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132779035973574803",
+        "in_reply_to_user_id": "2070712632391368704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132486635279544732",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@olefin13966 大会员装扮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070712632391368704",
+        "conversation_id": "2132087389569049051",
+        "created_at": "2026-12-14T14:43:28.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132486635279544732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132486635279544732",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 73,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132087389569049051",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 那個上面藍色的標題框怎麼來的，概念版嗎？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2132779035973574803",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 1006,
+          "like_count": 18485,
+          "listed_count": 3,
+          "media_count": 854,
+          "tweet_count": 3566
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T03:37:02.000Z",
+        "description": "在渾水中試圖找到屬於自己的壹方天地。如果用日語了，那説明多半是給某些蛤蟆和他們的爸爸看的。\n     濁った水の中で、自分だけの居場所を探してる。日本語で書いてたら、たいてい一部のカエルどもとそのパパに向けて書いてるってこと。",
+        "id": "2070712632391368704",
+        "is_identity_verified": false,
+        "location": "Leo‘s SEKAI",
+        "most_recent_tweet_id": "2132757619232461228",
+        "name": "おれふぃん🔨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070712632391368704/1782541662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070713280545673216/8LV36oZJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 147,
+          "like_count": 154,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 978
+        },
+        "url": "",
+        "username": "olefin13966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

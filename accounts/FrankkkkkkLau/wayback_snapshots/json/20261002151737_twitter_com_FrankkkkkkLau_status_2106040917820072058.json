@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2106033134886428810",
+    "created_at": "2026-10-02T15:17:37.000Z",
+    "display_text_range": [
+      10,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T16:17:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106040917820072058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2083196399211200512",
+          "start": 0,
+          "username": "kuukiwfn"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Let the Accent Oracle identify your non-native English accent with precision! The BoldVoice Accent Oracle is the most accurate AI-powered accent detection tool available. Try our free accent checker to analyze your English pronunciation and discover your test results instantly. This powerful accent detection software can guess your accent when speaking English and help you improve your English speaking skills. Perfect for non-native English speakers looking to refine their accent and communication.",
+          "display_url": "start.boldvoice.com/accent-guesser",
+          "end": 38,
+          "expanded_url": "https://start.boldvoice.com/accent-guesser",
+          "images": [
+            {
+              "height": 963,
+              "url": "https://pbs.twimg.com/news_img/2106040926787571712/aJmBlLfb?format=jpg&name=orig",
+              "width": 1600
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2106040926787571712/aJmBlLfb?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 15,
+          "status": 200,
+          "title": "BoldVoice Accent Oracle",
+          "unwound_url": "https://start.boldvoice.com/accent-guesser",
+          "url": "https://t.co/MAt8wJOMpR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106040917820072058",
+    "in_reply_to_user_id": "2083196399211200512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106033134886428810",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kuukiwfn 试试这个\nhttps://t.co/MAt8wJOMpR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2106033118968963072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToh9qVaYAAx2RK.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2106033134886428810",
+        "created_at": "2026-10-02T15:17:37.000Z",
+        "display_text_range": [
+          10,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T16:17:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106040917820072058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2083196399211200512",
+              "start": 0,
+              "username": "kuukiwfn"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Let the Accent Oracle identify your non-native English accent with precision! The BoldVoice Accent Oracle is the most accurate AI-powered accent detection tool available. Try our free accent checker to analyze your English pronunciation and discover your test results instantly. This powerful accent detection software can guess your accent when speaking English and help you improve your English speaking skills. Perfect for non-native English speakers looking to refine their accent and communication.",
+              "display_url": "start.boldvoice.com/accent-guesser",
+              "end": 38,
+              "expanded_url": "https://start.boldvoice.com/accent-guesser",
+              "images": [
+                {
+                  "height": 963,
+                  "url": "https://pbs.twimg.com/news_img/2106040926787571712/aJmBlLfb?format=jpg&name=orig",
+                  "width": 1600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2106040926787571712/aJmBlLfb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 15,
+              "status": 200,
+              "title": "BoldVoice Accent Oracle",
+              "unwound_url": "https://start.boldvoice.com/accent-guesser",
+              "url": "https://t.co/MAt8wJOMpR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106040917820072058",
+        "in_reply_to_user_id": "2083196399211200512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106033134886428810",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuukiwfn 试试这个\nhttps://t.co/MAt8wJOMpR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106033118968963072"
+          ]
+        },
+        "author_id": "2083196399211200512",
+        "conversation_id": "2106033134886428810",
+        "created_at": "2026-10-02T14:46:42.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:46:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106033134886428810"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nPSSIIRh0u",
+              "end": 78,
+              "expanded_url": "https://x.com/kuukiwfn/status/2106033134886428810/photo/1",
+              "media_key": "3_2106033118968963072",
+              "start": 55,
+              "url": "https://t.co/nPSSIIRh0u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106033134886428810",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106033118968963072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟們我用這個網站測試了三遍口音\n一直說是日本口音\n媽的 他是不是只顯示日本口音阿😵‍💫😵‍💫😇😇🤦🏼‍♂️ https://t.co/nPSSIIRh0u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2106040917820072058",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1121,
+          "following_count": 1115,
+          "like_count": 14766,
+          "listed_count": 1,
+          "media_count": 651,
+          "tweet_count": 2700
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-31T14:22:20.000Z",
+        "description": "ｋｕｕｋｉ　\nAGENDER | AROMANTIC ASEXUAL \nsh/od twt\njoined 31/7/26 (5th acc\n\n████████████████████",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/kuukiwtf",
+                "end": 23,
+                "expanded_url": "http://x.com/kuukiwtf",
+                "start": 0,
+                "url": "https://t.co/aDk4cjJeIM"
+              }
+            ]
+          }
+        },
+        "id": "2083196399211200512",
+        "is_identity_verified": true,
+        "location": "ｉｎｔｅｒｎｅｔ",
+        "most_recent_tweet_id": "2106040561421742491",
+        "name": "kuuki",
+        "pinned_tweet_id": "2091204360248381856",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083196399211200512/1785509200",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083202604855926784/BKn2wpol_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 277,
+          "like_count": 11618,
+          "listed_count": 0,
+          "media_count": 375,
+          "tweet_count": 1719
+        },
+        "url": "https://t.co/aDk4cjJeIM",
+        "username": "kuukiwfn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

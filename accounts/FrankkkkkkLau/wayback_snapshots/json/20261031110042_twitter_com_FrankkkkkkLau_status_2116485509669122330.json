@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2116459620290150656",
+    "created_at": "2026-10-31T11:00:42.000Z",
+    "display_text_range": [
+      26,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:00:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116485509669122330"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "759637054435110912",
+          "start": 0,
+          "username": "nebulucia"
+        },
+        {
+          "end": 25,
+          "id": "1953393801340575744",
+          "start": 11,
+          "username": "n473428097803"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116485509669122330",
+    "in_reply_to_user_id": "759637054435110912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116470542903771261",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nebulucia @n473428097803 😡干什么!"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2116459620290150656",
+        "created_at": "2026-10-31T11:00:42.000Z",
+        "display_text_range": [
+          26,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:00:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116485509669122330"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "759637054435110912",
+              "start": 0,
+              "username": "nebulucia"
+            },
+            {
+              "end": 25,
+              "id": "1953393801340575744",
+              "start": 11,
+              "username": "n473428097803"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116485509669122330",
+        "in_reply_to_user_id": "759637054435110912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116470542903771261",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nebulucia @n473428097803 😡干什么!"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "759637054435110912",
+        "conversation_id": "2116459620290150656",
+        "created_at": "2026-10-31T10:01:14.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:01:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116470542903771261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1953393801340575744",
+              "start": 0,
+              "username": "n473428097803"
+            },
+            {
+              "end": 40,
+              "id": "1672761170040692739",
+              "start": 26,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116470542903771261",
+        "in_reply_to_user_id": "1953393801340575744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116470358601863521",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@n473428097803 喔 我悟了\n\n缺鎖\n\n@FrankkkkkkLau"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116485509669122330",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1217,
+          "following_count": 1024,
+          "like_count": 16001,
+          "listed_count": 1,
+          "media_count": 730,
+          "tweet_count": 2947
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "🇦🇺 Alumni｜🛡️Cyber-seco｜📷Photog｜✈️Roam\n\nSearching for a sense of self in a foreign crowd.",
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "Wonderland",
+        "most_recent_tweet_id": "2116485497992495205",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1792286648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2372,
+          "following_count": 1910,
+          "like_count": 11784,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 6426
+        },
+        "url": "",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T09:52:50.000Z",
+        "description": "正处于破产边缘,希望好心人能送我一个codex😍\n\nStudent. Coder. Maker.\n网络路由 / 硬件改造 /业余电工\n日本語勉強中✍️\nNo English😵‍💫\n虽然不懂代码,但是可以找我咨询一些关于线路vps、Xray管之类的\n玩过很多种类的VPS,对于线路有过深入研究🤔",
+        "id": "1953393801340575744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116470358601863521",
+        "name": "skth",
+        "pinned_tweet_id": "2098835016910577770",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953393801340575744/1792081590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958218963021893632/IQwGIsj8_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 108,
+          "like_count": 1702,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "n473428097803",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

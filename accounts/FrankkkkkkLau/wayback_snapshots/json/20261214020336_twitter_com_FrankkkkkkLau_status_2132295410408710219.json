@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131939855676694901",
+    "created_at": "2026-12-14T02:03:36.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T03:03:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132295410408710219"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2193559340",
+          "start": 0,
+          "username": "Evf_Trotsky"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132295410408710219",
+    "in_reply_to_user_id": "2193559340",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132176967848071351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Evf_Trotsky 👀真的假的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131939855676694901",
+        "created_at": "2026-12-14T02:03:36.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T03:03:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132295410408710219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2193559340",
+              "start": 0,
+              "username": "Evf_Trotsky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132295410408710219",
+        "in_reply_to_user_id": "2193559340",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132176967848071351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Evf_Trotsky 👀真的假的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2193559340",
+        "conversation_id": "2131939855676694901",
+        "created_at": "2026-12-13T18:12:57.000Z",
+        "display_text_range": [
+          46,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T19:12:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132176967848071351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 28,
+              "id": "1567670093550858242",
+              "start": 15,
+              "username": "ATRI_5201314"
+            },
+            {
+              "end": 45,
+              "id": "2128145497806589952",
+              "start": 29,
+              "username": "autumnpear_1103"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132176967848071351",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132137151185985944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau @ATRI_5201314 @autumnpear_1103 咖啡喝太少了，你學我一天4個shot往上🤤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2132295410408710219",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1008,
+          "like_count": 18360,
+          "listed_count": 2,
+          "media_count": 850,
+          "tweet_count": 3526
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-11-14T05:13:45.000Z",
+        "description": "中老年少女\n烏克蘭閒散人士\n飛天拉麵神教中國教區修女\n德涅斯特河沿岸摩爾達維亞共和國駐華大使",
+        "id": "2193559340",
+        "is_identity_verified": false,
+        "location": "Одеса,Україна",
+        "most_recent_tweet_id": "2132191934664098027",
+        "name": "細洛EvfrosiniaTC",
+        "pinned_tweet_id": "2113389514005549280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2193559340/1578922022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131750359227867136/StiSICpS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 212,
+          "like_count": 6586,
+          "listed_count": 3,
+          "media_count": 882,
+          "tweet_count": 6636
+        },
+        "url": "",
+        "username": "Evf_Trotsky",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

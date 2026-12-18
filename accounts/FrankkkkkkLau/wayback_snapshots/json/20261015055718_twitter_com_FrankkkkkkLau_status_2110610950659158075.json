@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110610941813665792"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2110409561245135143",
+    "created_at": "2026-10-15T05:57:18.000Z",
+    "display_text_range": [
+      15,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T06:57:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110610950659158075"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1834876150470021120",
+          "start": 0,
+          "username": "Lazriel_UnOffi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WxBsbvbOsD",
+          "end": 39,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2110610950659158075/photo/1",
+          "media_key": "3_2110610941813665792",
+          "start": 16,
+          "url": "https://t.co/WxBsbvbOsD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110610950659158075",
+    "in_reply_to_user_id": "1834876150470021120",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2110610941813665792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110610099756781908",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lazriel_UnOffi https://t.co/WxBsbvbOsD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2460,
+        "media_key": "3_2110610941813665792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpleBXbMAAcjsC.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110610941813665792"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2110409561245135143",
+        "created_at": "2026-10-15T05:57:18.000Z",
+        "display_text_range": [
+          15,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110610950659158075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1834876150470021120",
+              "start": 0,
+              "username": "Lazriel_UnOffi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WxBsbvbOsD",
+              "end": 39,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110610950659158075/photo/1",
+              "media_key": "3_2110610941813665792",
+              "start": 16,
+              "url": "https://t.co/WxBsbvbOsD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110610950659158075",
+        "in_reply_to_user_id": "1834876150470021120",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2110610941813665792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110610099756781908",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lazriel_UnOffi https://t.co/WxBsbvbOsD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1834876150470021120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2110409561245135143",
+        "created_at": "2026-10-15T05:53:55.000Z",
+        "display_text_range": [
+          29,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:53:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110610099756781908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 28,
+              "id": "1995146888249778177",
+              "start": 15,
+              "username": "Rin_Mashiro_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "policies.google.com/country-associ…",
+              "end": 88,
+              "expanded_url": "https://policies.google.com/country-association-form",
+              "start": 65,
+              "status": 200,
+              "title": "Sign in - Google Accounts",
+              "unwound_url": "https://accounts.google.com/v3/signin/identifier?continue=https://policies.google.com/country-association-form&followup=https://policies.google.com/country-association-form&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2062085815:1791968862704201",
+              "url": "https://t.co/U0jIL3ZZys"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110610099756781908",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110418086025441685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau @Rin_Mashiro_ play商店地區不等於你google賬戶TOS地區，這倆是互相獨立的。\nhttps://t.co/U0jIL3ZZys"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2110610950659158075",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 1154,
+          "like_count": 15347,
+          "listed_count": 1,
+          "media_count": 690,
+          "tweet_count": 2817
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-14T08:45:56.000Z",
+        "description": "",
+        "id": "1834876150470021120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110610099756781908",
+        "name": "Lazriel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834876150470021120/1732097476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081723884488077312/J9GY2QDI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 36,
+          "like_count": 7,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "Lazriel_UnOffi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

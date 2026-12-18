@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2106682407772725721",
+    "created_at": "2026-10-04T10:16:40.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T11:16:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106689954239906240"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2081779662104236032",
+          "start": 0,
+          "username": "Kusuriawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106689954239906240",
+    "in_reply_to_user_id": "2081779662104236032",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106682407772725721",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kusuriawa 👀👀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2106682407772725721",
+        "created_at": "2026-10-04T10:16:40.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T11:16:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106689954239906240"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2081779662104236032",
+              "start": 0,
+              "username": "Kusuriawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106689954239906240",
+        "in_reply_to_user_id": "2081779662104236032",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106682407772725721",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kusuriawa 👀👀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081779662104236032",
+        "conversation_id": "2106682407772725721",
+        "created_at": "2026-10-04T09:46:40.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:46:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106682407772725721"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aoim33/status/…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/aoim33/status/2106341404964426224",
+              "start": 8,
+              "url": "https://t.co/fZzyhpFOYj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106682407772725721",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106341404964426224",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "↖️受害者在此 https://t.co/fZzyhpFOYj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2106689954239906240",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1119,
+          "following_count": 1117,
+          "like_count": 14826,
+          "listed_count": 1,
+          "media_count": 657,
+          "tweet_count": 2718
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T16:33:40.000Z",
+        "description": "ワタシは誰か？\nSecond account: @KusuriSecond",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "KusuriSecond"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Kusuriawa",
+                "end": 23,
+                "expanded_url": "https://t.me/Kusuriawa",
+                "start": 0,
+                "url": "https://t.co/jop92rDtDb"
+              }
+            ]
+          }
+        },
+        "id": "2081779662104236032",
+        "is_identity_verified": false,
+        "location": "キミのココロ",
+        "most_recent_tweet_id": "2106689658596032984",
+        "name": "Kusuri",
+        "pinned_tweet_id": "2103090331042668696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081779662104236032/1790381599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103638247461335040/T2g7_wog_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 503,
+          "following_count": 474,
+          "like_count": 3646,
+          "listed_count": 2,
+          "media_count": 25,
+          "tweet_count": 456
+        },
+        "url": "https://t.co/jop92rDtDb",
+        "username": "Kusuriawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

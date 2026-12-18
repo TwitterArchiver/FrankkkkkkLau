@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2120090272419999834",
+    "created_at": "2026-11-10T09:44:44.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T10:44:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120090272419999834"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105689416882876416",
+          "start": 3,
+          "username": "queslibre"
+        }
+      ],
+      "urls": [
+        {
+          "description": "一个简易的跨平台、强伪装、高性能代理协议实现. Contribute to orgmio/mio development by creating an account on GitHub.",
+          "display_url": "github.com/orgmio/mio",
+          "end": 52,
+          "expanded_url": "https://github.com/orgmio/mio",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 29,
+          "status": 200,
+          "title": "GitHub - orgmio/mio: 一个简易的跨平台、强伪装、高性能代理协议实现",
+          "unwound_url": "https://github.com/orgmio/mio",
+          "url": "https://t.co/whw1OnW9dQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120090272419999834",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120078593619607785",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @queslibre: 经过一个下午的思想斗争之后\nhttps://t.co/whw1OnW9dQ\n我已经提到了v0.4.4\n我能吹牛逼就在于现在的mio他跟REALITY相比\n他的握手直接就是你和伪装域名发生的真正的握手\n在审查设备看来这再正常不过\n但是在握手之后才会发…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2120090272419999834",
+        "created_at": "2026-11-10T09:44:44.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120090272419999834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105689416882876416",
+              "start": 3,
+              "username": "queslibre"
+            }
+          ],
+          "urls": [
+            {
+              "description": "一个简易的跨平台、强伪装、高性能代理协议实现. Contribute to orgmio/mio development by creating an account on GitHub.",
+              "display_url": "github.com/orgmio/mio",
+              "end": 52,
+              "expanded_url": "https://github.com/orgmio/mio",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 29,
+              "status": 200,
+              "title": "GitHub - orgmio/mio: 一个简易的跨平台、强伪装、高性能代理协议实现",
+              "unwound_url": "https://github.com/orgmio/mio",
+              "url": "https://t.co/whw1OnW9dQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120090272419999834",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120078593619607785",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @queslibre: 经过一个下午的思想斗争之后\nhttps://t.co/whw1OnW9dQ\n我已经提到了v0.4.4\n我能吹牛逼就在于现在的mio他跟REALITY相比\n他的握手直接就是你和伪装域名发生的真正的握手\n在审查设备看来这再正常不过\n但是在握手之后才会发…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105689416882876416",
+        "conversation_id": "2120078593619607785",
+        "created_at": "2026-11-10T08:58:20.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:58:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120078593619607785"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "一个简易的跨平台、强伪装、高性能代理协议实现. Contribute to orgmio/mio development by creating an account on GitHub.",
+              "display_url": "github.com/orgmio/mio",
+              "end": 37,
+              "expanded_url": "https://github.com/orgmio/mio",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119082348713222144/FbVBBE7I?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 14,
+              "status": 200,
+              "title": "GitHub - orgmio/mio: 一个简易的跨平台、强伪装、高性能代理协议实现",
+              "unwound_url": "https://github.com/orgmio/mio",
+              "url": "https://t.co/whw1OnW9dQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120078593619607785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 76,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "经过一个下午的思想斗争之后\nhttps://t.co/whw1OnW9dQ\n我已经提到了v0.4.4\n我能吹牛逼就在于现在的mio他跟REALITY相比\n他的握手直接就是你和伪装域名发生的真正的握手\n在审查设备看来这再正常不过\n但是在握手之后才会发生真正的代理协议握手\n哈哈哈哈哈哈这谁能想到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2120090272419999834",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 998,
+          "like_count": 16403,
+          "listed_count": 1,
+          "media_count": 754,
+          "tweet_count": 3028
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T16:02:11.000Z",
+        "description": "前世： @com0loquieras\n看那特诺奇蒂特兰啊，那是阿兹特克人看到一只鹰落在仙人掌上啄食一条蛇，便顺应神谕在此处建城。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 4,
+                "username": "com0loquieras"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fuckxter.site",
+                "end": 23,
+                "expanded_url": "https://fuckxter.site",
+                "start": 0,
+                "url": "https://t.co/9tYZ3FK46a"
+              }
+            ]
+          }
+        },
+        "id": "2105689416882876416",
+        "is_identity_verified": false,
+        "location": "特诺奇蒂特兰",
+        "most_recent_tweet_id": "2120082781388890204",
+        "name": "Calor捏",
+        "pinned_tweet_id": "2119098726618894419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105689416882876416/1791041687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111852850481598464/Y4B67k75_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 79,
+          "like_count": 1100,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 527
+        },
+        "url": "https://t.co/9tYZ3FK46a",
+        "username": "queslibre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

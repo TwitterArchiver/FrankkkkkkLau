@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2119754457286090988",
+    "created_at": "2026-11-09T14:51:44.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T15:51:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119805141406900281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2110050095135588352",
+          "start": 0,
+          "username": "NourAlHarbanlr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119805141406900281",
+    "in_reply_to_user_id": "2110050095135588352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119802140000743564",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NourAlHarbanlr 晕碳中，少话，，，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2119754457286090988",
+        "created_at": "2026-11-09T14:51:44.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119805141406900281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2110050095135588352",
+              "start": 0,
+              "username": "NourAlHarbanlr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119805141406900281",
+        "in_reply_to_user_id": "2110050095135588352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119802140000743564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NourAlHarbanlr 晕碳中，少话，，，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110050095135588352",
+        "conversation_id": "2119754457286090988",
+        "created_at": "2026-11-09T14:39:48.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:39:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119802140000743564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119802140000743564",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119754457286090988",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 反贼殖人也就吃得起日本鬼子的垃圾了😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2119805141406900281",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 1002,
+          "like_count": 16358,
+          "listed_count": 1,
+          "media_count": 749,
+          "tweet_count": 3014
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T16:52:17.000Z",
+        "description": "右翼加速主义/超人类主义/社会达尔文主义/支持黑暗启蒙运动/反共/反民主/反人民/反人文主义/不会b骗子或长期骚扰以外的任何生物/取fo请双取🥺",
+        "id": "2110050095135588352",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2119802140000743564",
+        "name": "☭⃠ 孔选仲归来，看阶级敌人土崩瓦解",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110050095135588352/1793837394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117935849040179200/ANfQ5JyW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 39,
+          "like_count": 233,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "NourAlHarbanlr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

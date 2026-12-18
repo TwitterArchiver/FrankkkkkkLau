@@ -1,0 +1,425 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2109911187718893981",
+    "created_at": "2026-10-13T12:33:58.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T13:33:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109985999057215751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 49,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2109983502850838555",
+          "start": 26,
+          "url": "https://t.co/zvhQAnFkAF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109985999057215751",
+    "in_reply_to_user_id": "1672761170040692739",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109983502850838555",
+        "type": "quoted"
+      },
+      {
+        "id": "2109911187718893981",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "要用的话建议自己写个分流规则避免卡顿和影响其他网站\nhttps://t.co/zvhQAnFkAF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2608,
+        "media_key": "3_2109910640135643136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfojGUaIAA6Ajv.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1756,
+        "media_key": "3_2109910644363599872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfojWEboAANqBY.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1177,
+        "media_key": "3_2109982732172603392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgqHaFbMAATBF9.jpg",
+        "width": 2540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2109911187718893981",
+        "created_at": "2026-10-13T12:33:58.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:33:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109985999057215751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 49,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109983502850838555",
+              "start": 26,
+              "url": "https://t.co/zvhQAnFkAF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109985999057215751",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109983502850838555",
+            "type": "quoted"
+          },
+          {
+            "id": "2109911187718893981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要用的话建议自己写个分流规则避免卡顿和影响其他网站\nhttps://t.co/zvhQAnFkAF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109910640135643136",
+            "3_2109910644363599872"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2109911187718893981",
+        "created_at": "2026-10-13T07:36:42.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:36:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109911187718893981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ji3a9cwx1i",
+              "end": 54,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+              "media_key": "3_2109910640135643136",
+              "start": 31,
+              "url": "https://t.co/Ji3a9cwx1i"
+            },
+            {
+              "display_url": "pic.x.com/Ji3a9cwx1i",
+              "end": 54,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+              "media_key": "3_2109910644363599872",
+              "start": 31,
+              "url": "https://t.co/Ji3a9cwx1i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109911187718893981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109910640135643136"
+          },
+          {
+            "media_key": "3_2109910644363599872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 16127,
+          "like_count": 91,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "已严肃白嫖回国节点。\n本人从未在互联网上诋毁过百度，望周知！ https://t.co/Ji3a9cwx1i"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109982732172603392"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2109983502850838555",
+        "created_at": "2026-10-13T12:24:03.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109983502850838555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "一个整合clash规则，使用国内低带宽服务器来解锁b站番剧和直播姬的教程. Contribute to haha114514/bili_proxy development by creating an account on GitHub.",
+              "display_url": "github.com/haha114514/bil…",
+              "end": 54,
+              "expanded_url": "https://github.com/haha114514/bili_proxy/blob/main/temp.yaml",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2109983509893013504/UPjaHoB7?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109983509893013504/UPjaHoB7?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 31,
+              "status": 200,
+              "title": "bili_proxy/temp.yaml at main · haha114514/bili_proxy",
+              "unwound_url": "https://github.com/haha114514/bili_proxy/blob/main/temp.yaml",
+              "url": "https://t.co/4ZSLpQqMd6"
+            },
+            {
+              "description": "解决bilibili海外用户卡顿的终极插件. Contribute to MrTangLuyao/Bilibili-thread-ripper development by creating an account on GitHub.",
+              "display_url": "github.com/MrTangLuyao/Bi…",
+              "end": 94,
+              "expanded_url": "https://github.com/MrTangLuyao/Bilibili-thread-ripper",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2108969966276075520/PGdMcGF2?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2108969966276075520/PGdMcGF2?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 71,
+              "status": 200,
+              "title": "GitHub - MrTangLuyao/Bilibili-thread-ripper: 解决bilibili海外用户卡顿的终极插件",
+              "unwound_url": "https://github.com/MrTangLuyao/Bilibili-thread-ripper",
+              "url": "https://t.co/la7SaXZcaU"
+            },
+            {
+              "display_url": "pic.x.com/R5OQ90k3BB",
+              "end": 118,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109983502850838555/photo/1",
+              "media_key": "3_2109982732172603392",
+              "start": 95,
+              "url": "https://t.co/R5OQ90k3BB"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 142,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2109911187718893981",
+              "start": 119,
+              "url": "https://t.co/HR8quaYf54"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109983502850838555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109982732172603392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109911187718893981",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "只需要解锁B站内地番剧的话可以参考这个配置自己写一个分流规则：https://t.co/4ZSLpQqMd6\n网页端播放卡顿可以试试这个插件：https://t.co/la7SaXZcaU https://t.co/R5OQ90k3BB https://t.co/HR8quaYf54"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2109985999057215751",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1140,
+          "following_count": 1140,
+          "like_count": 15267,
+          "listed_count": 1,
+          "media_count": 685,
+          "tweet_count": 2802
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

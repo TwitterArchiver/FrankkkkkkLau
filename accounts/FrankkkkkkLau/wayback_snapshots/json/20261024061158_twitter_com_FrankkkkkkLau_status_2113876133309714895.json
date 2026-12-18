@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113875889360703488"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2113876133309714895",
+    "created_at": "2026-10-24T06:11:58.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T07:11:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113876133309714895"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jH749bg6c8",
+          "end": 116,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2113876133309714895/photo/1",
+          "media_key": "3_2113875889360703488",
+          "start": 93,
+          "url": "https://t.co/jH749bg6c8"
+        },
+        {
+          "display_url": "x.com/yinsuecci/stat…",
+          "end": 140,
+          "expanded_url": "https://twitter.com/yinsuecci/status/2113648235080478951",
+          "start": 117,
+          "url": "https://t.co/Q8iuoCiNtV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113876133309714895",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113875889360703488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113648235080478951",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的想法是，如果学校不管境内传统vpn组网，可以考虑用WireGuard回家，用自己家的宽带当国内中转。\n如果学校连境内组网都要管，那就买个CPE用境外卡漫游然后在设备上再开一层代理。 https://t.co/jH749bg6c8 https://t.co/Q8iuoCiNtV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2113875889360703488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVX-6-ybkAA-D6a.jpg",
+        "width": 884
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113875889360703488"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113876133309714895",
+        "created_at": "2026-10-24T06:11:58.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T07:11:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113876133309714895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jH749bg6c8",
+              "end": 116,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2113876133309714895/photo/1",
+              "media_key": "3_2113875889360703488",
+              "start": 93,
+              "url": "https://t.co/jH749bg6c8"
+            },
+            {
+              "display_url": "x.com/yinsuecci/stat…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/yinsuecci/status/2113648235080478951",
+              "start": 117,
+              "url": "https://t.co/Q8iuoCiNtV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113876133309714895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113875889360703488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113648235080478951",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的想法是，如果学校不管境内传统vpn组网，可以考虑用WireGuard回家，用自己家的宽带当国内中转。\n如果学校连境内组网都要管，那就买个CPE用境外卡漫游然后在设备上再开一层代理。 https://t.co/jH749bg6c8 https://t.co/Q8iuoCiNtV"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1841098665001435141",
+        "conversation_id": "2113648235080478951",
+        "created_at": "2026-10-23T15:06:23.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113648235080478951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tranquilityqaq…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/tranquilityqaq/status/2113517796986429875",
+              "start": 37,
+              "url": "https://t.co/Clv2izICQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113648235080478951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 38080,
+          "like_count": 160,
+          "quote_count": 4,
+          "reply_count": 57,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113517796986429875",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想找一种可以避开校网流量审查的挂梯子方案…\n\n已经有好几个朋友被请喝茶了 https://t.co/Clv2izICQH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2113876133309714895",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 1022,
+          "like_count": 15725,
+          "listed_count": 1,
+          "media_count": 712,
+          "tweet_count": 2880
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-01T12:52:21.000Z",
+        "description": "Math ｜ Investment ｜ AI\n🎓 08男大，努力攒学费中\n⚡ 境外代充 / 数学竞赛，高中数理化授课\n💬 纯音乐 / 写文看文 / 投资心得\n📌 请称呼我：小樱\nEn & Ch",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+LSzCWv_H4HM1Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+LSzCWv_H4HM1YTQ1",
+                "start": 0,
+                "url": "https://t.co/1pvXRAKJkZ"
+              }
+            ]
+          }
+        },
+        "id": "1841098665001435141",
+        "is_identity_verified": false,
+        "location": "Mars",
+        "most_recent_tweet_id": "2113842130078806519",
+        "name": "櫻序曦葉",
+        "pinned_tweet_id": "2101245194608009216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841098665001435141/1759751689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975161887664050176/xM8Jqs6-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3897,
+          "following_count": 279,
+          "like_count": 382,
+          "listed_count": 3,
+          "media_count": 590,
+          "tweet_count": 2340
+        },
+        "url": "https://t.co/1pvXRAKJkZ",
+        "username": "yinsuecci",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

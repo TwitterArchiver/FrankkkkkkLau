@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2109911187718893981",
+    "created_at": "2026-10-13T07:54:24.000Z",
+    "display_text_range": [
+      12,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:54:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109915644632465815"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1919201074076110848",
+          "start": 0,
+          "username": "LDeng84532"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/realNyarime/st…",
+          "end": 35,
+          "expanded_url": "https://x.com/realNyarime/status/2009348348764107131",
+          "start": 12,
+          "url": "https://t.co/E1VZKWdu0D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109915644632465815",
+    "in_reply_to_user_id": "1919201074076110848",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2009348348764107131",
+        "type": "quoted"
+      },
+      {
+        "id": "2109915163516403874",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LDeng84532 https://t.co/E1VZKWdu0D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 547,
+        "media_key": "3_2009348335304597504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-KjqjvaYAACz0u.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2109911187718893981",
+        "created_at": "2026-10-13T07:54:24.000Z",
+        "display_text_range": [
+          12,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:54:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109915644632465815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1919201074076110848",
+              "start": 0,
+              "username": "LDeng84532"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/realNyarime/st…",
+              "end": 35,
+              "expanded_url": "https://x.com/realNyarime/status/2009348348764107131",
+              "start": 12,
+              "url": "https://t.co/E1VZKWdu0D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109915644632465815",
+        "in_reply_to_user_id": "1919201074076110848",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2009348348764107131",
+            "type": "quoted"
+          },
+          {
+            "id": "2109915163516403874",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LDeng84532 https://t.co/E1VZKWdu0D"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1919201074076110848",
+        "conversation_id": "2109911187718893981",
+        "created_at": "2026-10-13T07:52:29.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109915163516403874"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109915163516403874",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109911187718893981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 我去，怎么做到的这是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2009348335304597504"
+          ]
+        },
+        "author_id": "1165044876297134080",
+        "conversation_id": "2009348044849090845",
+        "created_at": "2026-01-08T19:35:52.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-01-08T20:35:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2009348348764107131"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "forum.naixi.net/thread-5248-1-…",
+              "end": 48,
+              "expanded_url": "https://forum.naixi.net/thread-5248-1-1.html",
+              "start": 25,
+              "status": 200,
+              "unwound_url": "https://forum.naixi.net/thread-5248-1-1.html",
+              "url": "https://t.co/ub0DQFuXqd"
+            },
+            {
+              "display_url": "pic.x.com/0st2aOZ53z",
+              "end": 72,
+              "expanded_url": "https://x.com/realNyarime/status/2009348348764107131/photo/1",
+              "media_key": "3_2009348335304597504",
+              "start": 49,
+              "url": "https://t.co/0st2aOZ53z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2009348348764107131",
+        "in_reply_to_user_id": "1165044876297134080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2009348335304597504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4190,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2009348044849090845",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "lua脚本和clash格式可以前往奶昔论坛获取哦：https://t.co/ub0DQFuXqd https://t.co/0st2aOZ53z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2109915644632465815",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1139,
+          "like_count": 15248,
+          "listed_count": 1,
+          "media_count": 684,
+          "tweet_count": 2797
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-05T01:22:58.000Z",
+        "description": "Simulating cells. 🧬\nSeeking the Root.\nMises was right.",
+        "id": "1919201074076110848",
+        "is_identity_verified": false,
+        "location": "Canberra",
+        "most_recent_tweet_id": "2109915163516403874",
+        "name": "L.D🇦🇺",
+        "pinned_tweet_id": "2077381260234920298",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097001452954931200/JbxozQAP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 401,
+          "like_count": 7026,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 3531
+        },
+        "url": "",
+        "username": "LDeng84532",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2078902183391641601/1KanNUZG_bigger.jpg",
+          "description": "GM Wallet",
+          "url": "https://twitter.com/GMWallet",
+          "user_id": [
+            "11768102"
+          ]
+        },
+        "created_at": "2019-08-23T23:35:25.000Z",
+        "description": "乃月希, aka Nyarime｜Founder of Naixi Networks｜Developer｜Photographer｜可以叫我希酱｜玩eSIM上奶昔论坛｜zh-cn/en｜❤️ @realYingxi｜Views are my own.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 96,
+                "username": "realYingxi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naixi.net",
+                "end": 23,
+                "expanded_url": "https://naixi.net",
+                "start": 0,
+                "url": "https://t.co/Gp1bHdXykZ"
+              }
+            ]
+          }
+        },
+        "id": "1165044876297134080",
+        "is_identity_verified": true,
+        "location": "Xiamen, Fujian, PR. China",
+        "most_recent_tweet_id": "2109903586490790157",
+        "name": "奶昔🥤",
+        "pinned_tweet_id": "2082953928388571362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1165044876297134080/1774534874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100861677411647488/qLK34Cve_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51229,
+          "following_count": 678,
+          "like_count": 24055,
+          "listed_count": 225,
+          "media_count": 3183,
+          "tweet_count": 20099
+        },
+        "url": "https://t.co/Gp1bHdXykZ",
+        "username": "realNyarime",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

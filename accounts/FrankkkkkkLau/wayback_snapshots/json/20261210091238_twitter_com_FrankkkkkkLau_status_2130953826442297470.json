@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1278686104699285505",
+          "name": "Jeffrey Epstein"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364236",
+          "name": "Dell"
+        }
+      }
+    ],
+    "conversation_id": "2130953826442297470",
+    "created_at": "2026-12-10T09:12:38.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T10:12:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130953826442297470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "161154972",
+          "start": 3,
+          "username": "benthecarman"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130953826442297470",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 70
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130614116998066554",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @benthecarman: To: ██████ █████   \nFrom: Jeffrey Epstein &lt;jeevacation@gmail.com&gt;   \n21. Nov. 2014,  7om  \n\nCloudflare, seems  very secure"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1278686104699285505",
+              "name": "Jeffrey Epstein"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          }
+        ],
+        "conversation_id": "2130953826442297470",
+        "created_at": "2026-12-10T09:12:38.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:12:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130953826442297470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "161154972",
+              "start": 3,
+              "username": "benthecarman"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130953826442297470",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 70
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130614116998066554",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @benthecarman: To: ██████ █████   \nFrom: Jeffrey Epstein &lt;jeevacation@gmail.com&gt;   \n21. Nov. 2014,  7om  \n\nCloudflare, seems  very secure"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "161154972",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1278686104699285505",
+              "name": "Jeffrey Epstein"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          }
+        ],
+        "conversation_id": "2130614116998066554",
+        "created_at": "2026-12-09T10:42:45.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:42:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130614116998066554"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130614116998066554",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 43637,
+          "like_count": 2200,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 70
+        },
+        "reply_settings": "everyone",
+        "text": "To: ██████ █████   \nFrom: Jeffrey Epstein &lt;jeevacation@gmail.com&gt;   \n21. Nov. 2014,  7om  \n\nCloudflare, seems  very secure"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2130953826442297470",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 1004,
+          "like_count": 18082,
+          "listed_count": 2,
+          "media_count": 839,
+          "tweet_count": 3451
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-30T03:40:47.000Z",
+        "description": "dev @spiral_xyz | building @mesh_llm | America First",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 4,
+                "username": "spiral_xyz"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "mesh_llm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "benthecarman.com",
+                "end": 23,
+                "expanded_url": "https://www.benthecarman.com/",
+                "start": 0,
+                "url": "https://t.co/pwZnC2XaYe"
+              }
+            ]
+          }
+        },
+        "id": "161154972",
+        "is_identity_verified": false,
+        "location": "Austin, TX",
+        "most_recent_tweet_id": "2130947365016056136",
+        "name": "benthecarman",
+        "pinned_tweet_id": "1380635180277317632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/161154972/1795534469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054396759439192064/YYuUwGgp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29977,
+          "following_count": 2643,
+          "like_count": 183012,
+          "listed_count": 379,
+          "media_count": 3098,
+          "tweet_count": 39889
+        },
+        "url": "https://t.co/pwZnC2XaYe",
+        "username": "benthecarman",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

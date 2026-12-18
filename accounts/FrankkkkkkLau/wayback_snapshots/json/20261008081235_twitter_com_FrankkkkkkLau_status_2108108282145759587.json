@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108108267570532353"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2108108282145759587",
+    "created_at": "2026-10-08T08:12:35.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:12:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108108282145759587"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EosGk1VZgp",
+          "end": 89,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2108108282145759587/photo/1",
+          "media_key": "3_2108108267570532353",
+          "start": 66,
+          "url": "https://t.co/EosGk1VZgp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108108282145759587",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108108267570532353"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "冷知识：星期四吃不完的香骨鸡和葡挞可以放到冰箱冷冻区，加热之后口感会比放在冷藏区好一些\n葡挞冷冻之后可以不加热直接吃，味道也很不错 https://t.co/EosGk1VZgp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2108108267570532353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGBTNSbEAEiaW3.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108108267570532353"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108108282145759587",
+        "created_at": "2026-10-08T08:12:35.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108108282145759587"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EosGk1VZgp",
+              "end": 89,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2108108282145759587/photo/1",
+              "media_key": "3_2108108267570532353",
+              "start": 66,
+              "url": "https://t.co/EosGk1VZgp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108108282145759587",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108108267570532353"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "冷知识：星期四吃不完的香骨鸡和葡挞可以放到冰箱冷冻区，加热之后口感会比放在冷藏区好一些\n葡挞冷冻之后可以不加热直接吃，味道也很不错 https://t.co/EosGk1VZgp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2108108282145759587",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 1137,
+          "like_count": 15042,
+          "listed_count": 1,
+          "media_count": 672,
+          "tweet_count": 2757
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

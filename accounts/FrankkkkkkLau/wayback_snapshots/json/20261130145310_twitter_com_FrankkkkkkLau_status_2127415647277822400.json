@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127358769495752735",
+    "created_at": "2026-11-30T14:53:10.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:53:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127415647277822400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2074313344916578304",
+          "start": 0,
+          "username": "Konizazadesu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127415647277822400",
+    "in_reply_to_user_id": "2074313344916578304",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127415470764835232",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Konizazadesu 😡😡😡😡😡😡😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T14:53:10.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127415647277822400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2074313344916578304",
+              "start": 0,
+              "username": "Konizazadesu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127415647277822400",
+        "in_reply_to_user_id": "2074313344916578304",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127415470764835232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Konizazadesu 😡😡😡😡😡😡😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074313344916578304",
+        "conversation_id": "2127358769495752735",
+        "created_at": "2026-11-30T14:52:28.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127415470764835232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127415470764835232",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127414565013234154",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 😡拔智齿的钳子我也没有啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127415647277822400",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 986,
+          "like_count": 17208,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 3270
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-07T02:04:47.000Z",
+        "description": "互关互fo|大号被封@konizaza|生产日期：20080932｜好姐姐：@sepmiaofour｜\n大王酱：@yaoyieloop\n请注意我的隐私",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "konizaza"
+              },
+              {
+                "end": 50,
+                "start": 38,
+                "username": "sepmiaofour"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "yaoyieloop"
+              }
+            ]
+          }
+        },
+        "id": "2074313344916578304",
+        "is_identity_verified": false,
+        "location": "江苏南京",
+        "most_recent_tweet_id": "2127415547839299623",
+        "name": "konizaza（二代寻回互fo中）",
+        "pinned_tweet_id": "2126655214359028174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074313344916578304/1783659353",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126342562076340224/igQV1nWg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 390,
+          "following_count": 340,
+          "like_count": 564,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 300
+        },
+        "url": "",
+        "username": "Konizazadesu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

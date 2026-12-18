@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131669889148674233",
+    "created_at": "2026-12-12T09:36:29.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T10:36:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131684605900271678"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1227265979735887874",
+          "start": 0,
+          "username": "LuminaFable2020"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131684605900271678",
+    "in_reply_to_user_id": "1227265979735887874",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131669889148674233",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LuminaFable2020 武汉？！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2131669877073358848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZU2dYlbsAAQPLf.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2131669877060665344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZU2dYiaAAAWRcn.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131669889148674233",
+        "created_at": "2026-12-12T09:36:29.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T10:36:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131684605900271678"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1227265979735887874",
+              "start": 0,
+              "username": "LuminaFable2020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131684605900271678",
+        "in_reply_to_user_id": "1227265979735887874",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131669889148674233",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuminaFable2020 武汉？！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131669877073358848",
+            "3_2131669877060665344"
+          ]
+        },
+        "author_id": "1227265979735887874",
+        "conversation_id": "2131669889148674233",
+        "created_at": "2026-12-12T08:38:00.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T09:38:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131669889148674233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/09JJpR0eS4",
+              "end": 39,
+              "expanded_url": "https://x.com/LuminaFable2020/status/2131669889148674233/photo/1",
+              "media_key": "3_2131669877073358848",
+              "start": 16,
+              "url": "https://t.co/09JJpR0eS4"
+            },
+            {
+              "display_url": "pic.x.com/09JJpR0eS4",
+              "end": 39,
+              "expanded_url": "https://x.com/LuminaFable2020/status/2131669889148674233/photo/2",
+              "media_key": "3_2131669877060665344",
+              "start": 16,
+              "url": "https://t.co/09JJpR0eS4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131669889148674233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131669877073358848"
+          },
+          {
+            "media_key": "3_2131669877060665344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "武汉地铁 2 号线\n往天河机场 https://t.co/09JJpR0eS4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131684605900271678",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1007,
+          "like_count": 18232,
+          "listed_count": 2,
+          "media_count": 845,
+          "tweet_count": 3495
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T16:19:55.000Z",
+        "description": "神经多样性群体...? Dev 喜欢公共交通 Prev acc @frankxka05",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "frankxka05"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/luminachannels",
+                "end": 23,
+                "expanded_url": "https://t.me/luminachannels",
+                "start": 0,
+                "url": "https://t.co/D5GHtvakEJ"
+              }
+            ]
+          }
+        },
+        "id": "1227265979735887874",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131669889148674233",
+        "name": "我是大祥子",
+        "pinned_tweet_id": "2108250259893956979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1227265979735887874/1795965854",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130263331688882176/XDsOfsXg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 375,
+          "like_count": 2825,
+          "listed_count": 4,
+          "media_count": 359,
+          "tweet_count": 1448
+        },
+        "url": "https://t.co/D5GHtvakEJ",
+        "username": "LuminaFable2020",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

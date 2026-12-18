@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117838942774947840"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117839318534517063",
+    "created_at": "2026-11-04T04:40:15.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:40:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117839318534517063"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9lVDsTy0eY",
+          "end": 45,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2117839318534517063/photo/1",
+          "media_key": "3_2117838942774947840",
+          "start": 22,
+          "url": "https://t.co/9lVDsTy0eY"
+        },
+        {
+          "display_url": "x.com/realNyarime/st…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/realNyarime/status/2117629522950672674",
+          "start": 46,
+          "url": "https://t.co/VueHK0YsFR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117839318534517063",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117838942774947840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117629522950672674",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "这里面甚至能找到移动去程4837的神奇ip https://t.co/9lVDsTy0eY https://t.co/VueHK0YsFR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 717,
+        "media_key": "3_2117838942774947840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQTTDOW8AAygku.jpg",
+        "width": 1354
+      },
+      {
+        "height": 391,
+        "media_key": "3_2117629512976588800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNU0obaYAArEut.jpg",
+        "width": 860
+      },
+      {
+        "height": 284,
+        "media_key": "3_2117629518269849600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNU08JbIAA8y7Z.jpg",
+        "width": 1044
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117838942774947840"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117839318534517063",
+        "created_at": "2026-11-04T04:40:15.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117839318534517063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9lVDsTy0eY",
+              "end": 45,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2117839318534517063/photo/1",
+              "media_key": "3_2117838942774947840",
+              "start": 22,
+              "url": "https://t.co/9lVDsTy0eY"
+            },
+            {
+              "display_url": "x.com/realNyarime/st…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/realNyarime/status/2117629522950672674",
+              "start": 46,
+              "url": "https://t.co/VueHK0YsFR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117839318534517063",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117838942774947840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117629522950672674",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "这里面甚至能找到移动去程4837的神奇ip https://t.co/9lVDsTy0eY https://t.co/VueHK0YsFR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117629512976588800",
+            "3_2117629518269849600"
+          ]
+        },
+        "author_id": "1165044876297134080",
+        "conversation_id": "2117629522950672674",
+        "created_at": "2026-11-03T14:46:36.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:46:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117629522950672674"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x09.x10.mx/api/cf-ip.php?…",
+              "end": 95,
+              "expanded_url": "https://x09.x10.mx/api/cf-ip.php?key=2027&city=&port=",
+              "start": 72,
+              "status": 403,
+              "unwound_url": "https://x09.x10.mx/api/cf-ip.php?key=2027&city=&port=",
+              "url": "https://t.co/DOv88iHZtu"
+            },
+            {
+              "display_url": "x09.x10.mx/api/cf-ip.php?…",
+              "end": 127,
+              "expanded_url": "https://x09.x10.mx/api/cf-ip.php?key=2027&city=HK&port=:443",
+              "start": 104,
+              "status": 403,
+              "unwound_url": "https://x09.x10.mx/api/cf-ip.php?key=2027&city=HK&port=:443",
+              "url": "https://t.co/yoasmLJIdT"
+            },
+            {
+              "display_url": "pic.x.com/SzePO4N76I",
+              "end": 151,
+              "expanded_url": "https://x.com/realNyarime/status/2117629522950672674/photo/1",
+              "media_key": "3_2117629512976588800",
+              "start": 128,
+              "url": "https://t.co/SzePO4N76I"
+            },
+            {
+              "display_url": "pic.x.com/SzePO4N76I",
+              "end": 151,
+              "expanded_url": "https://x.com/realNyarime/status/2117629522950672674/photo/1",
+              "media_key": "3_2117629518269849600",
+              "start": 128,
+              "url": "https://t.co/SzePO4N76I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117629522950672674",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117629512976588800"
+          },
+          {
+            "media_key": "3_2117629518269849600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 110,
+          "impression_count": 12988,
+          "like_count": 83,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "特殊时期，好像会开完了梯子还是一片红，于是想着找赛博大善人讨个节点\n优选CF官方IP速度慢的，可以试试换第三方ping低的IP端口\n\n所有地区\nhttps://t.co/DOv88iHZtu\n筛选HK和端口\nhttps://t.co/yoasmLJIdT https://t.co/SzePO4N76I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117839318534517063",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1226,
+          "following_count": 1021,
+          "like_count": 16086,
+          "listed_count": 1,
+          "media_count": 732,
+          "tweet_count": 2955
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2078902183391641601/1KanNUZG_bigger.jpg",
+          "description": "GM Wallet",
+          "url": "https://twitter.com/GMWallet",
+          "user_id": [
+            "11768102"
+          ]
+        },
+        "created_at": "2019-08-23T23:35:25.000Z",
+        "description": "乃月希, aka Nyarime｜Founder of Naixi Networks｜Developer｜Photographer｜可以叫我希酱｜玩eSIM上奶昔论坛｜zh-cn/en｜❤️ @realYingxi｜Views are my own.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 96,
+                "username": "realYingxi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naixi.net",
+                "end": 23,
+                "expanded_url": "https://naixi.net",
+                "start": 0,
+                "url": "https://t.co/Gp1bHdXykZ"
+              }
+            ]
+          }
+        },
+        "id": "1165044876297134080",
+        "is_identity_verified": true,
+        "location": "Xiamen, Fujian, PR. China",
+        "most_recent_tweet_id": "2117839307914510514",
+        "name": "奶昔🥤",
+        "pinned_tweet_id": "2116789786002575850",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1165044876297134080/1774534874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100861677411647488/qLK34Cve_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53920,
+          "following_count": 701,
+          "like_count": 25181,
+          "listed_count": 244,
+          "media_count": 3581,
+          "tweet_count": 21149
+        },
+        "url": "https://t.co/Gp1bHdXykZ",
+        "username": "realNyarime",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

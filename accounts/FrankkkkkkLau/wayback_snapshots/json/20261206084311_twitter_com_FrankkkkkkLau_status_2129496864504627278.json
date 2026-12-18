@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129496850663366656"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129232978090074563",
+    "created_at": "2026-12-06T08:43:11.000Z",
+    "display_text_range": [
+      16,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:43:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129496864504627278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2041191753483476993",
+          "start": 0,
+          "username": "beingoncaumong"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uKw9sTB2es",
+          "end": 41,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2129496864504627278/photo/1",
+          "media_key": "3_2129496850663366656",
+          "start": 18,
+          "url": "https://t.co/uKw9sTB2es"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129496864504627278",
+    "in_reply_to_user_id": "2041191753483476993",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2129496850663366656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129232978090074563",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@beingoncaumong 💀 https://t.co/uKw9sTB2es"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 84,
+        "media_key": "3_2129496850663366656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1-GmYaYAAsCJ-.png",
+        "width": 409
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129496850663366656"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129232978090074563",
+        "created_at": "2026-12-06T08:43:11.000Z",
+        "display_text_range": [
+          16,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:43:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129496864504627278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2041191753483476993",
+              "start": 0,
+              "username": "beingoncaumong"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uKw9sTB2es",
+              "end": 41,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2129496864504627278/photo/1",
+              "media_key": "3_2129496850663366656",
+              "start": 18,
+              "url": "https://t.co/uKw9sTB2es"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129496864504627278",
+        "in_reply_to_user_id": "2041191753483476993",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129496850663366656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129232978090074563",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@beingoncaumong 💀 https://t.co/uKw9sTB2es"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041191753483476993",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          }
+        ],
+        "conversation_id": "2129232978090074563",
+        "created_at": "2026-12-05T15:14:35.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T16:14:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129232978090074563"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mikumi_huihui4…",
+              "end": 124,
+              "expanded_url": "https://twitter.com/mikumi_huihui4/status/2129046602069483755",
+              "start": 101,
+              "url": "https://t.co/ftKfdzrAgE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129232978090074563",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 102,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129046602069483755",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "my timeline: P-256 is no longer considered secure!\n\nmeanwhile: (HTTP, Mainland China server, no CDN) https://t.co/ftKfdzrAgE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129496864504627278",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 991,
+          "like_count": 17548,
+          "listed_count": 2,
+          "media_count": 818,
+          "tweet_count": 3350
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T16:30:34.000Z",
+        "description": "中文普通話/廣東話/English//Conserv.",
+        "id": "2041191753483476993",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2129442801339539947",
+        "name": "「Autumn」彼岸秋望",
+        "pinned_tweet_id": "2127309011972464873",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127310679980081154/5NSH0WG__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 327,
+          "like_count": 42838,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 590
+        },
+        "url": "",
+        "username": "beingoncaumong",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

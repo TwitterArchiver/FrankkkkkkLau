@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2130126962433876030",
+    "created_at": "2026-12-08T06:17:35.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:17:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130184998624104739"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1452704189709176832",
+          "start": 0,
+          "username": "Ren_LinshiJidi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130184998624104739",
+    "in_reply_to_user_id": "1452704189709176832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130126962433876030",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ren_LinshiJidi 听听你的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2130126962433876030",
+        "created_at": "2026-12-08T06:17:35.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130184998624104739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1452704189709176832",
+              "start": 0,
+              "username": "Ren_LinshiJidi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130184998624104739",
+        "in_reply_to_user_id": "1452704189709176832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130126962433876030",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ren_LinshiJidi 听听你的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1452704189709176832",
+        "conversation_id": "2130126962433876030",
+        "created_at": "2026-12-08T02:26:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130126962433876030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ren_LinshiJidi…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/Ren_LinshiJidi/status/2130126833089966453",
+              "start": 12,
+              "url": "https://t.co/PqDJfdDq2z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130126962433876030",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130126833089966453",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我声音应该还不算难听吧 https://t.co/PqDJfdDq2z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2130184998624104739",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 997,
+          "like_count": 17838,
+          "listed_count": 2,
+          "media_count": 832,
+          "tweet_count": 3414
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-25T18:30:53.000Z",
+        "description": "憧憬成为可爱的男孩子(≧◡≦)如你所见这里是15岁男初碎碎念的地方呀～\n嗯对就是这个人很命苦所以请follow他 以及马斯克清汤大老爷能不能还给我1600fo大号\n@RenDeJieju 是六号机 请fo😘",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 82,
+                "username": "RenDeJieju"
+              }
+            ]
+          }
+        },
+        "id": "1452704189709176832",
+        "is_identity_verified": false,
+        "location": "四川省南充市精神衛生中心",
+        "most_recent_tweet_id": "2130183568357982294",
+        "name": "（蓮）苏晓怜🏳️‍🌈🇺🇳🌹五代目",
+        "pinned_tweet_id": "2129774563135537289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1452704189709176832/1795942378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129693825732136960/CBF86mIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 301,
+          "like_count": 4093,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "Ren_LinshiJidi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2123113453078606273",
+    "created_at": "2026-11-19T09:12:48.000Z",
+    "display_text_range": [
+      9,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:12:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123343723518111968"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 12,
+          "start": 9,
+          "tag": "户外"
+        },
+        {
+          "end": 16,
+          "start": 13,
+          "tag": "多人"
+        },
+        {
+          "end": 20,
+          "start": 17,
+          "tag": "放尿"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123343723518111968",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123113453078606273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 #户外 #多人 #放尿"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8788,
+        "height": 720,
+        "media_key": "13_2123113423139721216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123113423139721216/img/azZIRmHCvAh72OQf.jpg",
+        "public_metrics": {
+          "view_count": 979
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123113423139721216/vid/avc1/480x270/R23aE1ApEFS9NboK.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123113423139721216/vid/avc1/640x360/kPgro75C0PkXBQXu.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123113423139721216/vid/avc1/1280x720/FqNYLG94kUxkVGv3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123113423139721216/pl/TJLl7IVfsB0FEKA2.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2123113453078606273",
+        "created_at": "2026-11-19T09:12:48.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:12:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123343723518111968"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 9,
+              "tag": "户外"
+            },
+            {
+              "end": 16,
+              "start": 13,
+              "tag": "多人"
+            },
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "放尿"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123343723518111968",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123113453078606273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 #户外 #多人 #放尿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123113423139721216"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2123113453078606273",
+        "created_at": "2026-11-18T17:57:47.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:57:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123113453078606273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "2034260095916535808",
+              "start": 7,
+              "username": "dual_runplex"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B8pKvyffg8",
+              "end": 70,
+              "expanded_url": "https://x.com/gscdrd3/status/2123113453078606273/video/1",
+              "media_key": "13_2123113423139721216",
+              "start": 47,
+              "url": "https://t.co/B8pKvyffg8"
+            },
+            {
+              "display_url": "x.com/Y2D80355/statu…",
+              "end": 94,
+              "expanded_url": "https://twitter.com/Y2D80355/status/2123017387226046828",
+              "start": 71,
+              "url": "https://t.co/gIO6yeEqQ6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123113453078606273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123113423139721216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1719,
+          "like_count": 29,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123017387226046828",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉不如我和 @dual_runplex 一起尿在海边浪漫，随着海水将我们的体液带向大洋彼岸 https://t.co/B8pKvyffg8 https://t.co/gIO6yeEqQ6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2123343723518111968",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1242,
+          "following_count": 1002,
+          "like_count": 16680,
+          "listed_count": 1,
+          "media_count": 771,
+          "tweet_count": 3097
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123343334051901796",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122955107939790848/_-KoB2dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1146,
+          "following_count": 1023,
+          "like_count": 987,
+          "listed_count": 4,
+          "media_count": 160,
+          "tweet_count": 1313
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

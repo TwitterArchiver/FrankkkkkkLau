@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109910640135643136",
+        "3_2109910644363599872"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2109911187718893981",
+    "created_at": "2026-10-13T07:36:42.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:36:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109911187718893981"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ji3a9cwx1i",
+          "end": 54,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+          "media_key": "3_2109910640135643136",
+          "start": 31,
+          "url": "https://t.co/Ji3a9cwx1i"
+        },
+        {
+          "display_url": "pic.x.com/Ji3a9cwx1i",
+          "end": 54,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+          "media_key": "3_2109910644363599872",
+          "start": 31,
+          "url": "https://t.co/Ji3a9cwx1i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109911187718893981",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109910640135643136"
+      },
+      {
+        "media_key": "3_2109910644363599872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "已严肃白嫖回国节点。\n本人从未在互联网上诋毁过百度，望周知！ https://t.co/Ji3a9cwx1i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2608,
+        "media_key": "3_2109910640135643136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfojGUaIAA6Ajv.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1756,
+        "media_key": "3_2109910644363599872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfojWEboAANqBY.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109910640135643136",
+            "3_2109910644363599872"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2109911187718893981",
+        "created_at": "2026-10-13T07:36:42.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:36:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109911187718893981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ji3a9cwx1i",
+              "end": 54,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+              "media_key": "3_2109910640135643136",
+              "start": 31,
+              "url": "https://t.co/Ji3a9cwx1i"
+            },
+            {
+              "display_url": "pic.x.com/Ji3a9cwx1i",
+              "end": 54,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2109911187718893981/photo/1",
+              "media_key": "3_2109910644363599872",
+              "start": 31,
+              "url": "https://t.co/Ji3a9cwx1i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109911187718893981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109910640135643136"
+          },
+          {
+            "media_key": "3_2109910644363599872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "已严肃白嫖回国节点。\n本人从未在互联网上诋毁过百度，望周知！ https://t.co/Ji3a9cwx1i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2109911187718893981",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1139,
+          "like_count": 15244,
+          "listed_count": 1,
+          "media_count": 684,
+          "tweet_count": 2796
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

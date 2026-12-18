@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129545046278234113"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129503682329022568",
+    "created_at": "2026-12-06T11:54:42.000Z",
+    "display_text_range": [
+      14,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T12:54:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129545061436379284"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2052318001903607808",
+          "start": 0,
+          "username": "jingchuan6767"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bJUeymAUJq",
+          "end": 38,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2129545061436379284/photo/1",
+          "media_key": "3_2129545046278234113",
+          "start": 15,
+          "url": "https://t.co/bJUeymAUJq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129545061436379284",
+    "in_reply_to_user_id": "2052318001903607808",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2129545046278234113"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129539249070637146",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@jingchuan6767 https://t.co/bJUeymAUJq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1082,
+        "media_key": "3_2129545046278234113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2p79CbYAEkbfX.jpg",
+        "width": 1057
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129545046278234113"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129503682329022568",
+        "created_at": "2026-12-06T11:54:42.000Z",
+        "display_text_range": [
+          14,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:54:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129545061436379284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2052318001903607808",
+              "start": 0,
+              "username": "jingchuan6767"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bJUeymAUJq",
+              "end": 38,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2129545061436379284/photo/1",
+              "media_key": "3_2129545046278234113",
+              "start": 15,
+              "url": "https://t.co/bJUeymAUJq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129545061436379284",
+        "in_reply_to_user_id": "2052318001903607808",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129545046278234113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129539249070637146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@jingchuan6767 https://t.co/bJUeymAUJq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052318001903607808",
+        "conversation_id": "2129503682329022568",
+        "created_at": "2026-12-06T11:31:36.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129539249070637146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129539249070637146",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129512230291185748",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 神了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129545061436379284",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 992,
+          "like_count": 17577,
+          "listed_count": 2,
+          "media_count": 821,
+          "tweet_count": 3356
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-07T09:22:44.000Z",
+        "description": "我丢雷老木😡😡😡，↓神秘小群😋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/8Z8UuvGUaS",
+                "end": 23,
+                "expanded_url": "https://discord.gg/8Z8UuvGUaS",
+                "start": 0,
+                "url": "https://t.co/YHrFHPWulL"
+              }
+            ]
+          }
+        },
+        "id": "2052318001903607808",
+        "is_identity_verified": false,
+        "location": "可观测宇宙外",
+        "most_recent_tweet_id": "2129539249070637146",
+        "name": "jingchuan zhang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052318001903607808/1783567720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052319626563076096/qrX2nV3R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 111,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 316
+        },
+        "url": "https://t.co/YHrFHPWulL",
+        "username": "jingchuan6767",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

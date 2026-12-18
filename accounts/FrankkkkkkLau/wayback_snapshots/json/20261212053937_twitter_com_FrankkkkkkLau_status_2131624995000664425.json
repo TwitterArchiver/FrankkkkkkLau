@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131624948439650304",
+        "3_2131624976088526848"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2131624995000664425",
+    "created_at": "2026-12-12T05:39:37.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T06:39:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131624995000664425"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6pSydxtfLA",
+          "end": 78,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2131624995000664425/photo/1",
+          "media_key": "3_2131624948439650304",
+          "start": 55,
+          "url": "https://t.co/6pSydxtfLA"
+        },
+        {
+          "display_url": "pic.x.com/6pSydxtfLA",
+          "end": 78,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2131624995000664425/photo/2",
+          "media_key": "3_2131624976088526848",
+          "start": 55,
+          "url": "https://t.co/6pSydxtfLA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131624995000664425",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131624948439650304"
+      },
+      {
+        "media_key": "3_2131624976088526848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "战雷，启动！\n\n三年前拍的，不知道有没有发过所以不确定算不算补档🤔\n如果有老推友认出我了可以找我要互关（？） https://t.co/6pSydxtfLA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2131624948439650304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUNmMYbEAAYrG0.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3075,
+        "media_key": "3_2131624976088526848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUNnzYbcAAtuRs.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131624948439650304",
+            "3_2131624976088526848"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2131624995000664425",
+        "created_at": "2026-12-12T05:39:37.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:39:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131624995000664425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6pSydxtfLA",
+              "end": 78,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2131624995000664425/photo/1",
+              "media_key": "3_2131624948439650304",
+              "start": 55,
+              "url": "https://t.co/6pSydxtfLA"
+            },
+            {
+              "display_url": "pic.x.com/6pSydxtfLA",
+              "end": 78,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2131624995000664425/photo/2",
+              "media_key": "3_2131624976088526848",
+              "start": 55,
+              "url": "https://t.co/6pSydxtfLA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131624995000664425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131624948439650304"
+          },
+          {
+            "media_key": "3_2131624976088526848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "战雷，启动！\n\n三年前拍的，不知道有没有发过所以不确定算不算补档🤔\n如果有老推友认出我了可以找我要互关（？） https://t.co/6pSydxtfLA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2131624995000664425",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 1006,
+          "like_count": 18216,
+          "listed_count": 2,
+          "media_count": 844,
+          "tweet_count": 3489
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115394418337517568"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2115394947188920696",
+    "created_at": "2026-10-28T10:47:12.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:47:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115394947188920696"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/lUkJeo0ksj",
+          "end": 41,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2115394947188920696/photo/1",
+          "media_key": "3_2115394418337517568",
+          "start": 18,
+          "url": "https://t.co/lUkJeo0ksj"
+        },
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2081389350127120596",
+          "start": 42,
+          "url": "https://t.co/dvKTBHfoZS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115394947188920696",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115394418337517568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2081389350127120596",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小号的账户所在地变成台湾了...? https://t.co/lUkJeo0ksj https://t.co/dvKTBHfoZS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 813,
+        "media_key": "3_2115394418337517568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtkBADaEAAADoq.png",
+        "width": 886
+      },
+      {
+        "height": 819,
+        "media_key": "3_2081389238621450240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HOKUfB9aMAAbMvk.png",
+        "width": 892
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115394418337517568"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2115394947188920696",
+        "created_at": "2026-10-28T10:47:12.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:47:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115394947188920696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lUkJeo0ksj",
+              "end": 41,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2115394947188920696/photo/1",
+              "media_key": "3_2115394418337517568",
+              "start": 18,
+              "url": "https://t.co/lUkJeo0ksj"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2081389350127120596",
+              "start": 42,
+              "url": "https://t.co/dvKTBHfoZS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115394947188920696",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115394418337517568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2081389350127120596",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小号的账户所在地变成台湾了...? https://t.co/lUkJeo0ksj https://t.co/dvKTBHfoZS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2081389238621450240"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2081389350127120596",
+        "created_at": "2026-07-26T14:41:06.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-07-26T15:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2081389350127120596"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M8IJbWKLUQ",
+              "end": 31,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2081389350127120596/photo/1",
+              "media_key": "3_2081389238621450240",
+              "start": 8,
+              "url": "https://t.co/M8IJbWKLUQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2081389350127120596",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2081389238621450240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 957,
+          "like_count": 38,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "咕咕嘎嘎电讯🐧 https://t.co/M8IJbWKLUQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115394947188920696",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1217,
+          "following_count": 1027,
+          "like_count": 15922,
+          "listed_count": 1,
+          "media_count": 722,
+          "tweet_count": 2920
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

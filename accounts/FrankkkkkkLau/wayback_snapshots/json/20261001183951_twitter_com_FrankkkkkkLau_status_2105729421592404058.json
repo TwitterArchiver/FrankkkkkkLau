@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105729413052821504"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2105636196689068160",
+    "created_at": "2026-10-01T18:39:51.000Z",
+    "display_text_range": [
+      21,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T19:39:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105729421592404058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1247054463329656832",
+          "start": 0,
+          "username": "quasarne"
+        },
+        {
+          "end": 20,
+          "id": "2049154217600823296",
+          "start": 10,
+          "username": "AQtelecom"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lmFUon3uGO",
+          "end": 51,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2105729421592404058/photo/1",
+          "media_key": "3_2105729413052821504",
+          "start": 28,
+          "url": "https://t.co/lmFUon3uGO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105729421592404058",
+    "in_reply_to_user_id": "1247054463329656832",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105729413052821504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105729113659240719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@quasarne @AQtelecom 用的warp https://t.co/lmFUon3uGO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2608,
+        "media_key": "3_2105729413052821504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkNvpoa8AAe50U.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1070,
+        "media_key": "3_2105729107581673472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkNd3qbIAAOySN.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105729413052821504"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2105636196689068160",
+        "created_at": "2026-10-01T18:39:51.000Z",
+        "display_text_range": [
+          21,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:39:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105729421592404058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1247054463329656832",
+              "start": 0,
+              "username": "quasarne"
+            },
+            {
+              "end": 20,
+              "id": "2049154217600823296",
+              "start": 10,
+              "username": "AQtelecom"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lmFUon3uGO",
+              "end": 51,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2105729421592404058/photo/1",
+              "media_key": "3_2105729413052821504",
+              "start": 28,
+              "url": "https://t.co/lmFUon3uGO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105729421592404058",
+        "in_reply_to_user_id": "1247054463329656832",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105729413052821504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105729113659240719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@quasarne @AQtelecom 用的warp https://t.co/lmFUon3uGO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105729107581673472"
+          ]
+        },
+        "author_id": "1247054463329656832",
+        "conversation_id": "2105636196689068160",
+        "created_at": "2026-10-01T18:38:37.000Z",
+        "display_text_range": [
+          25,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:38:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105729113659240719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 25,
+              "id": "2049154217600823296",
+              "start": 15,
+              "username": "AQtelecom"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1THwrP6eba",
+              "end": 49,
+              "expanded_url": "https://x.com/quasarne/status/2105729113659240719/photo/1",
+              "media_key": "3_2105729107581673472",
+              "start": 26,
+              "url": "https://t.co/1THwrP6eba"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105729113659240719",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2105729107581673472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105728919714566555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau @AQtelecom https://t.co/1THwrP6eba"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2105729421592404058",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 1116,
+          "like_count": 14730,
+          "listed_count": 1,
+          "media_count": 651,
+          "tweet_count": 2691
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈extraSAD｜想留德中｜QQ空间｜數碼/科幻/政治/linguistics/Wikipedist ｜绝望商科牲｜🌐漢(吳/普)/English｜🚩🏴🌹｜旗帜鲜明支持酷儿✨｜UNIX User\nⒶ @JunenKim｜里推 ()｜YAA @kyrinxo\nWelcome DM 自介@亮點",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 113,
+                "start": 104,
+                "username": "JunenKim"
+              },
+              {
+                "end": 132,
+                "start": 124,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/quasarne",
+                "end": 23,
+                "expanded_url": "http://t.me/quasarne",
+                "start": 0,
+                "url": "https://t.co/WxM49mywAo"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2105729113659240719",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2105298893189870001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1761396959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1601,
+          "following_count": 1171,
+          "like_count": 91991,
+          "listed_count": 6,
+          "media_count": 1940,
+          "tweet_count": 23621
+        },
+        "url": "https://t.co/WxM49mywAo",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-28T15:50:36.000Z",
+        "description": "Unofficial Account",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ats.aq",
+                "end": 23,
+                "expanded_url": "https://www.ats.aq/",
+                "start": 0,
+                "url": "https://t.co/rDJftQyY09"
+              }
+            ]
+          }
+        },
+        "id": "2049154217600823296",
+        "is_identity_verified": false,
+        "location": "Joseon",
+        "most_recent_tweet_id": "2105646805677752420",
+        "name": "Antarctica Telecom🇦🇶",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049154217600823296/1777392937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081388363370946561/4STy3-Os_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 13,
+          "like_count": 257,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/rDJftQyY09",
+        "username": "AQtelecom",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

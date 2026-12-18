@@ -1,0 +1,172 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117235766820507648"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2117235815608946814",
+    "created_at": "2026-11-02T12:42:09.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:42:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117235815608946814"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TWpl6iQTwW",
+          "end": 23,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2117235815608946814/photo/1",
+          "media_key": "3_2117235766820507648",
+          "start": 0,
+          "url": "https://t.co/TWpl6iQTwW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117235815608946814",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117235766820507648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/TWpl6iQTwW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1177,
+        "media_key": "3_2117235766820507648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHutlsWkAAuhNy.jpg",
+        "width": 2521
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117235766820507648"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2117235815608946814",
+        "created_at": "2026-11-02T12:42:09.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117235815608946814"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TWpl6iQTwW",
+              "end": 23,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2117235815608946814/photo/1",
+              "media_key": "3_2117235766820507648",
+              "start": 0,
+              "url": "https://t.co/TWpl6iQTwW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117235815608946814",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117235766820507648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/TWpl6iQTwW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117235815608946814",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1216,
+          "following_count": 1018,
+          "like_count": 16030,
+          "listed_count": 1,
+          "media_count": 729,
+          "tweet_count": 2950
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

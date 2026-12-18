@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129279209839460513",
+    "created_at": "2026-12-05T18:56:55.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T19:56:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129288929384030628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2088463275289968640",
+          "start": 0,
+          "username": "RenChanOwO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129288929384030628",
+    "in_reply_to_user_id": "2088463275289968640",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129279209839460513",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RenChanOwO 看看你的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 622,
+        "media_key": "3_2129279188662435840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYy4JAPbQAAUMuW.jpg",
+        "width": 1045
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129279209839460513",
+        "created_at": "2026-12-05T18:56:55.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T19:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129288929384030628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2088463275289968640",
+              "start": 0,
+              "username": "RenChanOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129288929384030628",
+        "in_reply_to_user_id": "2088463275289968640",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129279209839460513",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RenChanOwO 看看你的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129279188662435840"
+          ]
+        },
+        "author_id": "2088463275289968640",
+        "conversation_id": "2129279209839460513",
+        "created_at": "2026-12-05T18:18:18.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T19:18:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129279209839460513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AsCUOd9ugx",
+              "end": 36,
+              "expanded_url": "https://x.com/RenChanOwO/status/2129279209839460513/photo/1",
+              "media_key": "3_2129279188662435840",
+              "start": 13,
+              "url": "https://t.co/AsCUOd9ugx"
+            },
+            {
+              "display_url": "x.com/Catseastar/sta…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Catseastar/status/2129238750916210700",
+              "start": 37,
+              "url": "https://t.co/QfPpBwyqEp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129279209839460513",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129279188662435840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 45,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129238750916210700",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这也算被鉴pass么（不 https://t.co/AsCUOd9ugx https://t.co/QfPpBwyqEp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129288929384030628",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 990,
+          "like_count": 17504,
+          "listed_count": 2,
+          "media_count": 816,
+          "tweet_count": 3343
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T03:12:37.000Z",
+        "description": "大号@RenChanT_T 三号@RenChanXoX 又炸了呜呜呜|生产日期21/02/2012|中左↙🇺🇳🌹☮️🏳️‍🌈🏳️‍⚧️|性别认同探索中💛🤍💜🖤|想交朋友ww|可以是社会主义者 也可以是社会民主主义者；是典型的革命投机分子、右倾机会主义者、野心家",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "RenChanT_T"
+              },
+              {
+                "end": 27,
+                "start": 16,
+                "username": "RenChanXoX"
+              }
+            ]
+          }
+        },
+        "id": "2088463275289968640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129279843405869275",
+        "name": "車洋莲花酥/蓮小蓬（四代目）🏳️‍🌈🏳️‍⚧️🌹",
+        "pinned_tweet_id": "2127309980319793155",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088463275289968640/1796214479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123907101701656576/9Q5WXQZj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 626,
+          "following_count": 465,
+          "like_count": 4720,
+          "listed_count": 4,
+          "media_count": 36,
+          "tweet_count": 562
+        },
+        "url": "",
+        "username": "RenChanOwO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

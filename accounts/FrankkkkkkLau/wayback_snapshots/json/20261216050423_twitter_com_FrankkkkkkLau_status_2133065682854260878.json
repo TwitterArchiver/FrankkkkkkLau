@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2133042995985621420",
+    "created_at": "2026-12-16T05:04:23.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T06:04:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133065682854260878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1689465774350413824",
+          "start": 0,
+          "username": "rokedap50929384"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133065682854260878",
+    "in_reply_to_user_id": "1689465774350413824",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133042995985621420",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rokedap50929384 怎么是4837"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 896,
+        "media_key": "3_2133042974267437057",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZoXSKPacAExv6C.jpg",
+        "width": 2047
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2133042995985621420",
+        "created_at": "2026-12-16T05:04:23.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T06:04:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133065682854260878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1689465774350413824",
+              "start": 0,
+              "username": "rokedap50929384"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133065682854260878",
+        "in_reply_to_user_id": "1689465774350413824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133042995985621420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rokedap50929384 怎么是4837"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133042974267437057"
+          ]
+        },
+        "author_id": "1689465774350413824",
+        "conversation_id": "2133042995985621420",
+        "created_at": "2026-12-16T03:34:14.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T04:34:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133042995985621420"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L5j2Ac2yEI",
+              "end": 23,
+              "expanded_url": "https://x.com/rokedap50929384/status/2133042995985621420/photo/1",
+              "media_key": "3_2133042974267437057",
+              "start": 0,
+              "url": "https://t.co/L5j2Ac2yEI"
+            },
+            {
+              "display_url": "x.com/Prof_FrankLau/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Prof_FrankLau/status/2131298709111550094",
+              "start": 24,
+              "url": "https://t.co/VNm5kpQd0Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133042995985621420",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2133042974267437057"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 69,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131298709111550094",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/L5j2Ac2yEI https://t.co/VNm5kpQd0Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2133065682854260878",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1242,
+          "following_count": 1004,
+          "like_count": 18541,
+          "listed_count": 3,
+          "media_count": 856,
+          "tweet_count": 3576
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T02:37:03.000Z",
+        "description": "",
+        "id": "1689465774350413824",
+        "is_identity_verified": false,
+        "location": "Tianhe Airport",
+        "most_recent_tweet_id": "2133042995985621420",
+        "name": "Ted",
+        "pinned_tweet_id": "2116899497284354451",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689465774350413824/1793542852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941854505139666944/SnLLEz5I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 77,
+          "like_count": 380,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 163
+        },
+        "url": "",
+        "username": "rokedap50929384",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

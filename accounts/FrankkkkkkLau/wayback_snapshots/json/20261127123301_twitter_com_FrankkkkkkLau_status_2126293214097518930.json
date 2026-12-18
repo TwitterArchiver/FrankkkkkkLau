@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2126259971818201401",
+    "created_at": "2026-11-27T12:33:01.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:33:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126293214097518930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2012788392409628672",
+          "start": 0,
+          "username": "taiwanese_1210"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126293214097518930",
+    "in_reply_to_user_id": "2012788392409628672",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126273923759411654",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@taiwanese_1210 👁️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2126259971818201401",
+        "created_at": "2026-11-27T12:33:01.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:33:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126293214097518930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2012788392409628672",
+              "start": 0,
+              "username": "taiwanese_1210"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126293214097518930",
+        "in_reply_to_user_id": "2012788392409628672",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126273923759411654",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taiwanese_1210 👁️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2012788392409628672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2126259971818201401",
+        "created_at": "2026-11-27T11:16:22.000Z",
+        "display_text_range": [
+          14,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:16:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126273923759411654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1689961318483431425",
+              "start": 0,
+              "username": "Temps_Isokai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126273923759411654",
+        "in_reply_to_user_id": "1689961318483431425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126259971818201401",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Temps_Isokai 跟我結婚就能變成陸配然後歸化領台灣身分證了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2126293214097518930",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 984,
+          "like_count": 17026,
+          "listed_count": 2,
+          "media_count": 792,
+          "tweet_count": 3203
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T07:25:35.000Z",
+        "description": "友同友跨不翻車｜政治立場中立｜生產日期2010.12.10｜高一｜中英皆可🇹🇼🇨🇳🇬🇧🇺🇸｜日本語學習中🇯🇵｜歡迎互fo",
+        "id": "2012788392409628672",
+        "is_identity_verified": false,
+        "location": "中華民國台灣 / Taiwan R.O.C",
+        "most_recent_tweet_id": "2126289640038834536",
+        "name": "Taiwanese",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012788392409628672/1789118070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012904242114101250/n4ss6qJz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 6571,
+          "like_count": 54839,
+          "listed_count": 0,
+          "media_count": 176,
+          "tweet_count": 1877
+        },
+        "url": "",
+        "username": "taiwanese_1210",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T11:26:12.000Z",
+        "description": "大正９７年生まれ/男/不od不嗑藥/友跨🏳️‍⚧️/想當男娘/反戰🕊️/調教ChatGPT生圖中/不讨论敏感政治话题/中日人民友好🇨🇳🇯🇵🤗/翻譯器重度依存\n歡迎DM我來騷擾喵！⬇️請對我匿名提問！\n⛩️(日本語を勉強してゐる)\n🎴花札は好きだよー",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/isokai/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/isokai/pub",
+                "start": 0,
+                "url": "https://t.co/z2kZSAsdvK"
+              }
+            ]
+          }
+        },
+        "id": "1689961318483431425",
+        "is_identity_verified": false,
+        "location": "幻想郷　博麗神社",
+        "most_recent_tweet_id": "2126292565817495746",
+        "name": "磯海醬！！「🇨🇳🇯🇵🤗」",
+        "pinned_tweet_id": "2115397358506979556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689961318483431425/1794805659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125207149647466496/EwU6EXcA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 1147,
+          "like_count": 6900,
+          "listed_count": 0,
+          "media_count": 382,
+          "tweet_count": 2957
+        },
+        "url": "https://t.co/z2kZSAsdvK",
+        "username": "Temps_Isokai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

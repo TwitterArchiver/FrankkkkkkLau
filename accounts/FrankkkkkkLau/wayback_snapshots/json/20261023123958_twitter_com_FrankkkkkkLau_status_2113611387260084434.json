@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2113607762840261115",
+    "created_at": "2026-10-23T12:39:58.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:39:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113611387260084434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2088610517720158208",
+          "start": 0,
+          "username": "LinQi_AWA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113611387260084434",
+    "in_reply_to_user_id": "2088610517720158208",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113607762840261115",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LinQi_AWA 👀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113607749028478976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVULDKNbAAApae6.jpg",
+        "width": 3075
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113607762840261115",
+        "created_at": "2026-10-23T12:39:58.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:39:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113611387260084434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088610517720158208",
+              "start": 0,
+              "username": "LinQi_AWA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113611387260084434",
+        "in_reply_to_user_id": "2088610517720158208",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113607762840261115",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinQi_AWA 👀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113607749028478976"
+          ]
+        },
+        "author_id": "2088610517720158208",
+        "conversation_id": "2113607762840261115",
+        "created_at": "2026-10-23T12:25:34.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:25:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113607762840261115"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7tFYgCWK05",
+              "end": 28,
+              "expanded_url": "https://x.com/LinQi_AWA/status/2113607762840261115/photo/1",
+              "media_key": "3_2113607749028478976",
+              "start": 5,
+              "url": "https://t.co/7tFYgCWK05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113607762840261115",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113607749028478976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "姑古菇？ https://t.co/7tFYgCWK05"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2113611387260084434",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 1162,
+          "like_count": 15678,
+          "listed_count": 1,
+          "media_count": 710,
+          "tweet_count": 2871
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T13:03:50.000Z",
+        "description": "|MY Love:@LYX091128|\n|草履蟲2.0|武漢城|♂️|林栖|花果山帝國元首|\n|妹妹@xian_zi17640|\n|可愛弟弟：@a_username_owo|\n|姐姐@nekotanko_shiro|\n|笨笨：@hgz91YIP|",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "LYX091128"
+              },
+              {
+                "end": 64,
+                "start": 51,
+                "username": "xian_zi17640"
+              },
+              {
+                "end": 87,
+                "start": 72,
+                "username": "a_username_owo"
+              },
+              {
+                "end": 108,
+                "start": 92,
+                "username": "nekotanko_shiro"
+              },
+              {
+                "end": 123,
+                "start": 114,
+                "username": "hgz91YIP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "LinQi.wiki",
+                "end": 23,
+                "expanded_url": "http://LinQi.wiki",
+                "start": 0,
+                "url": "https://t.co/T3GAHvlH1B"
+              }
+            ]
+          }
+        },
+        "id": "2088610517720158208",
+        "is_identity_verified": false,
+        "location": "冷雨心里",
+        "most_recent_tweet_id": "2113607762840261115",
+        "name": "LinQi",
+        "pinned_tweet_id": "2092629102939292144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088610517720158208/1786866913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097483103761580032/DC1w9hqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 467,
+          "like_count": 14301,
+          "listed_count": 0,
+          "media_count": 207,
+          "tweet_count": 1004
+        },
+        "url": "https://t.co/T3GAHvlH1B",
+        "username": "LinQi_AWA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2115754954199876063",
+    "created_at": "2026-10-29T11:02:32.000Z",
+    "display_text_range": [
+      11,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T12:02:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115761195844071496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1574074484239503361",
+          "start": 0,
+          "username": "a1ka1emia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115761195844071496",
+    "in_reply_to_user_id": "1574074484239503361",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115754954199876063",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@a1ka1emia 试试Lucky2？不过现在出口IP好像很脏"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2115754954199876063",
+        "created_at": "2026-10-29T11:02:32.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:02:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115761195844071496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1574074484239503361",
+              "start": 0,
+              "username": "a1ka1emia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115761195844071496",
+        "in_reply_to_user_id": "1574074484239503361",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115754954199876063",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@a1ka1emia 试试Lucky2？不过现在出口IP好像很脏"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1574074484239503361",
+        "conversation_id": "2115754954199876063",
+        "created_at": "2026-10-29T10:37:44.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115754954199876063"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115754954199876063",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我想搞一个可以不用梯子漫游翻墙的境外手机卡。因为最近机场感觉不是很稳定。有人有推荐吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Likes/RTs≠endorsements | \nSupport Me⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115761195844071496",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1216,
+          "following_count": 1026,
+          "like_count": 15929,
+          "listed_count": 1,
+          "media_count": 726,
+          "tweet_count": 2927
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-25T16:32:57.000Z",
+        "description": "不是正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com",
+                "end": 23,
+                "expanded_url": "http://x.com",
+                "start": 0,
+                "url": "https://t.co/Z0CNdLtcFs"
+              }
+            ]
+          }
+        },
+        "id": "1574074484239503361",
+        "is_identity_verified": false,
+        "location": "你家床底下",
+        "most_recent_tweet_id": "2115759132854927715",
+        "name": "假没睡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574074484239503361/1755514701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082004580569952256/e9vsKTaq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1795,
+          "following_count": 1738,
+          "like_count": 115380,
+          "listed_count": 9,
+          "media_count": 272,
+          "tweet_count": 4527
+        },
+        "url": "https://t.co/Z0CNdLtcFs",
+        "username": "a1ka1emia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113544722254094336",
+        "3_2113544754084667392"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2113544907139002642",
+    "created_at": "2026-10-23T08:15:48.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:15:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113544907139002642"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Lhum73JrFL",
+          "end": 34,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2113544907139002642/photo/1",
+          "media_key": "3_2113544722254094336",
+          "start": 11,
+          "url": "https://t.co/Lhum73JrFL"
+        },
+        {
+          "display_url": "pic.x.com/Lhum73JrFL",
+          "end": 34,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2113544907139002642/photo/1",
+          "media_key": "3_2113544754084667392",
+          "start": 11,
+          "url": "https://t.co/Lhum73JrFL"
+        },
+        {
+          "display_url": "x.com/FrankkkkkkLau/…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2113171877934125515",
+          "start": 35,
+          "url": "https://t.co/au5VOuOsyq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113544907139002642",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2113544722254094336"
+      },
+      {
+        "media_key": "3_2113544754084667392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113171877934125515",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "拿到卡了，喜提abc https://t.co/Lhum73JrFL https://t.co/au5VOuOsyq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113544722254094336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTRuhLbYAAebwx.jpg",
+        "width": 3072
+      },
+      {
+        "height": 1176,
+        "media_key": "3_2113544754084667392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTRwXwbYAA_e_C.jpg",
+        "width": 2510
+      },
+      {
+        "height": 1173,
+        "media_key": "3_2113171737068408832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVN-f7FbkAANhbc.jpg",
+        "width": 2559
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113544722254094336",
+            "3_2113544754084667392"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113544907139002642",
+        "created_at": "2026-10-23T08:15:48.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113544907139002642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Lhum73JrFL",
+              "end": 34,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2113544907139002642/photo/1",
+              "media_key": "3_2113544722254094336",
+              "start": 11,
+              "url": "https://t.co/Lhum73JrFL"
+            },
+            {
+              "display_url": "pic.x.com/Lhum73JrFL",
+              "end": 34,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2113544907139002642/photo/1",
+              "media_key": "3_2113544754084667392",
+              "start": 11,
+              "url": "https://t.co/Lhum73JrFL"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2113171877934125515",
+              "start": 35,
+              "url": "https://t.co/au5VOuOsyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113544907139002642",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113544722254094336"
+          },
+          {
+            "media_key": "3_2113544754084667392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113171877934125515",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "拿到卡了，喜提abc https://t.co/Lhum73JrFL https://t.co/au5VOuOsyq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113171737068408832"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113171877934125515",
+        "created_at": "2026-10-22T07:33:31.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:33:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113171877934125515"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eSOjZv3qSb",
+              "end": 41,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2113171877934125515/photo/1",
+              "media_key": "3_2113171737068408832",
+              "start": 18,
+              "url": "https://t.co/eSOjZv3qSb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113171877934125515",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113171737068408832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 889,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一个月了还没到...我的卡被吃了吗 https://t.co/eSOjZv3qSb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2113544907139002642",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 1162,
+          "like_count": 15660,
+          "listed_count": 1,
+          "media_count": 708,
+          "tweet_count": 2867
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

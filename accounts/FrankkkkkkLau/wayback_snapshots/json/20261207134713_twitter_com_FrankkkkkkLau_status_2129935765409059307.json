@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129934479666123122",
+    "created_at": "2026-12-07T13:47:13.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T14:47:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129935765409059307"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1689465774350413824",
+          "start": 0,
+          "username": "rokedap50929384"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129935765409059307",
+    "in_reply_to_user_id": "1689465774350413824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129934479666123122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rokedap50929384 谢绝剽窃文案，，，"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 378,
+        "media_key": "3_2129934439363055616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY8MFnUbEAA3skt.png",
+        "width": 594
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129934479666123122",
+        "created_at": "2026-12-07T13:47:13.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T14:47:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129935765409059307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1689465774350413824",
+              "start": 0,
+              "username": "rokedap50929384"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129935765409059307",
+        "in_reply_to_user_id": "1689465774350413824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129934479666123122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rokedap50929384 谢绝剽窃文案，，，"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129934439363055616"
+          ]
+        },
+        "author_id": "1689465774350413824",
+        "conversation_id": "2129934479666123122",
+        "created_at": "2026-12-07T13:42:06.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T14:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129934479666123122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IMRv8ojyQy",
+              "end": 53,
+              "expanded_url": "https://x.com/rokedap50929384/status/2129934479666123122/photo/1",
+              "media_key": "3_2129934439363055616",
+              "start": 30,
+              "url": "https://t.co/IMRv8ojyQy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129934479666123122",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129934439363055616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽，卧槽！！\nX上出现连接自圣座的账号了！\n细思极恐😱😱 https://t.co/IMRv8ojyQy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129935765409059307",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 997,
+          "like_count": 17766,
+          "listed_count": 2,
+          "media_count": 828,
+          "tweet_count": 3396
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T02:37:03.000Z",
+        "description": "",
+        "id": "1689465774350413824",
+        "is_identity_verified": false,
+        "location": "Tianhe Airport",
+        "most_recent_tweet_id": "2129934479666123122",
+        "name": "Ted",
+        "pinned_tweet_id": "2116899497284354451",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689465774350413824/1793542852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941854505139666944/SnLLEz5I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 71,
+          "like_count": 329,
+          "listed_count": 1,
+          "media_count": 54,
+          "tweet_count": 144
+        },
+        "url": "",
+        "username": "rokedap50929384",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118237471624617984",
+        "3_2118237482789826560",
+        "3_2118237491270656000",
+        "3_2118237502905708544"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1148689566112477184",
+          "name": "Wi-Fi"
+        }
+      }
+    ],
+    "conversation_id": "2118237513836007474",
+    "created_at": "2026-11-05T07:02:32.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:02:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118237513836007474"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PBarpIipa4",
+          "end": 49,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+          "media_key": "3_2118237471624617984",
+          "start": 26,
+          "url": "https://t.co/PBarpIipa4"
+        },
+        {
+          "display_url": "pic.x.com/PBarpIipa4",
+          "end": 49,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+          "media_key": "3_2118237482789826560",
+          "start": 26,
+          "url": "https://t.co/PBarpIipa4"
+        },
+        {
+          "display_url": "pic.x.com/PBarpIipa4",
+          "end": 49,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+          "media_key": "3_2118237491270656000",
+          "start": 26,
+          "url": "https://t.co/PBarpIipa4"
+        },
+        {
+          "display_url": "pic.x.com/PBarpIipa4",
+          "end": 49,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+          "media_key": "3_2118237502905708544",
+          "start": 26,
+          "url": "https://t.co/PBarpIipa4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118237513836007474",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118237471624617984"
+      },
+      {
+        "media_key": "3_2118237482789826560"
+      },
+      {
+        "media_key": "3_2118237491270656000"
+      },
+      {
+        "media_key": "3_2118237502905708544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "苹果wifi(字面意思)\n用这个也开不出甲骨文云😭 https://t.co/PBarpIipa4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2489,
+        "media_key": "3_2118237471624617984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV9we4bYAAuH6q.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1040,
+        "media_key": "3_2118237482789826560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV9xIea8AACodO.jpg",
+        "width": 1872
+      },
+      {
+        "height": 3665,
+        "media_key": "3_2118237491270656000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV9xoEaIAAkl5O.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2608,
+        "media_key": "3_2118237502905708544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV9yTaa8AA_tRV.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118237471624617984",
+            "3_2118237482789826560",
+            "3_2118237491270656000",
+            "3_2118237502905708544"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1148689566112477184",
+              "name": "Wi-Fi"
+            }
+          }
+        ],
+        "conversation_id": "2118237513836007474",
+        "created_at": "2026-11-05T07:02:32.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:02:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118237513836007474"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PBarpIipa4",
+              "end": 49,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+              "media_key": "3_2118237471624617984",
+              "start": 26,
+              "url": "https://t.co/PBarpIipa4"
+            },
+            {
+              "display_url": "pic.x.com/PBarpIipa4",
+              "end": 49,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+              "media_key": "3_2118237482789826560",
+              "start": 26,
+              "url": "https://t.co/PBarpIipa4"
+            },
+            {
+              "display_url": "pic.x.com/PBarpIipa4",
+              "end": 49,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+              "media_key": "3_2118237491270656000",
+              "start": 26,
+              "url": "https://t.co/PBarpIipa4"
+            },
+            {
+              "display_url": "pic.x.com/PBarpIipa4",
+              "end": 49,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2118237513836007474/photo/1",
+              "media_key": "3_2118237502905708544",
+              "start": 26,
+              "url": "https://t.co/PBarpIipa4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118237513836007474",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118237471624617984"
+          },
+          {
+            "media_key": "3_2118237482789826560"
+          },
+          {
+            "media_key": "3_2118237491270656000"
+          },
+          {
+            "media_key": "3_2118237502905708544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "苹果wifi(字面意思)\n用这个也开不出甲骨文云😭 https://t.co/PBarpIipa4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2118237513836007474",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1227,
+          "following_count": 1019,
+          "like_count": 16143,
+          "listed_count": 1,
+          "media_count": 737,
+          "tweet_count": 2964
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

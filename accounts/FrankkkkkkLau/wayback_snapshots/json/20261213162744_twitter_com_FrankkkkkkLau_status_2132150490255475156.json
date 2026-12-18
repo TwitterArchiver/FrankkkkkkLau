@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2132087389569049051",
+    "created_at": "2026-12-13T16:27:44.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T17:27:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132150490255475156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2117308540927004672",
+          "start": 0,
+          "username": "mtfland"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132150490255475156",
+    "in_reply_to_user_id": "2117308540927004672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132149322787783028",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@mtfland 我也是🥶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2132087389569049051",
+        "created_at": "2026-12-13T16:27:44.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:27:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132150490255475156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2117308540927004672",
+              "start": 0,
+              "username": "mtfland"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132150490255475156",
+        "in_reply_to_user_id": "2117308540927004672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132149322787783028",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@mtfland 我也是🥶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2117308540927004672",
+        "conversation_id": "2132087389569049051",
+        "created_at": "2026-12-13T16:23:06.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:23:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132149322787783028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132149322787783028",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132087389569049051",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 我从中提取到了海量信息"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 26,
+                "username": "Prof_FrankLau"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "LauuuuuuFrank"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Chinese Mainland",
+        "most_recent_tweet_id": "2132150490255475156",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 1008,
+          "like_count": 18354,
+          "listed_count": 2,
+          "media_count": 849,
+          "tweet_count": 3521
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T17:31:54.000Z",
+        "description": "2011｜MTF/X｜有https://t.co/0PpgfkSRWM，https://t.co/lFfVpG0f0Q，暂时不知道用它们写些什么｜想和大家交朋友",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mtf.land",
+                "end": 35,
+                "expanded_url": "http://mtf.land",
+                "start": 12,
+                "url": "https://t.co/0PpgfkSRWM"
+              },
+              {
+                "display_url": "LGBTQ.land",
+                "end": 59,
+                "expanded_url": "http://LGBTQ.land",
+                "start": 36,
+                "url": "https://t.co/lFfVpG0f0Q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "99999887.xyz",
+                "end": 23,
+                "expanded_url": "http://99999887.xyz",
+                "start": 0,
+                "url": "https://t.co/2hyUkctDF9"
+              }
+            ]
+          }
+        },
+        "id": "2117308540927004672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132150362438271481",
+        "name": "青蓝🏳️‍⚧️",
+        "pinned_tweet_id": "2128567789950755238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117308540927004672/1793642717",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117309235428212736/P7F-6a8b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 133,
+          "like_count": 1134,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 478
+        },
+        "url": "https://t.co/2hyUkctDF9",
+        "username": "mtfland",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

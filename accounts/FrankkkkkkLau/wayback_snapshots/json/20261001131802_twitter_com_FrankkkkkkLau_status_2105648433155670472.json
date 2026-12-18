@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105200600002502656"
+      ],
+      "media_source_tweet_id": [
+        "2105268421273493854"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2105648433155670472",
+    "created_at": "2026-10-01T13:18:02.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T14:18:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105648433155670472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "89421672",
+          "start": 3,
+          "username": "USA_China_Talk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mwkv79Qik7",
+          "end": 103,
+          "expanded_url": "https://x.com/USA_China_Talk/status/2105268421273493854/photo/1",
+          "media_key": "3_2105200600002502656",
+          "start": 80,
+          "url": "https://t.co/mwkv79Qik7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105648433155670472",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2105200600002502656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 235
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105268421273493854",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @USA_China_Talk: 为庆祝中华人民共和国国庆节，美国驻华大使馆和各总领事馆将于10月1日星期四至10月5日星期一闭馆。我们祝大家节日快乐！ https://t.co/mwkv79Qik7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2105200600002502656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTcsyrgWoAAP0QN.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105200600002502656"
+          ],
+          "media_source_tweet_id": [
+            "2105268421273493854"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2105648433155670472",
+        "created_at": "2026-10-01T13:18:02.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T14:18:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105648433155670472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "89421672",
+              "start": 3,
+              "username": "USA_China_Talk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mwkv79Qik7",
+              "end": 103,
+              "expanded_url": "https://x.com/USA_China_Talk/status/2105268421273493854/photo/1",
+              "media_key": "3_2105200600002502656",
+              "start": 80,
+              "url": "https://t.co/mwkv79Qik7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105648433155670472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105200600002502656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 235
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105268421273493854",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @USA_China_Talk: 为庆祝中华人民共和国国庆节，美国驻华大使馆和各总领事馆将于10月1日星期四至10月5日星期一闭馆。我们祝大家节日快乐！ https://t.co/mwkv79Qik7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105200600002502656"
+          ]
+        },
+        "author_id": "89421672",
+        "conversation_id": "2105268421273493854",
+        "created_at": "2026-09-30T12:08:00.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T13:08:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105268421273493854"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mwkv79Qik7",
+              "end": 83,
+              "expanded_url": "https://x.com/USA_China_Talk/status/2105268421273493854/photo/1",
+              "media_key": "3_2105200600002502656",
+              "start": 60,
+              "url": "https://t.co/mwkv79Qik7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105268421273493854",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105200600002502656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 260,
+          "impression_count": 569282,
+          "like_count": 7341,
+          "quote_count": 41,
+          "reply_count": 372,
+          "retweet_count": 235
+        },
+        "reply_settings": "everyone",
+        "text": "为庆祝中华人民共和国国庆节，美国驻华大使馆和各总领事馆将于10月1日星期四至10月5日星期一闭馆。我们祝大家节日快乐！ https://t.co/mwkv79Qik7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2105648433155670472",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1119,
+          "following_count": 1113,
+          "like_count": 14700,
+          "listed_count": 1,
+          "media_count": 649,
+          "tweet_count": 2682
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2065445010053431296/I2jXbYJL_bigger.jpg",
+          "description": "Department of State",
+          "url": "https://twitter.com/StateDept",
+          "user_id": [
+            "9624742"
+          ]
+        },
+        "created_at": "2009-11-12T10:55:22.000Z",
+        "description": "欢迎来到美国驻华使领馆的“推特”平台！本帐号使用条款可在以下链接找到：https://t.co/7fIbxneOkc 有时候，我们的内容会将关注者定向到非美国政府网站，此处包含的链接仅供参考，不一定代表美国政府或美国国务院观点或背书。关注庞德伟(David Perdue)大使： @USAmbChina",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 151,
+                "start": 140,
+                "username": "USAmbChina"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ow.ly/T3EO50OxjR8",
+                "end": 58,
+                "expanded_url": "http://ow.ly/T3EO50OxjR8",
+                "start": 35,
+                "url": "https://t.co/7fIbxneOkc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "china.usembassy-china.org.cn",
+                "end": 23,
+                "expanded_url": "https://china.usembassy-china.org.cn/",
+                "start": 0,
+                "url": "https://t.co/EJ5I77rnR8"
+              }
+            ]
+          }
+        },
+        "id": "89421672",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2105480347391557853",
+        "name": "美国驻华使领馆 U.S. Mission to China",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/89421672/1772527120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1713839270769618944/eLoK1MFM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1652693,
+          "following_count": 174,
+          "like_count": 11,
+          "listed_count": 4427,
+          "media_count": 636,
+          "tweet_count": 3438
+        },
+        "url": "https://t.co/EJ5I77rnR8",
+        "username": "USA_China_Talk",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

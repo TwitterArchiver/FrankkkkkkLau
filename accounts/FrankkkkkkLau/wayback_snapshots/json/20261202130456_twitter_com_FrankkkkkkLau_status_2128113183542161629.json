@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128113173635227648"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2128113183542161629",
+    "created_at": "2026-12-02T13:04:56.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T14:04:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128113183542161629"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LHvIT8244A",
+          "end": 68,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2128113183542161629/photo/1",
+          "media_key": "3_2128113173635227648",
+          "start": 45,
+          "url": "https://t.co/LHvIT8244A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128113183542161629",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128113173635227648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "Twitter移动端最实用的功能\n长按选中即可添加屏蔽词\n\n不过加了屏蔽词也有可能刷到😸 https://t.co/LHvIT8244A"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1023,
+        "media_key": "3_2128113173635227648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiTp_xbYAAk1bb.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128113173635227648"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2128113183542161629",
+        "created_at": "2026-12-02T13:04:56.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T14:04:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128113183542161629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LHvIT8244A",
+              "end": 68,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2128113183542161629/photo/1",
+              "media_key": "3_2128113173635227648",
+              "start": 45,
+              "url": "https://t.co/LHvIT8244A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128113183542161629",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128113173635227648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "Twitter移动端最实用的功能\n长按选中即可添加屏蔽词\n\n不过加了屏蔽词也有可能刷到😸 https://t.co/LHvIT8244A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2128113183542161629",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1230,
+          "following_count": 988,
+          "like_count": 17263,
+          "listed_count": 2,
+          "media_count": 806,
+          "tweet_count": 3284
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2113171877934125515",
+    "created_at": "2026-10-22T11:24:06.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:24:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113229906662617475"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2051733383965704201",
+          "start": 0,
+          "username": "Lynra114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113229906662617475",
+    "in_reply_to_user_id": "2051733383965704201",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113227905245597768",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lynra114514 😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113227896844439552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOxk2jb0AAyx77.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2113171877934125515",
+        "created_at": "2026-10-22T11:24:06.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:24:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113229906662617475"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2051733383965704201",
+              "start": 0,
+              "username": "Lynra114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113229906662617475",
+        "in_reply_to_user_id": "2051733383965704201",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113227905245597768",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lynra114514 😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113227896844439552"
+          ]
+        },
+        "author_id": "2051733383965704201",
+        "conversation_id": "2113171877934125515",
+        "created_at": "2026-10-22T11:16:09.000Z",
+        "display_text_range": [
+          15,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:16:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113227905245597768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9FNKWeuCJw",
+              "end": 52,
+              "expanded_url": "https://x.com/Lynra114514/status/2113227905245597768/photo/1",
+              "media_key": "3_2113227896844439552",
+              "start": 29,
+              "url": "https://t.co/9FNKWeuCJw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113227905245597768",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113227896844439552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113171877934125515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 我未成年网点代领的都到了（ https://t.co/9FNKWeuCJw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2113229906662617475",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1207,
+          "following_count": 1163,
+          "like_count": 15632,
+          "listed_count": 1,
+          "media_count": 707,
+          "tweet_count": 2864
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-05T18:39:15.000Z",
+        "description": "小号 @Lynra123 ，这里是Zerna泽晟。是男生（真是吗（？，可以交朋友，友跨。｜银河璀璨夜未央，星河长明照心房｜QQ3885780218",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "Lynra123"
+              }
+            ]
+          }
+        },
+        "id": "2051733383965704201",
+        "is_identity_verified": false,
+        "location": "宜兴市图书馆",
+        "most_recent_tweet_id": "2113228014893105363",
+        "name": "Zerna泽晟",
+        "pinned_tweet_id": "2106379935946584122",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2051733383965704201/1778006987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106332533428547584/6kEv87wX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 376,
+          "like_count": 4592,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1060
+        },
+        "url": "",
+        "username": "Lynra114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

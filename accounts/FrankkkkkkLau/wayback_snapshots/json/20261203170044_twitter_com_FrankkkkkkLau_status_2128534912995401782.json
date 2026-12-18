@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2128159219358875943",
+    "created_at": "2026-12-03T17:00:44.000Z",
+    "display_text_range": [
+      21,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T18:00:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128534912995401782"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "759637054435110912",
+          "start": 0,
+          "username": "nebulucia"
+        },
+        {
+          "end": 20,
+          "id": "1247054463329656832",
+          "start": 11,
+          "username": "quasarne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128534912995401782",
+    "in_reply_to_user_id": "759637054435110912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128361322006163481",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nebulucia @quasarne 给你锁上😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2128159219358875943",
+        "created_at": "2026-12-03T17:00:44.000Z",
+        "display_text_range": [
+          21,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T18:00:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128534912995401782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "759637054435110912",
+              "start": 0,
+              "username": "nebulucia"
+            },
+            {
+              "end": 20,
+              "id": "1247054463329656832",
+              "start": 11,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128534912995401782",
+        "in_reply_to_user_id": "759637054435110912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128361322006163481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nebulucia @quasarne 给你锁上😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "759637054435110912",
+        "conversation_id": "2128159219358875943",
+        "created_at": "2026-12-03T05:30:56.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128361322006163481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1247054463329656832",
+              "start": 0,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128361322006163481",
+        "in_reply_to_user_id": "1247054463329656832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128159219358875943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@quasarne 我就鎖 😡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2128534912995401782",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 989,
+          "like_count": 17348,
+          "listed_count": 2,
+          "media_count": 810,
+          "tweet_count": 3299
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "INFP | Rarely check DMs\n📷 Photography (Aviation & Landscape)\n🎨 AIGC & Custom LoRA \nYour support and love for my works is appreciated!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/nebulucia",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/nebulucia",
+                "start": 0,
+                "url": "https://t.co/a5JtbZc9Kr"
+              }
+            ]
+          }
+        },
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "Adelaide",
+        "most_recent_tweet_id": "2128532987092635955",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1792286648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6803,
+          "following_count": 1984,
+          "like_count": 18219,
+          "listed_count": 19,
+          "media_count": 519,
+          "tweet_count": 9697
+        },
+        "url": "https://t.co/a5JtbZc9Kr",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "🏳️‍🌈pan-gay extraSAD 中度抑焦 想留德｜Wikipedist 社會主義者 CTF失敗｜絕望商科牲｜Splatoon新手組隊 舞萌拼機 转型/转生中\n漢 (吳&普)/Eng/Deu｜QQ空間 观察人类中｜自介@亮點 🟡推找我要\nⒶ@jongenkim priv: @kyrinxo 頻道⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 124,
+                "username": "jongenkim"
+              },
+              {
+                "end": 149,
+                "start": 141,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/qnacc",
+                "end": 23,
+                "expanded_url": "https://t.me/qnacc",
+                "start": 0,
+                "url": "https://t.co/8KGuVZOgJg"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2128533280937169376",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2128153287698600164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1793555816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1819,
+          "following_count": 1138,
+          "like_count": 97013,
+          "listed_count": 7,
+          "media_count": 2236,
+          "tweet_count": 26862
+        },
+        "url": "https://t.co/8KGuVZOgJg",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2121522254068830290",
+    "created_at": "2026-11-14T08:45:59.000Z",
+    "display_text_range": [
+      11,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:45:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121525035261448467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105689416882876416",
+          "start": 0,
+          "username": "queslibre"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121525035261448467",
+    "in_reply_to_user_id": "2105689416882876416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121523717486612790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@queslibre 高贵的类unix用户大概也不会冒着被晶的风险致敬直连老英雄））"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2121522254068830290",
+        "created_at": "2026-11-14T08:45:59.000Z",
+        "display_text_range": [
+          11,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:45:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121525035261448467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105689416882876416",
+              "start": 0,
+              "username": "queslibre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121525035261448467",
+        "in_reply_to_user_id": "2105689416882876416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121523717486612790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@queslibre 高贵的类unix用户大概也不会冒着被晶的风险致敬直连老英雄））"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105689416882876416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2121522254068830290",
+        "created_at": "2026-11-14T08:40:44.000Z",
+        "display_text_range": [
+          15,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121523717486612790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121523717486612790",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121523237096136708",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FrankkkkkkLau 我们高贵的类unix用户是不会使用WindowsNT这种通俗内核的\n知不知道什么是高雅\n就是UNIX\n一个是X IS NOT UNIX的达尔文内核\n一个是GNU IS NOT UNIX的Linux内核\n他们代表了贝尔实验室三大发明之一的unix-like\n当然纯unix有AT&amp;T专有代码那个不自由\n呵所以几乎都是unixlike"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🆗 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ASp2V"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2121525035261448467",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 1004,
+          "like_count": 16551,
+          "listed_count": 1,
+          "media_count": 760,
+          "tweet_count": 3060
+        },
+        "url": "https://t.co/Uxub5ASp2V",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T16:02:11.000Z",
+        "description": "前世： @com0loquieras\n今世：伊莎贝拉二世",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 4,
+                "username": "com0loquieras"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fuckxter.site",
+                "end": 23,
+                "expanded_url": "https://fuckxter.site",
+                "start": 0,
+                "url": "https://t.co/9tYZ3FJwgC"
+              }
+            ]
+          }
+        },
+        "id": "2105689416882876416",
+        "is_identity_verified": false,
+        "location": "卡斯蒂利亚王国",
+        "most_recent_tweet_id": "2121524555458248905",
+        "name": "Calor捏",
+        "pinned_tweet_id": "2119098726618894419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105689416882876416/1791041687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111852850481598464/Y4B67k75_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 99,
+          "like_count": 1502,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 723
+        },
+        "url": "https://t.co/9tYZ3FJwgC",
+        "username": "queslibre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

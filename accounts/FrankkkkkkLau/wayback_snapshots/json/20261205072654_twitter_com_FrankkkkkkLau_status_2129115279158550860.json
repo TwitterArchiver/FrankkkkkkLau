@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129115256698052608"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129115279158550860",
+    "created_at": "2026-12-05T07:26:54.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T08:26:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129115279158550860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2088610517720158208",
+          "start": 7,
+          "username": "LinQi_AWA"
+        },
+        {
+          "end": 32,
+          "id": "1828073756453150720",
+          "start": 18,
+          "username": "rainyfall_dev"
+        },
+        {
+          "end": 41,
+          "id": "2011051704440274947",
+          "start": 33,
+          "username": "Act_CoA"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FLntAUX4US",
+          "end": 65,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2129115279158550860/photo/1",
+          "media_key": "3_2129115256698052608",
+          "start": 42,
+          "url": "https://t.co/FLntAUX4US"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129115279158550860",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129115256698052608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "已逮捕👁️😈\n@LinQi_AWA @rainyfall_dev @Act_CoA https://t.co/FLntAUX4US"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2129115256698052608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwjC6FaIAAr_jb.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129115256698052608"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129115279158550860",
+        "created_at": "2026-12-05T07:26:54.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T08:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129115279158550860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2088610517720158208",
+              "start": 7,
+              "username": "LinQi_AWA"
+            },
+            {
+              "end": 32,
+              "id": "1828073756453150720",
+              "start": 18,
+              "username": "rainyfall_dev"
+            },
+            {
+              "end": 41,
+              "id": "2011051704440274947",
+              "start": 33,
+              "username": "Act_CoA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FLntAUX4US",
+              "end": 65,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2129115279158550860/photo/1",
+              "media_key": "3_2129115256698052608",
+              "start": 42,
+              "url": "https://t.co/FLntAUX4US"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129115279158550860",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129115256698052608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "已逮捕👁️😈\n@LinQi_AWA @rainyfall_dev @Act_CoA https://t.co/FLntAUX4US"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2129115279158550860",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 991,
+          "like_count": 17392,
+          "listed_count": 2,
+          "media_count": 814,
+          "tweet_count": 3314
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T13:03:50.000Z",
+        "description": "|MY LOVE:@LYX091128|\n|草履蟲2.0|武漢城|♂️|林栖|花果山帝國元首|\n|網址:https://t.co/T3GAHvmeR9|\n|TG:https://t.co/oPKiGqnwC1|\n|備用：@WARP4444|",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "LYX091128"
+              },
+              {
+                "end": 119,
+                "start": 110,
+                "username": "WARP4444"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "LinQi.wiki",
+                "end": 75,
+                "expanded_url": "http://LinQi.wiki",
+                "start": 52,
+                "url": "https://t.co/T3GAHvmeR9"
+              },
+              {
+                "display_url": "t.me/LinQi_QAQ",
+                "end": 104,
+                "expanded_url": "https://t.me/LinQi_QAQ",
+                "start": 81,
+                "url": "https://t.co/oPKiGqnwC1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Apple.com",
+                "end": 23,
+                "expanded_url": "http://Apple.com",
+                "start": 0,
+                "url": "https://t.co/RmKZOLiqpy"
+              }
+            ]
+          }
+        },
+        "id": "2088610517720158208",
+        "is_identity_verified": false,
+        "location": "冷雨心里",
+        "most_recent_tweet_id": "2128874889327292887",
+        "name": "LinQi",
+        "pinned_tweet_id": "2128874889327292887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088610517720158208/1786866913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097483103761580032/DC1w9hqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 479,
+          "following_count": 562,
+          "like_count": 18761,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 1389
+        },
+        "url": "https://t.co/RmKZOLiqpy",
+        "username": "LinQi_AWA",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T14:15:35.000Z",
+        "description": "X\n\nPowered by ❤️  @QianLinNya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "QianLinNya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rainyfall.dev",
+                "end": 23,
+                "expanded_url": "https://rainyfall.dev",
+                "start": 0,
+                "url": "https://t.co/XO0azGPlRo"
+              }
+            ]
+          }
+        },
+        "id": "1828073756453150720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129027554355097761",
+        "name": "_RyF",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093891496202383360/G1RmEZN4_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 102,
+          "like_count": 1410,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "https://t.co/XO0azGPlRo",
+        "username": "rainyfall_dev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-13T12:24:59.000Z",
+        "description": "世界正在我眼前自行展开，我觉得我能去任何地方，做任何事情，成为任何人。\n\n @yakouu1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 38,
+                "username": "yakouu1"
+              }
+            ]
+          }
+        },
+        "id": "2011051704440274947",
+        "is_identity_verified": false,
+        "location": "当我在一个仲夏清晨出走",
+        "most_recent_tweet_id": "2128516979451666702",
+        "name": "草酰乙酸",
+        "pinned_tweet_id": "2116191419329331702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011051704440274947/1792088839",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121264525798522880/0QHxmfYj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 449,
+          "like_count": 3683,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 645
+        },
+        "url": "",
+        "username": "Act_CoA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

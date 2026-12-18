@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127624288471781376"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2127625709120319839",
+    "created_at": "2026-12-01T04:47:53.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T05:47:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127625709120319839"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6e8X8NneRR",
+          "end": 51,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2127625709120319839/photo/1",
+          "media_key": "3_2127624288471781376",
+          "start": 28,
+          "url": "https://t.co/6e8X8NneRR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127625709120319839",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127624288471781376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "只有30个fo的锁推小号发的帖子为什么能有三位数观看💀 https://t.co/6e8X8NneRR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 138,
+        "media_key": "3_2127624288471781376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbXBInakAABXQ8.png",
+        "width": 393
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127624288471781376"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2127625709120319839",
+        "created_at": "2026-12-01T04:47:53.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T05:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127625709120319839"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6e8X8NneRR",
+              "end": 51,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2127625709120319839/photo/1",
+              "media_key": "3_2127624288471781376",
+              "start": 28,
+              "url": "https://t.co/6e8X8NneRR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127625709120319839",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127624288471781376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "只有30个fo的锁推小号发的帖子为什么能有三位数观看💀 https://t.co/6e8X8NneRR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2127625709120319839",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 985,
+          "like_count": 17240,
+          "listed_count": 2,
+          "media_count": 804,
+          "tweet_count": 3273
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

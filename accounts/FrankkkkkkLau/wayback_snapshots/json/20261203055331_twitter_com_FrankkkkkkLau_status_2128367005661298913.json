@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128366776669122560"
+      ]
+    },
+    "author_id": "1672761170040692739",
+    "conversation_id": "2128367005661298913",
+    "created_at": "2026-12-03T05:53:31.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T06:53:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128367005661298913"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Vw1cY1DJ0T",
+          "end": 41,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2128367005661298913/photo/1",
+          "media_key": "3_2128366776669122560",
+          "start": 18,
+          "url": "https://t.co/Vw1cY1DJ0T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128367005661298913",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128366776669122560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "怎么每次我攒够分数了都会遇到问题😡 https://t.co/Vw1cY1DJ0T"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 555,
+        "media_key": "3_2128366776669122560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYl6TosbMAAcWgP.jpg",
+        "width": 1194
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128366776669122560"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2128367005661298913",
+        "created_at": "2026-12-03T05:53:31.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:53:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128367005661298913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vw1cY1DJ0T",
+              "end": 41,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2128367005661298913/photo/1",
+              "media_key": "3_2128366776669122560",
+              "start": 18,
+              "url": "https://t.co/Vw1cY1DJ0T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128367005661298913",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128366776669122560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "怎么每次我攒够分数了都会遇到问题😡 https://t.co/Vw1cY1DJ0T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2128367005661298913",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 991,
+          "like_count": 17284,
+          "listed_count": 2,
+          "media_count": 807,
+          "tweet_count": 3291
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

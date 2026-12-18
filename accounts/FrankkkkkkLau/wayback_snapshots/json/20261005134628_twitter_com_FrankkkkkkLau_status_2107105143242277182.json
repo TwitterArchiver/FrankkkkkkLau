@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2107089501583491553",
+    "created_at": "2026-10-05T13:46:28.000Z",
+    "display_text_range": [
+      16,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T14:46:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107105143242277182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1824294764965138433",
+          "start": 0,
+          "username": "SLeeKPdistance"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107105143242277182",
+    "in_reply_to_user_id": "1824294764965138433",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107103744458711434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@SLeeKPdistance 我刚刚撕下来发现留胶了，弄了好久才清理干净😭"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107103744458711434].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107103744458711434",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107103744458711434"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2107089501583491553",
+        "created_at": "2026-10-05T13:46:28.000Z",
+        "display_text_range": [
+          16,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T14:46:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107105143242277182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1824294764965138433",
+              "start": 0,
+              "username": "SLeeKPdistance"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107105143242277182",
+        "in_reply_to_user_id": "1824294764965138433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107103744458711434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SLeeKPdistance 我刚刚撕下来发现留胶了，弄了好久才清理干净😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2107105143242277182",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2068244369963118854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1126,
+          "following_count": 1126,
+          "like_count": 14905,
+          "listed_count": 1,
+          "media_count": 662,
+          "tweet_count": 2736
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T03:59:17.000Z",
+        "description": "AI-pamine Fasting | Foot Appraiser | Script Kiddie | Chewphobia",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "me.niubi.online",
+                "end": 23,
+                "expanded_url": "https://me.niubi.online/",
+                "start": 0,
+                "url": "https://t.co/F9PLZ1aUem"
+              }
+            ]
+          }
+        },
+        "id": "1824294764965138433",
+        "is_identity_verified": false,
+        "location": "Bencoolen",
+        "most_recent_tweet_id": "2041181506497069394",
+        "name": "S Lee",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824294764965138433/1740283931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015858818551578625/8H6xdbTn_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 787,
+          "like_count": 28344,
+          "listed_count": 0,
+          "media_count": 1259,
+          "tweet_count": 2646
+        },
+        "url": "https://t.co/F9PLZ1aUem",
+        "username": "SLeeKPdistance",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1672761170040692739",
+    "conversation_id": "2129862993265733879",
+    "created_at": "2026-12-08T08:43:28.000Z",
+    "display_text_range": [
+      23,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T09:43:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130221710712639752"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2118535919146053632",
+          "start": 0,
+          "username": "Atatataqwq"
+        },
+        {
+          "end": 22,
+          "id": "2092667492531605504",
+          "start": 12,
+          "username": "aginlab12"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130221710712639752",
+    "in_reply_to_user_id": "2118535919146053632",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130221152689877230",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Atatataqwq @aginlab12 羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672761170040692739",
+        "conversation_id": "2129862993265733879",
+        "created_at": "2026-12-08T08:43:28.000Z",
+        "display_text_range": [
+          23,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T09:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130221710712639752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2118535919146053632",
+              "start": 0,
+              "username": "Atatataqwq"
+            },
+            {
+              "end": 22,
+              "id": "2092667492531605504",
+              "start": 12,
+              "username": "aginlab12"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130221710712639752",
+        "in_reply_to_user_id": "2118535919146053632",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130221152689877230",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Atatataqwq @aginlab12 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118535919146053632",
+        "conversation_id": "2129862993265733879",
+        "created_at": "2026-12-08T08:41:15.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T09:41:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130221152689877230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1672761170040692739",
+              "start": 0,
+              "username": "FrankkkkkkLau"
+            },
+            {
+              "end": 27,
+              "id": "2092667492531605504",
+              "start": 17,
+              "username": "aginlab12"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130221152689877230",
+        "in_reply_to_user_id": "1672761170040692739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129862993265733879",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@FrankkkkkkLau 我和@aginlab12"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "Prefer Simplified Chinese | Mandarin/English🤓🗣️ Cantonese/Southwestern Mandarin🤔👂 |\nLikes/RTs≠endorsements",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/frankkkkkklau",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/frankkkkkklau",
+                "start": 0,
+                "url": "https://t.co/Uxub5ARRdn"
+              }
+            ]
+          }
+        },
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "Gallifrey",
+        "most_recent_tweet_id": "2130221710712639752",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1793794363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 999,
+          "like_count": 17871,
+          "listed_count": 2,
+          "media_count": 833,
+          "tweet_count": 3419
+        },
+        "url": "https://t.co/Uxub5ARRdn",
+        "username": "FrankkkkkkLau",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-06T02:50:15.000Z",
+        "description": "MtF sheher trnas tnar tras trans\n这是我名义老公@baidie0219他实际无浪漫\n我炮友蒋操操@Shinllyn小妹妹挺银乱的哈\n这是我实际老公@3cq1055929打金铲铲打傻了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "baidie0219"
+              },
+              {
+                "end": 73,
+                "start": 64,
+                "username": "Shinllyn"
+              },
+              {
+                "end": 100,
+                "start": 89,
+                "username": "3cq1055929"
+              }
+            ]
+          }
+        },
+        "id": "2118535919146053632",
+        "is_identity_verified": false,
+        "location": "美孚姐姐家的狗窝里",
+        "most_recent_tweet_id": "2130221152689877230",
+        "name": "小温影是空虚子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118535919146053632/1796201395",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126404192826957824/T9VJB907_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 56,
+          "like_count": 1721,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1727
+        },
+        "url": "",
+        "username": "Atatataqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "May we meet again in the sunlight\n🩵🩷🤍💛💜🖤INFP\n里推@Lanbmiiww @rinolan12\nMtX/F•non-binary｜LGBTQ➕｜民国99年组装出厂｜she/her｜天残也不年龄党｜queer\n小证hrt：26.6.16",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 47,
+                "username": "Lanbmiiww"
+              },
+              {
+                "end": 68,
+                "start": 58,
+                "username": "rinolan12"
+              }
+            ]
+          }
+        },
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2130140745176883340",
+        "name": "兰维妮娅🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2106861676662493388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1793355253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111365457693552640/gUmIOrxC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1927,
+          "following_count": 1739,
+          "like_count": 35254,
+          "listed_count": 12,
+          "media_count": 54,
+          "tweet_count": 4957
+        },
+        "url": "",
+        "username": "aginlab12",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
