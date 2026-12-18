@@ -1,11 +1,25 @@
 {
   "name": "⏚FrankLau⏚",
   "username": "@FrankkkkkkLau",
-  "bio": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Mandarin/English/Cantonese🆗\nLikes/RTs≠endorsements",
-  "location": "1.0.0.1",
-  "link": "",
+  "bio": "某只卷毛狗的温良形态/CNIX听床师/錫家軍\n小号:@Prof_FrankLau\n❔号:@LauuuuuuFrank\n转推/点赞不代表本人立场",
+  "location": "Gallifrey",
+  "link": "https://buymeacoffee.com/frankkkkkklau",
   "avatar": "avatar/avatar.png",
   "banner": "avatar/1500x500.jpg",
   "pinned": "",
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png"
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+  "bio_entities": {
+    "mentions": [
+      {
+        "end": 40,
+        "start": 26,
+        "username": "Prof_FrankLau"
+      },
+      {
+        "end": 58,
+        "start": 44,
+        "username": "LauuuuuuFrank"
+      }
+    ]
+  }
 }
